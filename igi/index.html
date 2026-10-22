@@ -1,12 +1,10 @@
 ---
 layout: default
 title: "Igi"
-description: "One word per turn to reveal the secret. A pass-and-play word party game for 2 to 14 players."
 sticky_nav: true
 sitemap:
   priority: 0.9
-lang_en: /igi/
-lang_fr: /fr/igi/
+description_key: igi.meta_description
 ---
 <script type="application/ld+json">
 {
@@ -29,7 +27,7 @@ lang_fr: /fr/igi/
   }
 }
 </script>
-{% if site.lang == "fr" %}{% assign privacy_url = "/fr/igi/privacy-policy/" %}{% assign home_url = "/fr/" %}{% else %}{% assign privacy_url = "/igi/privacy-policy/" %}{% assign home_url = "/" %}{% endif %}
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/igi/privacy-policy/" %}{% assign home_url = lp | append: "/" %}
 
 {% comment %}
   Igi carries its OWN identity (see app DESIGN.md): cream parchment page + slate/gold chrome,

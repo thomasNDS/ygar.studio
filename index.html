@@ -1,13 +1,11 @@
 ---
 layout: default
-title: "Ygar Studio — Games for the curious"
-description: "Independent mobile game studio. No ads, no noise. Just well-crafted games."
+title_key: home.meta_title
+description_key: home.meta_description
 sitemap:
   priority: 1.0
 schema:
   type: Organization
-lang_en: /
-lang_fr: /fr/
 ---
 <script type="application/ld+json">
 {
@@ -20,7 +18,7 @@ lang_fr: /fr/
   "description": "{{ site.description }}"
 }
 </script>
-{% if site.lang == "fr" %}{% assign enko_url = "/fr/enko/" %}{% assign igi_url = "/fr/igi/" %}{% assign citytransport_url = "/fr/citytransport/" %}{% assign solitaire_url = "/fr/solitaire/" %}{% assign burn_url = "/fr/burn/" %}{% else %}{% assign enko_url = "/enko/" %}{% assign igi_url = "/igi/" %}{% assign citytransport_url = "/citytransport/" %}{% assign solitaire_url = "/solitaire/" %}{% assign burn_url = "/burn/" %}{% endif %}
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign enko_url = lp | append: "/enko/" %}{% assign igi_url = lp | append: "/igi/" %}{% assign citytransport_url = lp | append: "/citytransport/" %}{% assign solitaire_url = lp | append: "/solitaire/" %}{% assign burn_url = lp | append: "/burn/" %}
 
 <style>
   @keyframes ygar-twinkle { 0%,100% { opacity:.15; } 50% { opacity:.9; } }
@@ -75,7 +73,7 @@ lang_fr: /fr/
 
   <div class="relative z-10 flex items-center justify-center gap-5 sm:gap-8 lg:gap-12 mb-8">
     <img src="{{ '/assets/logo.svg' | relative_url }}" alt="Ygar Studio" class="h-24 sm:h-36 lg:h-48 w-auto flex-shrink-0"/>
-    <div class="text-left">
+    <div class="text-left keep-font" dir="ltr">
       <div class="font-script text-[3.75rem] sm:text-[6rem] lg:text-[8.25rem] leading-none" style="font-family:'Macondo Swash Caps',cursive;color:#D4A947;text-shadow:3px 3px 0 rgba(255,255,255,0.3)">Ygar</div>
       <div class="font-serif text-sm sm:text-xl lg:text-[1.7rem] tracking-[0.4em] uppercase text-white mt-2 sm:mt-3 lg:mt-4">Studio</div>
       <div class="text-muted/40 text-lg sm:text-xl lg:text-2xl tracking-widest mt-1 sm:mt-2" style="font-family:'Noto Sans','Segoe UI Historic',sans-serif">𒅗 𒃻</div>

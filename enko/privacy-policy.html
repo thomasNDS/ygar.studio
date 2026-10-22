@@ -1,15 +1,14 @@
 ---
 layout: default
-title: "Privacy Policy — Enko Clues"
+title_key: nav.privacy
+title_suffix: "Enko Clues"
 sticky_nav: true
 permalink: /enko/privacy-policy/
 sitemap:
   priority: 0.5
-lang_en: /enko/privacy-policy/
-lang_fr: /fr/enko/privacy-policy/
 ---
 
-{% if site.lang == "fr" %}{% assign enko_url = "/fr/enko/" %}{% else %}{% assign enko_url = "/enko/" %}{% endif %}
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}{% assign comma = pn.comma | default: ", " %}{% assign period = pn.period | default: "." %}{% assign enko_url = lp | append: "/enko/" %}
 
 <div class="max-w-2xl mx-auto px-6 py-12 pb-20">
 
@@ -21,19 +20,18 @@ lang_fr: /fr/enko/privacy-policy/
     <p class="text-xs text-muted/60 tracking-wide">{% t privacy.meta %}</p>
   </div>
 
-  <div class="pl-4 border-l-2 border-accent bg-card rounded-r-lg py-3 px-4 mb-10">
+  <div class="ps-4 border-s-2 border-accent bg-card rounded-e-lg py-3 px-4 mb-10">
     <p class="font-serif text-sm text-muted leading-relaxed">{% t privacy.intro %}</p>
   </div>
 
   <h2 class="font-serif font-bold text-sm tracking-wide mt-8 mb-3">{% t privacy.s1_title %}</h2>
   <p class="font-serif text-sm text-muted leading-relaxed mb-6">
-    {% t privacy.s1_body %}
-    <a href="mailto:{{ site.email }}" class="text-accent-light hover:underline">{{ site.email }}</a>.
+    {% t privacy.s1_body %}{{ sp }}<a href="mailto:{{ site.email }}" class="text-accent-light hover:underline">{{ site.email }}</a>{{ period }}
   </p>
 
   <h2 class="font-serif font-bold text-sm tracking-wide mt-8 mb-3">{% t privacy.s2_title %}</h2>
   <p class="font-serif text-sm text-muted leading-relaxed mb-2">{% t privacy.s2_intro %}</p>
-  <ul class="list-disc ml-5 mb-6 space-y-1">
+  <ul class="list-disc ms-5 mb-6 space-y-1">
     <li class="font-serif text-sm text-muted">{% t privacy.s2_li1 %}</li>
     <li class="font-serif text-sm text-muted">{% t privacy.s2_li2 %}</li>
     <li class="font-serif text-sm text-muted">{% t privacy.s2_li3 %}</li>
@@ -48,13 +46,7 @@ lang_fr: /fr/enko/privacy-policy/
   <p class="font-serif text-sm text-muted leading-relaxed mb-3">{% t privacy.s4_body1 %}</p>
   <p class="font-serif text-sm text-muted leading-relaxed mb-3">{% t privacy.s4_body2 %}</p>
   <p class="font-serif text-sm text-muted leading-relaxed mb-6">
-    {% t privacy.s4_body3 %}
-    {% if site.lang == site.default_lang %}
-      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" class="text-accent-light hover:underline">{% t privacy.s4_google_link %}</a>
-    {% else %}
-      <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener" class="text-accent-light hover:underline">{% t privacy.s4_google_link %}</a>
-    {% endif %}
-    {% t privacy.s4_body3_end %}
+    {% t privacy.s4_body3 %}{{ sp }}<a href="https://policies.google.com/privacy?hl={{ site.lang }}" target="_blank" rel="noopener" class="text-accent-light hover:underline">{% t privacy.s4_google_link %}</a>{{ sp }}{% t privacy.s4_body3_end %}
   </p>
 
   <h2 class="font-serif font-bold text-sm tracking-wide mt-8 mb-3">{% t privacy.s5_title %}</h2>
@@ -64,7 +56,7 @@ lang_fr: /fr/enko/privacy-policy/
   <p class="font-serif text-sm text-muted leading-relaxed mb-6">{% t privacy.s6_body %}</p>
 
   <h2 class="font-serif font-bold text-sm tracking-wide mt-8 mb-3">{% t privacy.s7_title %}</h2>
-  <ul class="list-disc ml-5 mb-4 space-y-1">
+  <ul class="list-disc ms-5 mb-4 space-y-1">
     <li class="font-serif text-sm text-muted">{% t privacy.s7_li1 %}</li>
   </ul>
   <p class="font-serif text-sm text-muted leading-relaxed mb-6">{% t privacy.s7_body %}</p>

@@ -1,12 +1,11 @@
 ---
 layout: default
-title: "Privacy Policy — Ygar Solitaire"
+title_key: nav.privacy
+title_suffix: "Ygar Solitaire"
 sticky_nav: true
 permalink: /solitaire/privacy-policy/
 sitemap:
   priority: 0.5
-lang_en: /solitaire/privacy-policy/
-lang_fr: /fr/solitaire/privacy-policy/
 ---
 
 {% comment %}
@@ -22,12 +21,12 @@ lang_fr: /fr/solitaire/privacy-policy/
   .sol-title { font-family:'Noto Sans',system-ui,sans-serif; font-weight:500; letter-spacing:.02em; }
   .sol a.teal { color:#8FCDBD; }
   .sol .rule { border-bottom:1px solid rgba(246,241,230,.12); }
-  .sol .note { border-left:3px solid #D4A832; background:rgba(212,168,50,.10); }
+  .sol .note { border-inline-start:3px solid #D4A832; background:rgba(212,168,50,.10); }
   .sol strong { color:#F6F1E6; font-weight:600; }
   .sol code { background:#0C2B25; color:#D4A832; border:1px solid rgba(212,168,50,.3); }
 </style>
 
-{% if site.lang == "fr" %}{% assign sol_url = "/fr/solitaire/" %}{% else %}{% assign sol_url = "/solitaire/" %}{% endif %}
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}{% assign comma = pn.comma | default: ", " %}{% assign period = pn.period | default: "." %}{% assign sol_url = lp | append: "/solitaire/" %}
 
 <div class="sol">
   <div class="max-w-2xl mx-auto px-6 py-12 pb-20">
@@ -40,19 +39,18 @@ lang_fr: /fr/solitaire/privacy-policy/
       <p class="text-xs muted tracking-wide">{% t solitaire_privacy.meta %}</p>
     </div>
 
-    <div class="note pl-4 py-3 px-4 mb-10 rounded-r-lg">
+    <div class="note ps-4 py-3 px-4 mb-10 rounded-e-lg">
       <p class="text-sm muted leading-relaxed">{% t solitaire_privacy.intro %}</p>
     </div>
 
     <h2 class="sol-title font-bold text-sm tracking-wide paper mt-8 mb-3">{% t solitaire_privacy.s1_title %}</h2>
     <p class="text-sm muted leading-relaxed mb-6">
-      {% t solitaire_privacy.s1_body %}
-      <a href="mailto:{{ site.email }}" class="teal hover:underline">{{ site.email }}</a>.
+      {% t solitaire_privacy.s1_body %}{{ sp }}<a href="mailto:{{ site.email }}" class="teal hover:underline">{{ site.email }}</a>{{ period }}
     </p>
 
     <h2 class="sol-title font-bold text-sm tracking-wide paper mt-8 mb-3">{% t solitaire_privacy.s2_title %}</h2>
     <p class="text-sm muted leading-relaxed mb-2">{% t solitaire_privacy.s2_intro %}</p>
-    <ul class="list-disc ml-5 mb-6 space-y-1">
+    <ul class="list-disc ms-5 mb-6 space-y-1">
       <li class="text-sm muted">{% t solitaire_privacy.s2_li1 %}</li>
       <li class="text-sm muted">{% t solitaire_privacy.s2_li2 %}</li>
       <li class="text-sm muted">{% t solitaire_privacy.s2_li3 %}</li>

@@ -1,12 +1,11 @@
 ---
 layout: default
-title: "Privacy Policy — Igi"
+title_key: nav.privacy
+title_suffix: "Igi"
 sticky_nav: true
 permalink: /igi/privacy-policy/
 sitemap:
   priority: 0.5
-lang_en: /igi/privacy-policy/
-lang_fr: /fr/igi/privacy-policy/
 ---
 
 {% comment %}Igi identity: cream parchment page, ink-sepia text, gold accents, Metamorphous titles.{% endcomment %}
@@ -18,7 +17,7 @@ lang_fr: /fr/igi/privacy-policy/
   .igi code { background:#222C44; color:#F1DEBD; }
 </style>
 
-{% if site.lang == "fr" %}{% assign igi_url = "/fr/igi/" %}{% else %}{% assign igi_url = "/igi/" %}{% endif %}
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}{% assign comma = pn.comma | default: ", " %}{% assign period = pn.period | default: "." %}{% assign igi_url = lp | append: "/igi/" %}
 
 <div class="igi">
   <div class="max-w-2xl mx-auto px-6 py-12 pb-20">
@@ -31,19 +30,18 @@ lang_fr: /fr/igi/privacy-policy/
       <p class="text-xs ink-500 tracking-wide">{% t igi_privacy.meta %}</p>
     </div>
 
-    <div class="pl-4 py-3 px-4 mb-10 rounded-r-lg" style="border-left:3px solid #C9A24B;background:rgba(201,162,75,0.12)">
+    <div class="ps-4 py-3 px-4 mb-10 rounded-e-lg" style="border-inline-start:3px solid #C9A24B;background:rgba(201,162,75,0.12)">
       <p class="text-sm ink-700 leading-relaxed">{% t igi_privacy.intro %}</p>
     </div>
 
     <h2 class="igi-title font-bold text-sm tracking-wide ink-900 mt-8 mb-3">{% t igi_privacy.s1_title %}</h2>
     <p class="text-sm ink-700 leading-relaxed mb-6">
-      {% t igi_privacy.s1_body %}
-      <a href="mailto:{{ site.email }}" class="gold hover:underline">{{ site.email }}</a>.
+      {% t igi_privacy.s1_body %}{{ sp }}<a href="mailto:{{ site.email }}" class="gold hover:underline">{{ site.email }}</a>{{ period }}
     </p>
 
     <h2 class="igi-title font-bold text-sm tracking-wide ink-900 mt-8 mb-3">{% t igi_privacy.s2_title %}</h2>
     <p class="text-sm ink-700 leading-relaxed mb-2">{% t igi_privacy.s2_intro %}</p>
-    <ul class="list-disc ml-5 mb-6 space-y-1">
+    <ul class="list-disc ms-5 mb-6 space-y-1">
       <li class="text-sm ink-700">{% t igi_privacy.s2_li1 %}</li>
       <li class="text-sm ink-700">{% t igi_privacy.s2_li2 %}</li>
       <li class="text-sm ink-700">{% t igi_privacy.s2_li3 %}</li>

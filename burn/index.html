@@ -1,12 +1,10 @@
 ---
 layout: default
 title: "Burn!"
-description: "Ride a red wyvern and burn enemy fleets, towns and armies across four kingdoms. A 3D dragon-flight campaign for Android."
 sticky_nav: true
 sitemap:
   priority: 0.9
-lang_en: /burn/
-lang_fr: /fr/burn/
+description_key: burn.meta_description
 ---
 <script type="application/ld+json">
 {
@@ -29,7 +27,7 @@ lang_fr: /fr/burn/
   }
 }
 </script>
-{% if site.lang == "fr" %}{% assign privacy_url = "/fr/burn/privacy-policy/" %}{% assign home_url = "/fr/" %}{% else %}{% assign privacy_url = "/burn/privacy-policy/" %}{% assign home_url = "/" %}{% endif %}
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/burn/privacy-policy/" %}{% assign home_url = lp | append: "/" %}
 
 {% comment %}
   Burn! carries its OWN identity, straight from the app's UI tokens (game/scripts/ui/ui_kit.gd,

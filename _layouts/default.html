@@ -1,20 +1,37 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang }}">
+{% comment %}Language prefix: "" for the default language (served at the root), "/<code>" otherwise.
+page.url never carries it (the plugin builds each language into its own /<code>/ folder).{% endcomment %}
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}
+{% if site.rtl_languages contains site.lang %}{% assign dir = "rtl" %}{% else %}{% assign dir = "ltr" %}{% endif %}
+{% assign script_font = site.script_fonts[site.lang] %}
+{% if page.title_key %}{% capture page_title %}{% t page.title_key %}{% endcapture %}{% assign page_title = page_title | strip %}{% if page.title_suffix %}{% assign page_title = page_title | append: " — " | append: page.title_suffix %}{% endif %}{% else %}{% assign page_title = page.title | default: site.title %}{% endif %}
+{% if page.description_key %}{% capture page_desc %}{% t page.description_key %}{% endcapture %}{% assign page_desc = page_desc | strip %}{% endif %}
+<html lang="{{ site.lang }}" dir="{{ dir }}"{% if script_font %} class="script-font"{% endif %}>
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  {% seo %}
+  <title>{{ page_title | escape }}</title>
+  {% if page_desc %}<meta name="description" content="{{ page_desc | escape }}"/>{% endif %}
+  <link rel="canonical" href="{{ site.url }}{{ site.baseurl_root }}{{ lp }}{{ page.url }}"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="{{ site.title }}"/>
+  <meta property="og:title" content="{{ page_title | escape }}"/>
+  {% if page_desc %}<meta property="og:description" content="{{ page_desc | escape }}"/>{% endif %}
+  <meta property="og:url" content="{{ site.url }}{{ site.baseurl_root }}{{ lp }}{{ page.url }}"/>
+  <meta name="twitter:card" content="{{ site.twitter.card }}"/>
+  <meta name="twitter:site" content="@{{ site.twitter.username }}"/>
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}"/>
 
-  {% comment %}hreflang alternates for EN/FR{% endcomment %}
-  {% assign canonical_path = page.url | remove_first: '/fr' %}
-  <link rel="alternate" hreflang="en"        href="{{ site.url }}{{ site.baseurl }}{{ canonical_path }}"/>
-  <link rel="alternate" hreflang="fr"        href="{{ site.url }}{{ site.baseurl }}/fr{{ canonical_path }}"/>
-  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl }}{{ canonical_path }}"/>
+  {% comment %}hreflang alternates: one per site language, EN as x-default{% endcomment %}
+  {% unless page.sitemap == false %}
+  {% for l in site.languages %}{% if l == site.default_lang %}{% assign alt = "" %}{% else %}{% assign alt = "/" | append: l %}{% endif %}
+  <link rel="alternate" hreflang="{% if l == 'zh' %}zh-Hans{% else %}{{ l }}{% endif %}" href="{{ site.url }}{{ site.baseurl_root }}{{ alt }}{{ page.url }}"/>{% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl_root }}{{ page.url }}"/>
+  {% endunless %}
   <link rel="sitemap" type="application/xml" href="{{ '/sitemap.xml' | relative_url }}"/>
 
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link href="https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&family=Metamorphous&family=Noto+Sans:wght@400;500&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&family=Metamorphous&family=Noto+Sans:wght@400;500;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -39,45 +56,48 @@
       }
     }
   </script>
-  <style>body { background-color: #050D1F; }</style>
+  {% if script_font.css %}<link href="https://fonts.googleapis.com/css2?family={{ script_font.css }}&display=swap" rel="stylesheet"/>{% endif %}
+  <style>
+    body { background-color: #050D1F; }
+    {% if script_font %}/* The decorative faces lack this script: one covering family everywhere, brand marks excepted;
+       non-Latin scripts also drop the wide tracking (it breaks Arabic joining, spaces out CJK). */
+    html.script-font body *:not(.keep-font):not(.keep-font *) { font-family: '{{ script_font.family }}', 'Noto Sans', system-ui, sans-serif !important;{% if script_font.css %} letter-spacing: normal !important;{% endif %} }{% endif %}
+    #lang-switch summary::-webkit-details-marker { display: none; }
+  </style>
 </head>
 <body class="text-white font-sans min-h-screen">
 
-  {% comment %}Language-aware home/enko paths (explicit, no string concatenation){% endcomment %}
-  {% if site.lang == "fr" %}
-    {% assign home_url = "/fr/" %}
-    {% assign enko_url = "/fr/enko/" %}
-    {% assign igi_url = "/fr/igi/" %}
-    {% assign citytransport_url = "/fr/citytransport/" %}
-    {% assign solitaire_url = "/fr/solitaire/" %}
-    {% assign burn_url = "/fr/burn/" %}
-  {% else %}
-    {% assign home_url = "/" %}
-    {% assign enko_url = "/enko/" %}
-    {% assign igi_url = "/igi/" %}
-    {% assign citytransport_url = "/citytransport/" %}
-    {% assign solitaire_url = "/solitaire/" %}
-    {% assign burn_url = "/burn/" %}
-  {% endif %}
+  {% assign home_url = lp | append: "/" %}
+  {% assign enko_url = lp | append: "/enko/" %}
+  {% assign igi_url = lp | append: "/igi/" %}
+  {% assign citytransport_url = lp | append: "/citytransport/" %}
+  {% assign solitaire_url = lp | append: "/solitaire/" %}
+  {% assign burn_url = lp | append: "/burn/" %}
 
   <!-- NAV -->
   <nav class="{% if page.sticky_nav %}sticky{% else %}fixed{% endif %} inset-x-0 top-0 z-50 flex items-center justify-between px-6 h-16 border-b border-border bg-dark/90 backdrop-blur-md">
     <a href="{{ home_url | relative_url }}" class="flex items-center gap-3 no-underline">
       <img src="{{ '/assets/logo.svg' | relative_url }}" alt="Ygar Studio" class="w-8 h-auto"/>
-      <div class="leading-none">
+      <div class="leading-none keep-font">
         <div class="font-script text-xl leading-none" style="font-family:'Macondo Swash Caps',cursive;color:#D4A947;text-shadow:1px 1px 0 rgba(255,255,255,0.25)">Ygar</div>
         <div class="font-sans text-[9px] tracking-[0.2em] uppercase text-muted mt-0.5">Studio</div>
       </div>
     </a>
-    <div class="flex items-center gap-2">
-      {% if site.lang == "fr" %}
-        <a href="{{ page.lang_en | default: '/' | relative_url }}" class="text-xs tracking-widest uppercase px-3 py-1.5 rounded border border-border-light text-muted hover:text-white transition-colors">EN</a>
-        <span class="text-xs tracking-widest uppercase px-3 py-1.5 rounded border border-accent text-white">FR</span>
-      {% else %}
-        <span class="text-xs tracking-widest uppercase px-3 py-1.5 rounded border border-accent text-white">EN</span>
-        <a href="{{ page.lang_fr | default: '/fr/' | relative_url }}" class="text-xs tracking-widest uppercase px-3 py-1.5 rounded border border-border-light text-muted hover:text-white transition-colors">FR</a>
-      {% endif %}
-    </div>
+    <details id="lang-switch" class="relative">
+      <summary class="list-none cursor-pointer select-none text-xs tracking-widest uppercase px-3 py-1.5 rounded border border-accent text-white" aria-label="{% t global.language %}">
+        <span class="keep-font">{{ site.lang | upcase }}</span> <span aria-hidden="true" class="text-muted">▾</span>
+      </summary>
+      <ul class="absolute end-0 mt-2 w-48 max-h-[70vh] overflow-y-auto rounded border border-border bg-dark/95 backdrop-blur-md py-1 shadow-lg" role="list">
+        {% for l in site.languages %}{% if l == site.default_lang %}{% assign alt = "" %}{% else %}{% assign alt = "/" | append: l %}{% endif %}{% assign alt = alt | append: page.url %}
+        <li><a href="{{ alt | relative_url }}" lang="{{ l }}" hreflang="{{ l }}"{% if site.rtl_languages contains l %} dir="rtl"{% endif %} class="keep-font block px-4 py-1.5 text-sm {% if l == site.lang %}text-white{% else %}text-muted hover:text-white hover:bg-white/5{% endif %}"{% if l == site.lang %} aria-current="true"{% endif %}>{{ site.language_names[l] }}</a></li>{% endfor %}
+      </ul>
+    </details>
+    <script>
+      document.addEventListener('click', function (e) {
+        var d = document.getElementById('lang-switch');
+        if (d && d.open && !d.contains(e.target)) d.open = false;
+      });
+    </script>
   </nav>
 
   {{ content }}
@@ -85,7 +105,7 @@
   <!-- FOOTER -->
   <footer class="border-t border-border py-10 px-6">
     <div class="max-w-4xl mx-auto flex flex-col items-center gap-4">
-      <div class="flex items-center gap-2">
+      <div class="flex items-center gap-2 keep-font" dir="ltr">
         <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" class="w-6 h-auto opacity-60"/>
         <span class="font-script text-base" style="font-family:'Macondo Swash Caps',cursive;color:rgba(212,169,71,0.7);text-shadow:1px 1px 0 rgba(255,255,255,0.18)">Ygar</span>
         <span class="font-sans text-[10px] tracking-widest uppercase text-muted/40">Studio</span>

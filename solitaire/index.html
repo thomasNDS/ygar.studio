@@ -1,12 +1,10 @@
 ---
 layout: default
 title: "Ygar Solitaire"
-description: "Four classic solitaires on one calm table: Klondike, Spider, FreeCell and Pyramid. Unlimited undo, a hint that is always fair, no ads."
 sticky_nav: true
 sitemap:
   priority: 0.9
-lang_en: /solitaire/
-lang_fr: /fr/solitaire/
+description_key: solitaire.meta_description
 ---
 <script type="application/ld+json">
 {
@@ -29,7 +27,7 @@ lang_fr: /fr/solitaire/
   }
 }
 </script>
-{% if site.lang == "fr" %}{% assign privacy_url = "/fr/solitaire/privacy-policy/" %}{% assign home_url = "/fr/" %}{% else %}{% assign privacy_url = "/solitaire/privacy-policy/" %}{% assign home_url = "/" %}{% endif %}
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/solitaire/privacy-policy/" %}{% assign home_url = lp | append: "/" %}
 
 {% comment %}
   Ygar Solitaire carries its OWN identity, straight from the app's docs/DESIGN.md: a quiet card

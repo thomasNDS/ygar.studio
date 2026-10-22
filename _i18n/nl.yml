@@ -1,0 +1,548 @@
+global:
+  language: "Taal"
+  contact: "Contact"
+  back: "← Terug"
+  back_home: "← Home"
+  beta: "Bèta"
+  copyright: "© 2026 Ygar Studio. Alle rechten voorbehouden."
+
+nav:
+  home: "Home"
+  privacy: "Privacybeleid"
+
+home:
+  meta_title: "Ygar Studio — Games voor nieuwsgierigen"
+  meta_description: "Onafhankelijke studio voor mobiele games. Geen advertenties, geen ruis. Gewoon met zorg gemaakte games."
+  tagline: "Games voor nieuwsgierigen."
+  games_label: "Onze games"
+  games_title: "Nu beschikbaar"
+  enko_short: "Zes cryptische aanwijzingen. Eén antwoord. Raad je het voordat je aanwijzingen op zijn?"
+  enko_cta: "Ontdek →"
+  igi_short: "Eén woord per beurt om het geheim te onthullen. Een partyspel om door te geven, voor 2 tot 14 spelers."
+  igi_cta: "Ontdek →"
+  citytransport_short: "Teken de lijnen, upgrade de drukste naar Express en houd de stad in beweging."
+  citytransport_cta: "Ontdek →"
+  solitaire_short: "Vier klassieke patiences, onbeperkt ongedaan maken, een eerlijke hint — nooit advertenties."
+  solitaire_cta: "Ontdek →"
+  burn_short: "Rijd op een rode wyvern en verbrand vloten, steden en legers in vier koninkrijken."
+  burn_cta: "Ontdek →"
+
+enko:
+  meta_description: "Zes cryptische aanwijzingen. Eén antwoord. Raad je het voordat je aanwijzingen op zijn?"
+  page_title: "Enko Clues"
+  tagline1: "Zes cryptische aanwijzingen. Eén antwoord."
+  tagline2: "Jij kent alle antwoorden."
+  cta: "Download via Google Play"
+  screenshots_label: "Screenshots"
+  about_label: "Over de game"
+  about_title: "Een raadselspel zonder verborgen agenda"
+  about_body1: >
+    Elke vraag verbergt één enkel antwoord — een persoon, een plaats, een kunstwerk.
+    Je ontdekt het aanwijzing voor aanwijzing. Je begint met twee raadselachtige hints:
+    geen jaartallen, geen vakgebied, geen makkelijke ingang. Antwoord je fout, dan wordt een nieuwe aanwijzing onthuld.
+    Hoe verder je komt, hoe makkelijker het wordt — maar hoe minder punten je scoort.
+  about_body2: "Geen account nodig. Geen advertenties. Geen onderbrekingen."
+  feat_label: "Functies"
+  feat_title: "Met zorg gemaakt"
+  feat1_title: "Stapsgewijze onthulling"
+  feat1_body: "Zes aanwijzingen per vraag, van cryptisch tot bijna weggegeven. Minder aanwijzingen = hogere score."
+  feat2_title: "Drie moeilijkheidsgraden"
+  feat2_body: "Makkelijk, Gemiddeld, Moeilijk — elk met een eigen, zorgvuldig samengestelde set vragen."
+  feat3_title: "Geen advertenties, geen account"
+  feat3_body: "Speel direct, zonder aanmelden. Geen onderbrekingen."
+  feat4_title: "Meerdere categorieën"
+  feat4_body: "Klassiek, muziek, manga, regionale pakketten — een breed scala aan thema's om te ontdekken."
+  cat_label: "Inhoud"
+  cat_title: "Honderden met de hand gemaakte vragen"
+  footer_home: "Home"
+  footer_privacy: "Privacybeleid"
+
+privacy:
+  label: "Juridisch"
+  title: "Privacybeleid"
+  meta: "Enko Clues — Ygar Studio — Laatst bijgewerkt: april 2026"
+  intro: >
+    Enko Clues is ontworpen met respect voor uw privacy.
+    De app werkt volledig offline, verzamelt geen persoonsgegevens en bevat geen advertenties.
+  s1_title: "1. Wie wij zijn"
+  s1_body: >
+    Enko Clues wordt uitgegeven door Ygar Studio, een onafhankelijke ontwikkelaar.
+    Voor vragen over privacy kunt u contact met ons opnemen via
+  s2_title: "2. Gegevens die wij niet verzamelen"
+  s2_intro: "Ygar Studio verzamelt, bewaart of deelt geen van de volgende gegevens:"
+  s2_li1: "Persoonlijke identiteitsgegevens (naam, e-mailadres, telefoonnummer)"
+  s2_li2: "Locatiegegevens"
+  s2_li3: "Apparaat-ID's of advertentie-ID's"
+  s2_li4: "Gebruiksanalyses of crashrapporten die naar onze servers worden verzonden"
+  s2_li5: "Gedrag in de app of telemetrie van het spelverloop"
+  s3_title: "3. Gegevens die op uw apparaat worden opgeslagen"
+  s3_body: >
+    De app slaat uw spelvoortgang, statistieken en instellingen
+    <strong class="text-white font-semibold">uitsluitend op uw apparaat</strong>
+    op via de lokale opslag van Android. Deze gegevens verlaten uw apparaat nooit, tenzij u opslaan in de cloud inschakelt.
+  s4_title: "4. Google Play Games (optioneel opslaan in de cloud)"
+  s4_body1: >
+    Enko Clues integreert optioneel Google Play Games-services om uw voortgang
+    te back-uppen en tussen apparaten te synchroniseren. Deze functie is
+    <strong class="text-white font-semibold">volledig optioneel</strong> — de app werkt volledig zonder.
+  s4_body2: >
+    Wanneer ingeschakeld, worden uw spelgegevens verzonden naar de servers van Google onder Googles eigen privacyvoorwaarden.
+    Ygar Studio heeft geen toegang tot uw Google-account of tot gegevens die Google opslaat.
+  s4_body3: "Zie het"
+  s4_google_link: "Privacybeleid van Google"
+  s4_body3_end: "voor meer informatie."
+  s5_title: "5. Internetmachtiging"
+  s5_body: >
+    De machtiging <code class="bg-card px-1.5 py-0.5 rounded text-xs">INTERNET</code> wordt
+    uitsluitend aangevraagd voor optionele communicatie met Google Play Games.
+    Ze wordt <strong class="text-white font-semibold">niet gebruikt</strong> om gegevens te verzamelen,
+    advertenties te tonen of contact op te nemen met een server van Ygar Studio.
+  s6_title: "6. Privacy van kinderen"
+  s6_body: "Enko Clues verzamelt niet bewust gegevens van kinderen onder de 13 jaar. De app toont geen advertenties en vereist geen account."
+  s7_title: "7. Diensten van derden"
+  s7_li1: "<strong class=\"text-white font-semibold\">Google Play Games Services</strong> (optioneel) — uitsluitend opslaan in de cloud tussen apparaten."
+  s7_body: "In de app zijn geen analyse-SDK's, advertentienetwerken of crashrapportagediensten ingebouwd."
+  s8_title: "8. Wijzigingen in dit beleid"
+  s8_body: "Wij kunnen dit beleid van tijd tot tijd bijwerken. Wijzigingen worden hier geplaatst met een bijgewerkte datum."
+  s9_title: "9. Contact"
+
+igi:
+  meta_description: "Eén woord per beurt om het geheim te onthullen. Een woordenpartyspel om door te geven, voor 2 tot 14 spelers."
+  page_title: "Igi"
+  tagline1: "Eén woord per beurt om het geheim te onthullen."
+  tagline2: "Een partyspel om door te geven, voor 2 tot 14."
+  cta: "Download via Google Play"
+  about_label: "Hoe te spelen"
+  about_title: "Een woordspel van zorgvuldig gekozen hints"
+  about_body1: >
+    Kies in jouw beurt een van drie kaarten — elke kaart toont een woord, de moeilijkheid ervan en de
+    te winnen punten (1 tot 5). Eén speler geeft hints om de anderen naar dat woord te leiden zonder het ooit te noemen;
+    zodra het gevonden is, gaat het apparaat door naar de volgende.
+  about_body2: >
+    Elke kaart stelt een doel — vind het woord in een exact aantal beurten, niet eerder en niet
+    later, of binnen een maximum voordat de beurten op zijn. Doseer je hints om het doel te raken. Elke hint
+    moet verband houden met het woord, anders is de beurt verloren. Wie als eerste de doelscore haalt, wint.
+  feat_label: "Functies"
+  feat_title: "Gemaakt voor aan tafel"
+  feat1_title: "Lokaal doorgeven en spelen"
+  feat1_body: "Multiplayer voor 2 tot 14 op één apparaat, dat rond de tafel gaat. Geen internet nodig."
+  feat2_title: "Precieze doelen"
+  feat2_body: "Elke kaart vraagt om het woord in precies N beurten, of in maximaal N. Doseer je hints zorgvuldig."
+  feat3_title: "Profielen & statistieken"
+  feat3_body: "Opgeslagen spelersprofielen houden overwinningen, beste radende spelers en ranglijsten met punten per spel bij."
+  feat4_title: "Tweetalig & offline"
+  feat4_body: "Speel in het Engels of Frans. Geen account, geen advertenties, geen verbinding — nooit."
+
+igi_privacy:
+  label: "Juridisch"
+  title: "Privacybeleid"
+  meta: "Igi — Ygar Studio — Laatst bijgewerkt: juni 2026"
+  intro: >
+    Igi is ontworpen met respect voor uw privacy. De game werkt volledig offline,
+    verzamelt geen persoonsgegevens en bevat geen advertenties.
+  s1_title: "1. Wie wij zijn"
+  s1_body: >
+    Igi wordt uitgegeven door Ygar Studio, een onafhankelijke ontwikkelaar.
+    Voor vragen over privacy kunt u contact met ons opnemen via
+  s2_title: "2. Gegevens die wij niet verzamelen"
+  s2_intro: "Ygar Studio verzamelt, bewaart of deelt geen van de volgende gegevens:"
+  s2_li1: "Persoonlijke identiteitsgegevens (naam, e-mailadres, telefoonnummer)"
+  s2_li2: "Locatiegegevens"
+  s2_li3: "Apparaat-ID's of advertentie-ID's"
+  s2_li4: "Gebruiksanalyses of crashrapporten die naar onze servers worden verzonden"
+  s2_li5: "Gedrag in de app of telemetrie van het spelverloop"
+  s3_title: "3. Gegevens die op uw apparaat worden opgeslagen"
+  s3_body: >
+    De game slaat spelersprofielen, statistieken en instellingen
+    <strong class="font-semibold" style="color:#2A1F18">uitsluitend op uw apparaat</strong>
+    op via de lokale opslag van Android. Deze gegevens verlaten uw apparaat nooit.
+  s4_title: "4. Geen netwerktoegang"
+  s4_body: >
+    Igi werkt volledig offline en vereist geen internetverbinding. Het neemt met geen enkele server contact op —
+    niet met die van Ygar Studio en niet met die van derden — zodat geen van uw gegevens ooit wordt verzonden.
+  s5_title: "5. Privacy van kinderen"
+  s5_body: "Igi verzamelt niet bewust gegevens van kinderen onder de 13 jaar. De game toont geen advertenties en vereist geen account."
+  s6_title: "6. Diensten van derden"
+  s6_body: "Igi bevat geen ingebouwde analyse-SDK's, advertentienetwerken, crashrapportagediensten of clouddiensten. Het is een volledig op zichzelf staande offlinegame."
+  s7_title: "7. Wijzigingen in dit beleid"
+  s7_body: "Wij kunnen dit beleid van tijd tot tijd bijwerken. Wijzigingen worden hier geplaatst met een bijgewerkte datum."
+  s8_title: "8. Contact"
+
+citytransport:
+  meta_description: "Teken openbaarvervoerlijnen door beroemde steden, upgrade de drukste naar Express en houd de stad in beweging."
+  page_title: "City Transport"
+  label: "Strategie · Android"
+  tagline1: "Teken de lijnen. Houd de stad in beweging."
+  tagline2: "Een minimalistische puzzel rond een vervoersnetwerk."
+  cta: "Download via Google Play"
+  about_label: "De twist"
+  about_title: "Elke lijn begint gelijk — een paar worden Express"
+  about_body1: >
+    Stations schieten op in een echte stad en passagiers verzamelen zich, elk met de wens voor een station met de vorm
+    van zijn bestemming. Jij tekent de lijnen, zet er treinen op en stuurt de menigte. Een station
+    dat voorbij zijn timer overvol blijft, maakt een einde aan de run; haal het afleverdoel en het level is meteen
+    gewonnen.
+  about_body2: >
+    De keuze die een run beslist, is welke lijn de Express-upgrade krijgt — sneller, met hogere
+    capaciteit, getekend in een zwart-gele waarschuwingsrand. Express-plekken zijn schaars: één op de
+    makkelijkere levels, twee op de moeilijkste. Voed de geüpgradede lijn met de rest van je netwerk
+    en maak van een druk station een knooppunt om het overstappen soepeler te laten verlopen.
+  feat_label: "Functies"
+  feat_title: "Gemaakt om in één oogopslag te lezen"
+  feat1_title: "Een campagne met 20 steden"
+  feat1_body: "Van Lyon tot Tokio, elke stad met een eigen geografie, eigen water en oplopende moeilijkheid. Elk voltooid level levert een netwerktevredenheidscijfer van 1 tot 100 op — speel opnieuw om je beste score te verbeteren."
+  feat2_title: "Kaartenmodus"
+  feat2_body: "12 landenpakketten en 117 steden voor snel spelen, een eindeloze scorejacht met een highscore per stad."
+  feat3_title: "Met één hand en minimalistisch"
+  feat3_body: "Sleep om te tekenen, knijp om te zoomen, houd ingedrukt om te bewerken. Een lichte vervoerskaartlook, bedoeld om in één oogopslag te lezen, in korte sessies."
+  feat4_title: "Offline, zes talen"
+  feat4_body: "Volledig offline speelbaar. Engels, Frans, Spaans, Duits, Italiaans en Portugees. Geen advertenties, geen tracking, geen account."
+  maps_label: "Kaartenmodus"
+  maps_title: "De hele wereldkaart, een pakket tegelijk"
+  maps_body: >
+    Kaarten is de open helft van het spel: kies een landenpakket, kies een stad en speel een eindeloze run om
+    het hoogste aantal passagiers. 117 steden, elk met een eigen moeilijkheid.
+  maps_price: >
+    Brazilië en Italië zijn gratis, en elke speler krijgt er twee ontgrendelingen cadeau bij. Daarna is een
+    pakket een kleine eenmalige aankoop, of je ontgrendelt alle pakketten ineens — huidige en toekomstige.
+
+  shots_label: "Screenshots"
+  shot1_alt: "Parijs op dag 12 — vier lijnen, een daarvan geüpgraded naar Express in zijn zwart-gele rand, en een netwerktevredenheid van 88."
+  shot2_alt: "San Francisco — water aan alle kanten, en een netwerk gevormd door de baai."
+  shot3_alt: "Rome — een dicht centrum dat via drie overstapknooppunten wordt bediend."
+  shot4_alt: "De campagnelijst — zeven steden voltooid, de volgende open, de rest nog vergrendeld."
+  shot5_alt: "Kaartenpakketten — Brazilië en Italië vanaf het begin gratis, de rest één tik van ontgrendeling verwijderd."
+  store_status: "In gesloten test — de Play-vermelding gaat voor iedereen open zodra de beoordeling is afgerond."
+citytransport_privacy:
+  label: "Juridisch"
+  title: "Privacybeleid"
+  meta: "City Transport — Ygar Studio — Laatst bijgewerkt: september 2026"
+  intro: >
+    City Transport is een singleplayergame die offline werkt. Wij verzamelen geen persoonsgegevens, tonen
+    geen advertenties en gebruiken geen analyses. Het enige netwerkverkeer dat de game uit zichzelf veroorzaakt, is
+    Google Play Billing, wanneer u een landenpakket koopt.
+  s1_title: "1. Wie wij zijn"
+  s1_body: >
+    City Transport wordt uitgegeven door Ygar Studio, een onafhankelijke ontwikkelaar.
+    Voor vragen over privacy kunt u contact met ons opnemen via
+  s2_title: "2. Gegevens die wij niet verzamelen"
+  s2_intro: "Ygar Studio verzamelt, bewaart of deelt geen van de volgende gegevens:"
+  s2_li1: "Persoonlijke identiteitsgegevens (naam, e-mailadres, telefoonnummer)"
+  s2_li2: "Locatiegegevens"
+  s2_li3: "Apparaat-ID's of advertentie-ID's"
+  s2_li4: "Gebruiksanalyses of crashrapporten die naar onze servers worden verzonden"
+  s2_li5: "Gedrag in de app of telemetrie van het spelverloop"
+  s3_title: "3. Gegevens die op uw apparaat worden opgeslagen"
+  s3_body: >
+    Voltooide campagnelevels en tevredenheidscijfers, highscores van de Kaartenmodus, welke landenpakketten
+    zijn ontgrendeld, en uw instellingen worden
+    <strong>alleen op uw apparaat</strong> opgeslagen, in de privéopslag van de app. Als u de Android-functie
+    <strong>Automatische back-up</strong> hebt ingeschakeld, kan Android die opslag kopiëren naar uw eigen Google-account zodat
+    ze kan worden hersteld wanneer u de app opnieuw installeert — dat wordt door Android afgehandeld volgens de instellingen van uw eigen account,
+    en de ontwikkelaar ontvangt of raadpleegt dit nooit.
+  s4_title: "4. Aankopen in de app"
+  s4_body: >
+    Sommige landenpakketten van de Kaartenmodus kunnen met een eenmalige aankoop worden ontgrendeld. Aankopen worden
+    <strong>volledig afgehandeld door Google Play Billing</strong>: uw betaalgegevens gaan naar Google, nooit naar
+    ons. De app vraagt Google Play welke producten uw Google-account bezit, zodat ze opnieuw kunnen worden ontgrendeld
+    na een herinstallatie of op een ander apparaat, en slaat alleen dat antwoord — een lijst met ontgrendelde
+    pakketten — op uw apparaat op. Wij ontvangen geen betaalgegevens en geen persoonsgegevens van Google
+    buiten de geaggregeerde verkooprapporten van Play zelf.
+  s5_title: "5. Machtigingen"
+  s5_body: >
+    De app zelf declareert twee machtigingen: <strong>Trillen</strong>, voor haptische feedback tijdens het spel,
+    en <strong>com.android.vending.BILLING</strong>, voor de hierboven genoemde aankopen. De bibliotheek van Google Play
+    Billing voegt <strong>Internet</strong> en <strong>Netwerkstatus</strong> toe aan de gebouwde
+    app, omdat het bereiken van de betaalservers van Play die vereist. Niets anders in de game gebruikt het
+    netwerk: er worden nooit spelgegevens, analyses of persoonsgegevens ergens naartoe verzonden.
+  s6_title: "6. Privacy van kinderen"
+  s6_body: "City Transport verzamelt niet bewust gegevens van kinderen onder de 13 jaar. Het bevat geen door gebruikers gegenereerde inhoud, geen chat, geen advertenties en geen account. Het bevat wel optionele aankopen in de app, afgehandeld door Google Play."
+  s7_title: "7. Diensten van derden"
+  s7_body: "De game bevat geen ingebouwde analyse-SDK's, advertentienetwerken, crashrapportagediensten of clouddiensten. Google Play Billing is de enige externe dienst waarmee de game communiceert, en alleen wanneer u een aankoop doet."
+  s8_title: "8. Verwijdering van gegevens"
+  s8_body: "Alle gegevens zijn lokaal. Het verwijderen van de app wist alles, inclusief de kopie van de automatische back-up, volgens de regels van Android. Aan onze kant wordt niets bewaard, dus er is niets waarvan u verwijdering kunt vragen."
+  s9_title: "9. Contact"
+
+solitaire:
+  meta_description: "Vier klassieke patiences aan één rustige tafel: Klondike, Spider, FreeCell en Piramide. Onbeperkt ongedaan maken, een hint die altijd eerlijk is, geen advertenties."
+  page_title: "Ygar Solitaire"
+  label: "Kaartspel · Android"
+  tagline1: "Vier klassieke patiences, één rustige tafel."
+  tagline2: "Onbeperkt ongedaan maken. Een eerlijke hint. Nooit advertenties."
+  cta: "Download via Google Play"
+  hero_note: >
+    Tik op een kaart om hem naar zijn beste plek te sturen, of sleep hem precies waar je wilt. Ongedaan maken is
+    onbeperkt, een hint is altijd één tik weg, en elke hand kan opnieuw worden gestart of precies zo worden
+    overgespeeld als hij gedeeld is.
+  variants_label: "De vier varianten"
+  variants_title: "Eén engine, vier klassieke spellen"
+  klondike_name: "Klondike"
+  klondike_tagline: "De klassieker der klassiekers"
+  klondike_body: >
+    Bouw de vier fundamenten op van aas tot heer. Lege kolommen nemen alleen een heer aan, en een
+    aflopende reeks in wisselende kleuren wordt als geheel verplaatst.
+  klondike_options: "1 of 3 kaarten trekken · onbeperkt, 3, 1 of 0 keer opnieuw delen"
+  spider_name: "Spider"
+  spider_tagline: "Acht reeksen, twee spellen kaarten"
+  spider_body: >
+    Twee spellen kaarten, tien kolommen. Maak acht reeksen van heer tot aas in dezelfde kleur; alleen een aflopende
+    reeks in dezelfde kleur wordt als groep verplaatst.
+  spider_options: "1, 2 of 4 kleuren"
+  freecell_name: "FreeCell"
+  freecell_tagline: "Alle kaarten zichtbaar, elke zet van jou"
+  freecell_body: >
+    Alle kaarten worden vanaf het begin open gedeeld. Vier vrije cellen bergen elk één kaart, en echte
+    supermoves verplaatsen in één keer een hele reeks.
+  freecell_options: "Bijna elke deal is te winnen — geen opties om af te stellen"
+  pyramid_name: "Piramide"
+  pyramid_tagline: "Paren die dertien maken"
+  pyramid_body: >
+    Ruim de piramide van 28 kaarten op door blootliggende kaarten te paren waarvan de som dertien is — een heer wordt
+    alleen verwijderd.
+  pyramid_options: "2, 1 of 0 keer opnieuw delen"
+  fair_label: "Eerlijke deals"
+  fair_title: "Geen gemanipuleerde schuddingen, geen verborgen handen"
+  fair_body1: >
+    Elke schudbeurt in het spel gaat via één willekeurige generator van de engine, per deal ingesteld. Niets is
+    tegen je opgestapeld en niets wordt achter je rug opnieuw geschud — de regels die je ziet zijn
+    de enige regels waarmee de engine speelt.
+  fair_body2: >
+    Omdat elke deal reproduceerbaar is, deelt Laatste spel opnieuw spelen de vorige hand precies opnieuw uit en
+    zet Spel opnieuw starten de huidige terug op zet nul. Nieuw spel deelt een verse hand. Niets om in te typen,
+    geen codes om te bewaren.
+  feat_label: "Functies"
+  feat_title: "Met zorg gemaakt"
+  feat1_title: "Onbeperkt ongedaan maken"
+  feat1_body: "Neem elke zet terug, helemaal tot de deal. Opnieuw doen brengt hem meteen terug — gratis, zonder straf en zonder limiet."
+  feat2_title: "Een hint die altijd eerlijk is"
+  feat2_body: "De Hint-knop toont één geldige zet, rechtstreeks uit dezelfde regels waarmee de engine speelt — geen solver, geen straf, geen wachttijd."
+  feat3_title: "Automatisch afronden"
+  feat3_body: "Zodra de winst zeker is, speelt Automatisch afronden de rest van de hand uit in één cascade."
+  feat4_title: "Je eigen records"
+  feat4_body: "Winstpercentage, beste tijd, minste zetten en reeksen, apart bijgehouden voor elke variant en zijn opties."
+  feat5_title: "Hervat precies waar je bleef"
+  feat5_body: "Sluit de app midden in een hand en kom terug bij hetzelfde bord, dezelfde ongedaanmaakgeschiedenis en dezelfde score."
+  feat6_title: "Vier tafelthema's, geschikt bij kleurenblindheid"
+  feat6_body: "Kies in Instellingen smaragd, marine, bordeaux of grafiet; de kleuren worden als vormen getekend, en een optioneel vierkleurig kaartspel onderscheidt ze nog sneller."
+  free_label: "Wat het kost"
+  free_title: "Gratis. Echt gratis."
+  free_body1: >
+    Geen advertenties, geen aankopen in de app, geen betaalde versie — nooit. Ygar Solitaire is voor altijd gratis; het
+    doel van de studio is een game die je tijd waard is, niet je geld.
+  free_body2: "Geen account, geen aanmelding, niets om te koppelen. Elke deal draait volledig op je apparaat."
+
+  shots_label: "Screenshots"
+  shot1_alt: "Klondike midden in een hand op de smaragdgroene tafel, met timer, aantal zetten en score in de bovenbalk."
+  shot2_alt: "Spider — twee spellen kaarten verdeeld over tien kolommen."
+  shot3_alt: "FreeCell — alle kaarten open vanaf de deal, vier vrije cellen erboven."
+  shot4_alt: "Piramide — ruim de piramide op door blootliggende kaarten te paren waarvan de som dertien is."
+  shot5_alt: "Het menu — de vier varianten en de spelhandleiding."
+  shot6_alt: "Instellingen — tafelthema, vierkleurig kaartspel, minder beweging en linkshandige modus."
+  store_status: "Nog niet op Google Play — de vermelding gaat live bij de lancering."
+  act_new: "Nieuw spel"
+  act_replay: "Laatste spel opnieuw spelen"
+  act_restart: "Spel opnieuw starten"
+solitaire_privacy:
+  label: "Juridisch"
+  title: "Privacybeleid"
+  meta: "Ygar Solitaire — Ygar Studio — Laatst bijgewerkt: juli 2026"
+  intro: >
+    Ygar Solitaire is een singleplayergame die volledig offline werkt. Wij verzamelen geen
+    persoonsgegevens, tonen geen advertenties en gebruiken geen analyses.
+  s1_title: "1. Wie wij zijn"
+  s1_body: >
+    Ygar Solitaire wordt uitgegeven door Ygar Studio, een onafhankelijke ontwikkelaar.
+    Voor vragen over privacy kunt u contact met ons opnemen via
+  s2_title: "2. Gegevens die wij niet verzamelen"
+  s2_intro: "Ygar Studio verzamelt, bewaart of deelt geen van de volgende gegevens:"
+  s2_li1: "Persoonlijke identiteitsgegevens (naam, e-mailadres, telefoonnummer)"
+  s2_li2: "Locatiegegevens"
+  s2_li3: "Apparaat-ID's of advertentie-ID's"
+  s2_li4: "Gebruiksanalyses of crashrapporten die naar onze servers worden verzonden"
+  s2_li5: "Gedrag in de app of telemetrie van het spelverloop"
+  s2_li6: "Camera, microfoon, contacten of bestanden buiten de eigen opslag van de app"
+  s3_title: "3. Gegevens die op uw apparaat worden opgeslagen"
+  s3_body: >
+    Spelvoortgang — statistieken, instellingen en het onderbroken spel met zijn exacte deal — wordt
+    alleen op uw apparaat opgeslagen, in de privéopslag van de app. Deze wordt verwijderd wanneer u de app verwijdert
+    of de gegevens ervan wist. Ze verlaat uw apparaat nooit.
+  s4_title: "4. Netwerktoegang"
+  s4_body: "Ygar Solitaire werkt volledig offline en doet geen netwerkaanroepen. De app vraagt de internetmachtiging niet aan."
+  s5_title: "5. Machtigingen"
+  s5_body: >
+    De app declareert één enkele machtiging: Trillen, uitsluitend gebruikt voor de haptische tik bij het oppakken van een kaart,
+    het neerleggen ervan en bij ongeldige zetten. Ze vraagt geen andere machtiging aan — niet voor locatie, niet voor opslag,
+    niet voor netwerk.
+  s6_title: "6. Privacy van kinderen"
+  s6_body: "Ygar Solitaire verzamelt niet bewust gegevens van kinderen onder de 13 jaar. Het bevat geen advertenties, geen aankopen, geen chat en geen account, en is geschikt voor alle leeftijden."
+  s7_title: "7. Diensten van derden"
+  s7_body: "De game bevat geen ingebouwde analyse-SDK's, advertentienetwerken, crashrapportagediensten of clouddiensten van welke aard ook."
+  s8_title: "8. Wijzigingen in dit beleid"
+  s8_body: >
+    Als een toekomstige versie een van bovenstaande punten wijzigt — bijvoorbeeld door optioneel opslaan in de cloud — wordt dit
+    beleid eerst bijgewerkt en wordt de wijziging vermeld in de release-opmerkingen van de app.
+  s9_title: "9. Contact"
+
+burn:
+  meta_description: "Rijd op een rode wyvern en verbrand vijandige vloten, steden en legers in vier koninkrijken. Een 3D-drakenvluchtcampagne voor Android."
+  page_title: "Burn!"
+  label: "Drakenactie · Android"
+  tagline1: "Rijd op de draak. Verbrand de koninkrijken."
+  tagline2: "Vloten, steden en legers, een rooftocht tegelijk."
+  cta: "Download via Google Play"
+  hero_note: >
+    Je bestuurt een rode wyvern vanuit zijn hol op Gloeieiland. Duik voor snelheid, spuw vuur en sla toe
+    met je klauwen: elke rooftocht verbrandt een vloot, een stad of een leger, en elke overwinning laat een schat groeien
+    die nooit krimpt.
+  store_status: "In gesloten test — nog niet voor iedereen op Google Play; de vermelding gaat open bij de lancering."
+  kingdoms_label: "De koninkrijken"
+  kingdoms_title: "Vier koninkrijken azen op je schat"
+  kaldor_name: "Kaldor"
+  kaldor_tagline: "Langschepen en zeeforten"
+  kaldor_body: >
+    Het grootste koninkrijk: Vikingen en piraten, boogschutters, ballista-oorlogsschepen en een vlaggenschip met drie ballista's,
+    onder grijs hout, basalt en krakenbanieren.
+  sylvanie_name: "Sylvanie"
+  sylvanie_tagline: "Steden in de bomen"
+  sylvanie_body: >
+    Wouden van reusachtige bomen vol hangende lianen, hallen gebouwd in het bladerdak en de enige reuzenarenden van het
+    continent — de strijd in gereden.
+  lumeria_name: "Lumeria"
+  lumeria_tagline: "De school van de tovenaars"
+  lumeria_body: >
+    Een tovenaarsschool omringd door bergen in het verre noordwesten: magiërs, bezemtovenaars en arcane
+    kanonnen, in paars, messing en kristal.
+  ishtar_name: "Ishtar"
+  ishtar_tagline: "Zigoerats en lapispoorten"
+  ishtar_body: >
+    Een door de zon verschroeide stadstaat aan de overkant van de zeestraat: zigoerats van leemsteen, kanalen en palmen, verdedigd door
+    boogschutters, ballista's, ballonnen en een zeppelin.
+  flight_label: "Hoe het vliegt"
+  flight_title: "Duik, brand, klim weer"
+  act_dive: "Duikvlucht"
+  act_fire: "Vuuradem"
+  act_claw: "Klauwslag"
+  flight_body1: >
+    Een virtuele stick stuurt, de Vuur-knop spuwt een vlam die zelf richt, en de Aanval-knop
+    zwaait de klauwen. Duik van hoogte voor snelheid, haal een schip open, stuiter weg zonder
+    al je vaart te verliezen, scheer over het water en klim weer.
+  flight_body2: >
+    De volgcamera houdt je wyvern in beeld, en het scherm volgt je telefoon in staand of
+    liggend formaat. Vijandelijke drakenrijders doen vanaf het tweede level mee aan het gevecht.
+  feat_label: "Functies"
+  feat_title: "Een drakenleven"
+  feat1_title: "Een campagne over de kaart"
+  feat1_body: "Twaalf levels met rooftochten en verdedigingen, een koninkrijk tegelijk, eindigend met de drakenrijders van Kaldor aan de kust van je eigen eiland — plus gratis bonuslevels."
+  feat2_title: "Een schat die alleen groeit"
+  feat2_body: "Het goud van elke overwinning stapelt zich op in het hol. Het wordt nooit uitgegeven en nooit verloren: het verhoogt het level van je draak, en elk level levert punten op voor de upgradeboom."
+  feat3_title: "Drie ultimates"
+  feat3_body: "Ontgrendel een gigantische vuurbal, een prismatische aanval die de tijd bevriest en een laserstraal — telkens één uitgerust."
+  feat4_title: "Speciale modi"
+  feat4_body: "Eindeloze Overleven-golven rond Gloeieiland, plus Vuur- en Drakenmodus voor elk level zodra je het hebt gewonnen."
+  feat5_title: "Bestiarium en statistieken"
+  feat5_body: "Elke vijand die je tegenkomt komt in het bestiarium; grafieken en labels houden bij hoeveel je hebt verbrand, bekrabd en gehamsterd."
+  feat6_title: "Negentien talen"
+  feat6_body: "Speel in negentien talen, zet muziek en geluidseffecten afzonderlijk uit en stem de graphics af op je telefoon."
+  cost_label: "Wat het kost"
+  cost_title: "Gratis te vliegen, één optionele uitbreiding"
+  cost_body1: >
+    De campagne, de bonuslevels en de speciale modi zijn gratis. Eén optionele eenmalige
+    aankoop, Demonenrijk, voegt een nieuw land, meer bonuslevels, twee eindbazen en
+    alternatieve drakenskins toe — eenmaal gekocht via Google Play, niets te verlengen.
+  cost_body2: >
+    Na de gesloten test biedt het verliezen van een level een optionele beloningsadvertentie aan om verder te gaan waar je
+    viel, met een derde van je leven, tot twee keer per poging. Je hoeft er nooit een te bekijken. Geen
+    account, geen aanmelding: je voortgang blijft op je apparaat.
+
+burn_privacy:
+  label: "Juridisch"
+  title: "Privacybeleid"
+  meta: "Burn! — Ygar Studio — Laatst bijgewerkt: 22 oktober 2026"
+  intro: >
+    Burn! is een singleplayergame. Het heeft geen account en geen analyses, en uw voortgang wordt
+    alleen op uw apparaat opgeslagen. Het communiceert met Google Play om zijn ene optionele uitbreiding te verkopen en om
+    spelinhoud te downloaden. Na de gesloten test biedt het daarnaast optionele beloningsadvertenties aan via
+    Google AdMob — het enige onderdeel van de game dat apparaat-ID's kan verzamelen.
+  s1_title: "1. Wie wij zijn"
+  s1_body: >
+    Burn! (com.ygar.app.burn) wordt uitgegeven door Ygar Studio, een onafhankelijke ontwikkelaar.
+    Voor vragen over privacy kunt u contact met ons opnemen via
+  s2_title: "2. Gegevens die wij niet verzamelen"
+  s2_intro: "Ygar Studio verzamelt, bewaart of deelt geen van de volgende gegevens:"
+  s2_li1: "Persoonlijke identiteitsgegevens (naam, e-mailadres, telefoonnummer) — er is geen account of aanmelding"
+  s2_li2: "Locatiegegevens"
+  s2_li3: "Gebruiksanalyses of crashrapporten die naar onze servers worden verzonden"
+  s2_li4: "Gedrag in de game of telemetrie van het spelverloop"
+  s2_li5: "Camera, microfoon, contacten of bestanden buiten de eigen opslag van de app"
+  s3_title: "3. Gegevens die op uw apparaat worden opgeslagen"
+  s3_body: >
+    Uw voortgang — schat, gewonnen levels en missies, upgrades, ultimates, statistieken, beste
+    Overleven-runs — uw instellingen (taal, audio, graphics) en of u de uitbreiding bezit worden
+    in één bestand opgeslagen, <strong>alleen op uw apparaat</strong>, in de privéopslag van de app. Als u de
+    Android-functie <strong>Automatische back-up</strong> hebt ingeschakeld, kan Android dat bestand kopiëren naar uw eigen
+    Google-account zodat het na een herinstallatie kan worden hersteld — dat wordt door Android afgehandeld volgens de
+    instellingen van uw eigen account, en de ontwikkelaar ontvangt of raadpleegt dit nooit.
+  s4_title: "4. Aankoop in de app"
+  s4_body: >
+    De optionele uitbreiding <strong>Demonenrijk</strong> is een eenmalige aankoop die
+    <strong>volledig wordt afgehandeld door Google Play Billing</strong>: Google verwerkt de betaling en uw betaalgegevens
+    gaan naar Google, nooit naar ons. De app ontvangt alleen het gebruiksrecht — of uw Google-account
+    de uitbreiding bezit — en leest het bij het opstarten opnieuw uit bij Google Play, zodat het wordt hersteld
+    na een herinstallatie of op een ander apparaat. Wij ontvangen geen betaalgegevens en geen persoonsgegevens
+    van Google buiten de geaggregeerde verkooprapporten van Play zelf. Tijdens de gesloten test wordt er helemaal geen
+    contact met de winkel gelegd.
+  s5_title: "5. Advertenties (na de gesloten test)"
+  s5_body1: >
+    Zodra de gesloten test eindigt, gebruikt Burn! <strong>Google AdMob</strong> om
+    <strong>beloningsadvertenties</strong> te tonen, alleen wanneer u ervoor kiest er een te bekijken na het verliezen van een level (om
+    verder te gaan waar u viel). Geen banners, geen advertenties waar u niet om hebt gevraagd. Om die advertenties te tonen kan AdMob
+    informatie van uw apparaat verzamelen en verwerken, waaronder <strong>apparaat-ID's zoals
+    de Android-advertentie-ID</strong>, uw IP-adres (waaruit een bij benadering locatie kan worden afgeleid), apparaat- en app-informatie en uw interacties met advertenties. Google gebruikt deze voor het weergeven van advertenties,
+    meting, fraudepreventie en — waar toegestaan en met uw toestemming — het personaliseren van advertenties,
+    zoals beschreven in Googles eigen beleid.
+  s5_body2: >
+    Waar de wet dit vereist (bijvoorbeeld in de EER, het Verenigd Koninkrijk en Zwitserland), vraagt de app
+    om uw toestemming voordat er gepersonaliseerde advertenties worden getoond, en kunt u die keuze later wijzigen.
+    U kunt uw advertentie-ID resetten of verwijderen, of u afmelden voor gepersonaliseerde advertenties, in uw Android-instellingen. Ygar Studio ontvangt deze gegevens over u niet; wij zien alleen de geaggregeerde
+    rapporten van AdMob (zoals hoeveel advertenties zijn getoond).
+  s5_links: "Meer informatie:"
+  link_google_privacy: "Privacybeleid van Google"
+  link_partner_sites: "Hoe Google informatie gebruikt van apps die de diensten van Google gebruiken"
+  link_admob_data: "Gegevensvermelding van AdMob"
+  link_ad_id: "Instellingen voor advertentie-ID"
+  s6_title: "6. Netwerktoegang"
+  s6_body: >
+    Afgezien van de aankoop en de bovengenoemde advertenties verzendt de game niets over het netwerk. Een deel van de spelinhoud
+    wordt geleverd via <strong>Google Play Asset Delivery</strong>: Google Play downloadt die
+    na de installatie, zoals het ook de app zelf downloadt. Er worden nooit spelgegevens, analyses of persoonsgegevens
+    naar ons verzonden.
+  s7_title: "7. Machtigingen"
+  s7_body: >
+    De app zelf declareert één machtiging: <strong>Trillen</strong>, voor haptische feedback bij
+    inslagen in het spel. De bibliotheek van Google Play Billing voegt <strong>com.android.vending.BILLING</strong>,
+    <strong>Internet</strong> en <strong>Netwerkstatus</strong> toe, die nodig zijn om Google Play te bereiken. Zodra
+    er advertenties worden toegevoegd, voegt de AdMob-SDK ook de machtiging <strong>Advertentie-ID</strong> toe
+    (com.google.android.gms.permission.AD_ID). De game vraagt geen machtiging aan voor locatie, opslag, camera,
+    microfoon of contacten.
+  s8_title: "8. Privacy van kinderen"
+  s8_body: >
+    Burn! verzamelt niet bewust persoonsgegevens van kinderen onder de 13 jaar. Het heeft geen account, geen
+    chat en geen door gebruikers gegenereerde inhoud. Aankopen lopen via Google Play en de bijbehorende ouderlijk
+    toezicht, en beloningsadvertenties worden alleen getoond wanneer de speler ervoor kiest er een te bekijken.
+  s9_title: "9. Diensten van derden"
+  s9_body: >
+    Google Play Billing (aankoop), Google Play Asset Delivery (spelinhoud) en, na de gesloten
+    test, Google AdMob (beloningsadvertenties) — allemaal geleverd door Google LLC. De game bevat geen ingebouwde analyse-SDK,
+    crashrapportagedienst of cloudopslag.
+  s10_title: "10. Verwijdering van gegevens en wijzigingen"
+  s10_body: >
+    Het verwijderen van de app of het wissen van de gegevens ervan wist uw opgeslagen voortgang; aan onze kant wordt niets bewaard, dus
+    er is niets waarvan u verwijdering kunt vragen. Gegevens die door Google worden verwerkt, vallen onder Googles eigen
+    instellingen (hierboven gelinkt). Als een toekomstige versie een van bovenstaande punten wijzigt, wordt dit beleid
+    eerst bijgewerkt en wordt de wijziging vermeld in de release-opmerkingen van de app.
+  s11_title: "11. Contact"
+
+notfound:
+  title: "404 — Verdwaald in het Tabletarchief"
+  eyebrow: "Fout · 404"
+  cta: "Terug naar de studio"

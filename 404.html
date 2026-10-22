@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "404 — Lost in the Tablet Archive"
+title_key: notfound.title
 permalink: /404.html
 sitemap: false
 ---
@@ -68,7 +68,7 @@ sitemap: false
 
   <!-- Broken cuneiform tablet -->
   <div class="err-tablet mb-10">
-    <div class="err-glyphs">
+    <div class="err-glyphs keep-font" dir="ltr">
       <span>𒄿 𒌓 𒁺</span>
       <span>𒀭 𒆠 𒉌</span>
       <span>𒈨 𒀠 𒊩</span>
@@ -76,7 +76,7 @@ sitemap: false
     <div class="err-crack"></div>
   </div>
 
-  <p class="text-[11px] tracking-[0.3em] uppercase mb-3" style="color:#D4A947">Error · 404</p>
+  <p class="text-[11px] tracking-[0.3em] uppercase mb-3" style="color:#D4A947">{% t notfound.eyebrow %}</p>
 
   <div class="flex items-center gap-3 mb-6">
     <div class="w-12 h-px bg-muted/30"></div>
@@ -87,7 +87,7 @@ sitemap: false
   <a href="{{ '/' | relative_url }}"
      class="inline-flex items-center gap-3 px-6 py-3 border rounded hover:bg-white/5 transition-colors no-underline"
      style="border-color:#D4A947;color:#D4A947">
-    <span class="font-sans text-sm tracking-[0.15em] uppercase">Return to the studio</span>
+    <span class="font-sans text-sm tracking-[0.15em] uppercase">{% t notfound.cta %}</span>
   </a>
 
 </main>

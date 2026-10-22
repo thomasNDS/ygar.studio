@@ -1,6 +1,5 @@
 global:
-  lang_en: "EN"
-  lang_fr: "FR"
+  language: "Language"
   contact: "Contact"
   back: "← Back"
   back_home: "← Home"
@@ -12,6 +11,8 @@ nav:
   privacy: "Privacy Policy"
 
 home:
+  meta_title: "Ygar Studio — Games for the curious"
+  meta_description: "Independent mobile game studio. No ads, no noise. Just well-crafted games."
   tagline: "Games for the curious."
   games_label: "Our Games"
   games_title: "Available now"
@@ -27,6 +28,7 @@ home:
   burn_cta: "Discover →"
 
 enko:
+  meta_description: "Six cryptic clues. One answer. Can you guess it before running out of hints?"
   page_title: "Enko Clues"
   tagline1: "Six cryptic clues. One answer."
   tagline2: "You know all the answers."
@@ -105,6 +107,7 @@ privacy:
   s9_title: "9. Contact"
 
 igi:
+  meta_description: "One word per turn to reveal the secret. A pass-and-play word party game for 2 to 14 players."
   page_title: "Igi"
   tagline1: "One word per turn to reveal the secret."
   tagline2: "A pass-and-play party game for 2 to 14."
@@ -166,6 +169,7 @@ igi_privacy:
   s8_title: "8. Contact"
 
 citytransport:
+  meta_description: "Draw transit lines across famous cities, upgrade the busiest to Express, and keep the city moving."
   page_title: "City Transport"
   label: "Strategy · Android"
   tagline1: "Draw the lines. Keep the city moving."
@@ -260,6 +264,7 @@ citytransport_privacy:
   s9_title: "9. Contact"
 
 solitaire:
+  meta_description: "Four classic solitaires on one calm table: Klondike, Spider, FreeCell and Pyramid. Unlimited undo, a hint that is always fair, no ads."
   page_title: "Ygar Solitaire"
   label: "Card Game · Android"
   tagline1: "Four classic solitaires, one calm table."
@@ -379,6 +384,7 @@ solitaire_privacy:
   s9_title: "9. Contact"
 
 burn:
+  meta_description: "Ride a red wyvern and burn enemy fleets, towns and armies across four kingdoms. A 3D dragon-flight campaign for Android."
   page_title: "Burn!"
   label: "Dragon Action · Android"
   tagline1: "Ride the dragon. Burn the kingdoms."
@@ -537,3 +543,8 @@ burn_privacy:
     controls (linked above). If a future version changes any of the above, this policy will be
     updated first and the change noted in the app's release notes.
   s11_title: "11. Contact"
+
+notfound:
+  title: "404 — Lost in the Tablet Archive"
+  eyebrow: "Error · 404"
+  cta: "Return to the studio"

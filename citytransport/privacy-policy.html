@@ -1,12 +1,11 @@
 ---
 layout: default
-title: "Privacy Policy — City Transport"
+title_key: nav.privacy
+title_suffix: "City Transport"
 sticky_nav: true
 permalink: /citytransport/privacy-policy/
 sitemap:
   priority: 0.5
-lang_en: /citytransport/privacy-policy/
-lang_fr: /fr/citytransport/privacy-policy/
 ---
 
 {% comment %}
@@ -20,12 +19,12 @@ lang_fr: /fr/citytransport/privacy-policy/
   .ct-title { font-family:'Noto Sans',sans-serif; font-weight:500; letter-spacing:.02em; }
   .ct a.rail { color:#2569cd; }
   .ct .rule { border-bottom:1px solid #dcd6c8; }
-  .ct .note { border-left:3px solid #a7cbe8; background:rgba(167,203,232,.22); }
-  .ct .buy { border-left:3px solid #1fa45b; background:rgba(31,164,91,.10); }
+  .ct .note { border-inline-start:3px solid #a7cbe8; background:rgba(167,203,232,.22); }
+  .ct .buy { border-inline-start:3px solid #1fa45b; background:rgba(31,164,91,.10); }
   .ct strong { color:#1f2733; font-weight:600; }
 </style>
 
-{% if site.lang == "fr" %}{% assign ct_url = "/fr/citytransport/" %}{% else %}{% assign ct_url = "/citytransport/" %}{% endif %}
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}{% assign comma = pn.comma | default: ", " %}{% assign period = pn.period | default: "." %}{% assign ct_url = lp | append: "/citytransport/" %}
 
 <div class="ct">
   <div class="max-w-2xl mx-auto px-6 py-12 pb-20">
@@ -38,19 +37,18 @@ lang_fr: /fr/citytransport/privacy-policy/
       <p class="text-xs ink-500 tracking-wide">{% t citytransport_privacy.meta %}</p>
     </div>
 
-    <div class="note pl-4 py-3 px-4 mb-10 rounded-r-lg">
+    <div class="note ps-4 py-3 px-4 mb-10 rounded-e-lg">
       <p class="text-sm ink-700 leading-relaxed">{% t citytransport_privacy.intro %}</p>
     </div>
 
     <h2 class="ct-title font-bold text-sm tracking-wide ink-900 mt-8 mb-3">{% t citytransport_privacy.s1_title %}</h2>
     <p class="text-sm ink-700 leading-relaxed mb-6">
-      {% t citytransport_privacy.s1_body %}
-      <a href="mailto:{{ site.email }}" class="rail hover:underline">{{ site.email }}</a>.
+      {% t citytransport_privacy.s1_body %}{{ sp }}<a href="mailto:{{ site.email }}" class="rail hover:underline">{{ site.email }}</a>{{ period }}
     </p>
 
     <h2 class="ct-title font-bold text-sm tracking-wide ink-900 mt-8 mb-3">{% t citytransport_privacy.s2_title %}</h2>
     <p class="text-sm ink-700 leading-relaxed mb-2">{% t citytransport_privacy.s2_intro %}</p>
-    <ul class="list-disc ml-5 mb-6 space-y-1">
+    <ul class="list-disc ms-5 mb-6 space-y-1">
       <li class="text-sm ink-700">{% t citytransport_privacy.s2_li1 %}</li>
       <li class="text-sm ink-700">{% t citytransport_privacy.s2_li2 %}</li>
       <li class="text-sm ink-700">{% t citytransport_privacy.s2_li3 %}</li>
@@ -62,7 +60,7 @@ lang_fr: /fr/citytransport/privacy-policy/
     <p class="text-sm ink-700 leading-relaxed mb-6">{% t citytransport_privacy.s3_body %}</p>
 
     <h2 class="ct-title font-bold text-sm tracking-wide ink-900 mt-8 mb-3">{% t citytransport_privacy.s4_title %}</h2>
-    <div class="buy pl-4 py-3 px-4 mb-6 rounded-r-lg">
+    <div class="buy ps-4 py-3 px-4 mb-6 rounded-e-lg">
       <p class="text-sm ink-700 leading-relaxed">{% t citytransport_privacy.s4_body %}</p>
     </div>
 

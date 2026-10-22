@@ -1,0 +1,548 @@
+global:
+  language: "Idioma"
+  contact: "Contato"
+  back: "← Voltar"
+  back_home: "← Início"
+  beta: "Beta"
+  copyright: "© 2026 Ygar Studio. Todos os direitos reservados."
+
+nav:
+  home: "Início"
+  privacy: "Política de Privacidade"
+
+home:
+  meta_title: "Ygar Studio — Jogos para curiosos"
+  meta_description: "Estúdio independente de jogos para celular. Sem anúncios, sem barulho. Só jogos bem-feitos."
+  tagline: "Jogos para curiosos."
+  games_label: "Nossos jogos"
+  games_title: "Já disponíveis"
+  enko_short: "Seis pistas enigmáticas. Uma resposta. Você consegue acertar antes de ficar sem pistas?"
+  enko_cta: "Conhecer →"
+  igi_short: "Uma palavra por turno para revelar o segredo. Um jogo de festa para passar de mão em mão, de 2 a 14 jogadores."
+  igi_cta: "Conhecer →"
+  citytransport_short: "Trace as linhas, melhore a mais movimentada para Expressa e mantenha a cidade em movimento."
+  citytransport_cta: "Conhecer →"
+  solitaire_short: "Quatro paciências clássicas, desfazer ilimitado, uma dica justa — sem anúncios, nunca."
+  solitaire_cta: "Conhecer →"
+  burn_short: "Monte numa wyvern vermelha e queime frotas, cidades e exércitos de quatro reinos."
+  burn_cta: "Conhecer →"
+
+enko:
+  meta_description: "Seis pistas enigmáticas. Uma resposta. Você consegue acertar antes de ficar sem pistas?"
+  page_title: "Enko Clues"
+  tagline1: "Seis pistas enigmáticas. Uma resposta."
+  tagline2: "Você sabe todas as respostas."
+  cta: "Disponível no Google Play"
+  screenshots_label: "Capturas de tela"
+  about_label: "Sobre"
+  about_title: "Um jogo de enigmas sem segredos"
+  about_body1: >
+    Cada pergunta esconde uma única resposta — uma pessoa, um lugar, uma obra de arte.
+    Você a descobre uma pista de cada vez. Comece com dois enigmas misteriosos:
+    sem datas, sem área, sem entrada fácil. Se errar, uma nova pista é revelada.
+    Quanto mais você avança, mais fácil fica — mas menos pontos você ganha.
+  about_body2: "Sem conta. Sem anúncios. Sem interrupções."
+  feat_label: "Recursos"
+  feat_title: "Feito com capricho"
+  feat1_title: "Revelação progressiva"
+  feat1_body: "Seis pistas por pergunta, de enigmáticas a quase entregues. Menos pistas = mais pontos."
+  feat2_title: "Três níveis de dificuldade"
+  feat2_body: "Fácil, Médio, Difícil — cada um com seu próprio conjunto de perguntas selecionadas a dedo."
+  feat3_title: "Sem anúncios, sem conta"
+  feat3_body: "Jogue na hora, sem cadastro. Sem interrupções."
+  feat4_title: "Várias categorias"
+  feat4_body: "Clássico, música, mangá, pacotes regionais — uma grande variedade de temas para explorar."
+  cat_label: "Conteúdo"
+  cat_title: "Centenas de perguntas feitas à mão"
+  footer_home: "Início"
+  footer_privacy: "Política de Privacidade"
+
+privacy:
+  label: "Aviso legal"
+  title: "Política de Privacidade"
+  meta: "Enko Clues — Ygar Studio — Última atualização: abril de 2026"
+  intro: >
+    O Enko Clues foi concebido para respeitar a sua privacidade.
+    O aplicativo funciona totalmente offline, não coleta dados pessoais e não contém publicidade.
+  s1_title: "1. Quem somos"
+  s1_body: >
+    O Enko Clues é publicado pela Ygar Studio, uma desenvolvedora independente.
+    Para qualquer dúvida relacionada à privacidade, entre em contato conosco em
+  s2_title: "2. Dados que não coletamos"
+  s2_intro: "A Ygar Studio não coleta, não armazena nem compartilha nenhum dos seguintes dados:"
+  s2_li1: "Informações de identidade pessoal (nome, e-mail, número de telefone)"
+  s2_li2: "Dados de localização"
+  s2_li3: "Identificadores do dispositivo ou IDs de publicidade"
+  s2_li4: "Análises de uso ou relatórios de falhas enviados aos nossos servidores"
+  s2_li5: "Comportamento no aplicativo ou telemetria de jogo"
+  s3_title: "3. Dados armazenados no seu dispositivo"
+  s3_body: >
+    O aplicativo armazena o seu progresso de jogo, estatísticas e configurações
+    <strong class="text-white font-semibold">exclusivamente no seu dispositivo</strong>
+    por meio do armazenamento local do Android. Esses dados nunca saem do seu dispositivo, a menos que você ative o salvamento na nuvem.
+  s4_title: "4. Google Play Games (salvamento na nuvem opcional)"
+  s4_body1: >
+    O Enko Clues integra opcionalmente os serviços do Google Play Games para fazer backup e sincronizar o seu
+    progresso entre dispositivos. Este recurso é
+    <strong class="text-white font-semibold">totalmente opcional</strong> — o aplicativo funciona por completo sem ele.
+  s4_body2: >
+    Quando ativado, os dados do seu jogo são transmitidos aos servidores do Google conforme os termos de privacidade do próprio Google.
+    A Ygar Studio não tem acesso à sua conta Google nem a nenhum dado que o Google armazene.
+  s4_body3: "Consulte a"
+  s4_google_link: "Política de Privacidade do Google"
+  s4_body3_end: "para mais detalhes."
+  s5_title: "5. Permissão de Internet"
+  s5_body: >
+    A permissão <code class="bg-card px-1.5 py-0.5 rounded text-xs">INTERNET</code> é
+    solicitada unicamente para a comunicação opcional com o Google Play Games.
+    Ela <strong class="text-white font-semibold">não é usada</strong> para coletar dados,
+    exibir publicidade nem contatar nenhum servidor da Ygar Studio.
+  s6_title: "6. Privacidade de crianças"
+  s6_body: "O Enko Clues não coleta intencionalmente dados de crianças menores de 13 anos. O aplicativo não exibe publicidade e não exige conta."
+  s7_title: "7. Serviços de terceiros"
+  s7_li1: "<strong class=\"text-white font-semibold\">Google Play Games Services</strong> (opcional) — somente salvamento na nuvem entre dispositivos."
+  s7_body: "Nenhum SDK de análise, rede de publicidade ou serviço de relatório de falhas está incorporado ao aplicativo."
+  s8_title: "8. Alterações a esta política"
+  s8_body: "Podemos atualizar esta política de tempos em tempos. As alterações serão publicadas aqui com a data atualizada."
+  s9_title: "9. Contato"
+
+igi:
+  meta_description: "Uma palavra por turno para revelar o segredo. Um jogo de palavras de festa para passar de mão em mão, de 2 a 14 jogadores."
+  page_title: "Igi"
+  tagline1: "Uma palavra por turno para revelar o segredo."
+  tagline2: "Um jogo de festa para passar de mão em mão, de 2 a 14."
+  cta: "Disponível no Google Play"
+  about_label: "Como jogar"
+  about_title: "Um jogo de palavras de pistas bem medidas"
+  about_body1: >
+    No seu turno, escolha uma de três cartas — cada uma mostra uma palavra, a sua dificuldade e os pontos a
+    ganhar (de 1 a 5). Um jogador dá pistas para levar os outros até essa palavra sem nunca dizê-la;
+    quando ela é encontrada, o aparelho passa adiante.
+  about_body2: >
+    Cada carta define um objetivo — encontrar a palavra em um número exato de turnos, nem antes nem
+    depois, ou dentro de um máximo, antes que os turnos acabem. Dose as suas pistas para acertar o alvo. Toda pista
+    deve estar relacionada à palavra, ou o turno é perdido. Vence quem atingir primeiro a pontuação-alvo.
+  feat_label: "Recursos"
+  feat_title: "Feito para a mesa"
+  feat1_title: "Passa e joga local"
+  feat1_body: "Multijogador de 2 a 14 em um único aparelho, passado ao redor da mesa. Não precisa de internet."
+  feat2_title: "Objetivos precisos"
+  feat2_body: "Cada carta pede a palavra em exatamente N turnos, ou em no máximo N. Dose as suas pistas com cuidado."
+  feat3_title: "Perfis e estatísticas"
+  feat3_body: "Perfis de jogadores salvos acompanham vitórias, melhores adivinhadores e rankings de pontos por partida."
+  feat4_title: "Bilíngue e offline"
+  feat4_body: "Jogue em inglês ou em francês. Sem conta, sem anúncios, sem conexão — nunca."
+
+igi_privacy:
+  label: "Aviso legal"
+  title: "Política de Privacidade"
+  meta: "Igi — Ygar Studio — Última atualização: junho de 2026"
+  intro: >
+    O Igi foi concebido para respeitar a sua privacidade. O jogo funciona totalmente offline,
+    não coleta dados pessoais e não contém publicidade.
+  s1_title: "1. Quem somos"
+  s1_body: >
+    O Igi é publicado pela Ygar Studio, uma desenvolvedora independente.
+    Para qualquer dúvida relacionada à privacidade, entre em contato conosco em
+  s2_title: "2. Dados que não coletamos"
+  s2_intro: "A Ygar Studio não coleta, não armazena nem compartilha nenhum dos seguintes dados:"
+  s2_li1: "Informações de identidade pessoal (nome, e-mail, número de telefone)"
+  s2_li2: "Dados de localização"
+  s2_li3: "Identificadores do dispositivo ou IDs de publicidade"
+  s2_li4: "Análises de uso ou relatórios de falhas enviados aos nossos servidores"
+  s2_li5: "Comportamento no aplicativo ou telemetria de jogo"
+  s3_title: "3. Dados armazenados no seu dispositivo"
+  s3_body: >
+    O jogo armazena perfis de jogadores, estatísticas e configurações
+    <strong class="font-semibold" style="color:#2A1F18">exclusivamente no seu dispositivo</strong>
+    por meio do armazenamento local do Android. Esses dados nunca saem do seu dispositivo.
+  s4_title: "4. Sem acesso à rede"
+  s4_body: >
+    O Igi funciona inteiramente offline e não exige conexão com a internet. Ele não contata nenhum servidor —
+    nem o da Ygar Studio, nem o de terceiros —, portanto nenhum dado seu é jamais transmitido.
+  s5_title: "5. Privacidade de crianças"
+  s5_body: "O Igi não coleta intencionalmente dados de crianças menores de 13 anos. O jogo não exibe publicidade e não exige conta."
+  s6_title: "6. Serviços de terceiros"
+  s6_body: "O Igi não incorpora SDKs de análise, redes de publicidade, serviços de relatório de falhas nem serviços em nuvem. É um jogo offline totalmente independente."
+  s7_title: "7. Alterações a esta política"
+  s7_body: "Podemos atualizar esta política de tempos em tempos. As alterações serão publicadas aqui com a data atualizada."
+  s8_title: "8. Contato"
+
+citytransport:
+  meta_description: "Trace linhas de transporte por cidades famosas, melhore as mais movimentadas para Expressa e mantenha a cidade em movimento."
+  page_title: "City Transport"
+  label: "Estratégia · Android"
+  tagline1: "Trace as linhas. Mantenha a cidade em movimento."
+  tagline2: "Um quebra-cabeça minimalista de redes de transporte."
+  cta: "Disponível no Google Play"
+  about_label: "A reviravolta"
+  about_title: "Toda linha começa igual — algumas viram Expressas"
+  about_body1: >
+    Estações brotam por uma cidade real e os passageiros se reúnem, cada um querendo uma estação com a forma
+    do seu destino. Você traça as linhas, coloca trens nelas e direciona a multidão. Uma estação
+    deixada superlotada além do seu cronômetro encerra a partida; ao atingir a meta de entregas, a fase é vencida
+    na hora.
+  about_body2: >
+    A escolha que decide uma partida é qual linha recebe a melhoria Expressa — mais rápida, com maior
+    capacidade, desenhada com uma borda de alerta preta e amarela. As vagas Expressas são escassas: uma nas
+    fases mais fáceis, duas nas mais difíceis. Alimente a linha melhorada com o resto da sua rede
+    e transforme uma estação movimentada em um hub para suavizar as baldeações.
+  feat_label: "Recursos"
+  feat_title: "Feito para ser lido de relance"
+  feat1_title: "Uma campanha de 20 cidades"
+  feat1_body: "De Lyon a Tóquio, cada cidade com sua própria geografia, suas águas e dificuldade crescente. Cada fase concluída rende uma nota de satisfação da rede de 1 a 100 — jogue de novo para superar o seu recorde."
+  feat2_title: "Modo Mapas"
+  feat2_body: "12 pacotes de países e 117 cidades de jogo rápido, uma corrida de pontuação sem fim com um recorde por cidade."
+  feat3_title: "Com uma mão só e minimalista"
+  feat3_body: "Arraste para traçar, faça pinça para dar zoom, mantenha pressionado para editar. Um visual de mapa de transporte limpo, feito para ser lido de relance, em sessões curtas."
+  feat4_title: "Offline, seis idiomas"
+  feat4_body: "Funciona totalmente offline. Inglês, francês, espanhol, alemão, italiano e português. Sem anúncios, sem rastreamento, sem conta."
+  maps_label: "Modo Mapas"
+  maps_title: "O mapa-múndi inteiro, um pacote por vez"
+  maps_body: >
+    Mapas é a metade sem limites do jogo: escolha um pacote de país, escolha uma cidade e jogue uma partida sem fim para
+    atingir o maior número de passageiros. 117 cidades, cada uma com a sua dificuldade.
+  maps_price: >
+    Brasil e Itália são gratuitos, e todo jogador ganha mais dois desbloqueios por conta da casa. Depois disso, um
+    pacote é uma pequena compra única, ou você pode desbloquear todos os pacotes de uma vez — os atuais e os futuros.
+
+  shots_label: "Capturas de tela"
+  shot1_alt: "Paris no dia 12 — quatro linhas, uma melhorada para Expressa com sua borda preta e amarela, e satisfação da rede de 88."
+  shot2_alt: "São Francisco — água por todos os lados, e uma rede moldada pela baía."
+  shot3_alt: "Roma — um centro denso resolvido com três hubs de integração."
+  shot4_alt: "A lista da campanha — sete cidades concluídas, a próxima aberta, as demais ainda bloqueadas."
+  shot5_alt: "Pacotes de Mapas — Brasil e Itália gratuitos desde o início, os demais a um toque de serem desbloqueados."
+  store_status: "Em teste fechado — a página no Play será aberta para todos assim que a análise for concluída."
+citytransport_privacy:
+  label: "Aviso legal"
+  title: "Política de Privacidade"
+  meta: "City Transport — Ygar Studio — Última atualização: setembro de 2026"
+  intro: >
+    O City Transport é um jogo para um jogador que funciona offline. Não coletamos dados pessoais, não exibimos
+    publicidade e não usamos análises. O único tráfego de rede que o jogo gera por conta própria é
+    o Google Play Billing, quando você compra um pacote de país.
+  s1_title: "1. Quem somos"
+  s1_body: >
+    O City Transport é publicado pela Ygar Studio, uma desenvolvedora independente.
+    Para qualquer dúvida relacionada à privacidade, entre em contato conosco em
+  s2_title: "2. Dados que não coletamos"
+  s2_intro: "A Ygar Studio não coleta, não armazena nem compartilha nenhum dos seguintes dados:"
+  s2_li1: "Informações de identidade pessoal (nome, e-mail, número de telefone)"
+  s2_li2: "Dados de localização"
+  s2_li3: "Identificadores do dispositivo ou IDs de publicidade"
+  s2_li4: "Análises de uso ou relatórios de falhas enviados aos nossos servidores"
+  s2_li5: "Comportamento no aplicativo ou telemetria de jogo"
+  s3_title: "3. Dados armazenados no seu dispositivo"
+  s3_body: >
+    As fases da campanha concluídas e as notas de satisfação, os recordes do modo Mapas, quais pacotes de país
+    estão desbloqueados e as suas configurações são salvos
+    <strong>somente no seu dispositivo</strong>, no armazenamento privado do aplicativo. Se você tiver o
+    <strong>Backup automático</strong> do Android ativado, o Android pode copiar esse salvamento para a sua própria conta Google para que
+    possa ser restaurado quando você reinstalar — isso é tratado pelo Android de acordo com as configurações da sua própria conta,
+    e a desenvolvedora nunca o recebe nem o acessa.
+  s4_title: "4. Compras no aplicativo"
+  s4_body: >
+    Alguns pacotes de país do modo Mapas podem ser desbloqueados com uma compra única. As compras são tratadas
+    <strong>inteiramente pelo Google Play Billing</strong>: os seus dados de pagamento vão para o Google, nunca para
+    nós. O aplicativo pergunta ao Google Play quais produtos a sua conta Google possui, para poder desbloqueá-los
+    novamente após uma reinstalação ou em outro dispositivo, e armazena apenas essa resposta — uma lista de pacotes
+    desbloqueados — no seu dispositivo. Não recebemos nenhuma informação de pagamento nem dados pessoais do Google
+    além dos relatórios de vendas agregados do próprio Play.
+  s5_title: "5. Permissões"
+  s5_body: >
+    O próprio aplicativo declara duas permissões: <strong>Vibração</strong>, para o retorno tátil durante o jogo,
+    e <strong>com.android.vending.BILLING</strong>, para as compras acima. A biblioteca do Google Play
+    Billing adiciona <strong>Internet</strong> e <strong>Estado da rede</strong> ao aplicativo
+    compilado, porque alcançar os servidores de pagamento do Play exige essas permissões. Nada mais no jogo usa a
+    rede: nenhum dado de jogo, nenhuma análise e nenhum dado pessoal é jamais enviado a lugar algum.
+  s6_title: "6. Privacidade de crianças"
+  s6_body: "O City Transport não coleta intencionalmente dados de crianças menores de 13 anos. Não contém conteúdo gerado pelo usuário, chat, publicidade nem conta. Contém compras opcionais no aplicativo, tratadas pelo Google Play."
+  s7_title: "7. Serviços de terceiros"
+  s7_body: "O jogo não incorpora SDKs de análise, redes de publicidade, serviços de relatório de falhas nem serviços em nuvem. O Google Play Billing é o único serviço de terceiros com o qual ele se comunica, e somente quando você faz uma compra."
+  s8_title: "8. Exclusão de dados"
+  s8_body: "Todos os dados são locais. Desinstalar o aplicativo apaga tudo, inclusive a cópia do Backup automático, de acordo com as regras do Android. Não há nada armazenado do nosso lado, portanto não há nada cuja exclusão solicitar."
+  s9_title: "9. Contato"
+
+solitaire:
+  meta_description: "Quatro paciências clássicas em uma mesa tranquila: Klondike, Spider, FreeCell e Pirâmide. Desfazer ilimitado, uma dica sempre justa, sem anúncios."
+  page_title: "Ygar Solitaire"
+  label: "Jogo de cartas · Android"
+  tagline1: "Quatro paciências clássicas, uma mesa tranquila."
+  tagline2: "Desfazer ilimitado. Uma dica justa. Sem anúncios, nunca."
+  cta: "Disponível no Google Play"
+  hero_note: >
+    Toque em uma carta para enviá-la ao melhor lugar, ou arraste-a exatamente para onde quiser. Desfazer é
+    ilimitado, uma dica está sempre a um toque, e qualquer mão pode ser reiniciada ou jogada de novo exatamente
+    como foi distribuída.
+  variants_label: "As quatro variantes"
+  variants_title: "Um motor, quatro jogos clássicos"
+  klondike_name: "Klondike"
+  klondike_tagline: "O clássico dos clássicos"
+  klondike_body: >
+    Monte as quatro fundações do Ás ao Rei. Colunas vazias só aceitam um Rei, e uma
+    sequência decrescente de cores alternadas se move de uma só vez.
+  klondike_options: "Comprar 1 ou 3 · redistribuições ilimitadas, 3, 1 ou 0"
+  spider_name: "Spider"
+  spider_tagline: "Oito sequências, dois baralhos"
+  spider_body: >
+    Dois baralhos, dez colunas. Monte oito sequências do mesmo naipe do Rei ao Ás; só uma sequência decrescente
+    do mesmo naipe se move em grupo.
+  spider_options: "1, 2 ou 4 naipes"
+  freecell_name: "FreeCell"
+  freecell_tagline: "Todas as cartas à vista, cada jogada sua"
+  freecell_body: >
+    Todas as cartas são distribuídas viradas para cima desde o início. Quatro células livres guardam uma carta cada, e
+    supermovimentos de verdade deslocam uma sequência inteira de uma vez.
+  freecell_options: "Quase toda distribuição é ganhável — nenhuma opção para ajustar"
+  pyramid_name: "Pirâmide"
+  pyramid_tagline: "Pares que somam treze"
+  pyramid_body: >
+    Limpe a pirâmide de 28 cartas formando pares de cartas expostas que somem treze — um Rei é removido
+    sozinho.
+  pyramid_options: "2, 1 ou 0 redistribuições"
+  fair_label: "Distribuições justas"
+  fair_title: "Sem embaralhamentos viciados, sem mãos escondidas"
+  fair_body1: >
+    Cada embaralhamento do jogo passa por um único gerador aleatório do motor, definido a cada distribuição. Nada está
+    armado contra você e nada é reembaralhado pelas suas costas — as regras que você vê são
+    as únicas pelas quais o motor joga.
+  fair_body2: >
+    Como cada distribuição é reproduzível, Repetir último jogo redistribui exatamente a mão anterior e
+    Reiniciar jogo devolve a atual ao movimento zero. Novo jogo distribui uma mão nova. Nada para digitar,
+    nenhum código para guardar.
+  feat_label: "Recursos"
+  feat_title: "Feito com capricho"
+  feat1_title: "Desfazer ilimitado"
+  feat1_body: "Desfaça qualquer jogada, até a distribuição inicial. Refazer a traz de volta na hora — de graça, sem penalidade e sem limite."
+  feat2_title: "Uma dica sempre justa"
+  feat2_body: "O botão Dica mostra uma jogada legal, direto das mesmas regras pelas quais o motor joga — sem solucionador, sem penalidade, sem tempo de espera."
+  feat3_title: "Fim automático"
+  feat3_body: "Quando a vitória é certa, o Fim automático joga o resto da mão em uma única cascata."
+  feat4_title: "Seus próprios recordes"
+  feat4_body: "Taxa de vitórias, melhor tempo, menor número de movimentos e sequências, acompanhados separadamente para cada variante e suas opções."
+  feat5_title: "Retoma exatamente de onde parou"
+  feat5_body: "Feche o aplicativo no meio da mão e volte ao mesmo tabuleiro, ao mesmo histórico de desfazer e à mesma pontuação."
+  feat6_title: "Quatro temas de mesa, amigáveis para daltônicos"
+  feat6_body: "Escolha esmeralda, marinho, bordô ou grafite nas Configurações; os naipes são desenhados como formas, e um baralho opcional de quatro cores os distingue ainda mais rápido."
+  free_label: "Quanto custa"
+  free_title: "Grátis. Grátis de verdade."
+  free_body1: >
+    Sem anúncios, sem compras no aplicativo, sem versão paga — nunca. O Ygar Solitaire é grátis para sempre; a
+    meta do estúdio é um jogo que valha o seu tempo, não o seu bolso.
+  free_body2: "Sem conta, sem login, nada para conectar. Cada distribuição roda inteiramente no seu dispositivo."
+
+  shots_label: "Capturas de tela"
+  shot1_alt: "Klondike no meio de uma mão sobre a mesa esmeralda, com cronômetro, contagem de movimentos e pontuação na barra superior."
+  shot2_alt: "Spider — dois baralhos distribuídos em dez colunas."
+  shot3_alt: "FreeCell — todas as cartas viradas para cima desde a distribuição, quatro células livres acima."
+  shot4_alt: "Pirâmide — limpe a pirâmide formando pares de cartas expostas que somem treze."
+  shot5_alt: "O menu — as quatro variantes e o guia de como jogar."
+  shot6_alt: "Configurações — tema da mesa, baralho de quatro cores, movimento reduzido e modo canhoto."
+  store_status: "Ainda não está no Google Play — a página entra no ar no lançamento."
+  act_new: "Novo jogo"
+  act_replay: "Repetir último jogo"
+  act_restart: "Reiniciar jogo"
+solitaire_privacy:
+  label: "Aviso legal"
+  title: "Política de Privacidade"
+  meta: "Ygar Solitaire — Ygar Studio — Última atualização: julho de 2026"
+  intro: >
+    O Ygar Solitaire é um jogo para um jogador que funciona inteiramente offline. Não coletamos dados
+    pessoais, não exibimos publicidade e não usamos análises.
+  s1_title: "1. Quem somos"
+  s1_body: >
+    O Ygar Solitaire é publicado pela Ygar Studio, uma desenvolvedora independente.
+    Para qualquer dúvida relacionada à privacidade, entre em contato conosco em
+  s2_title: "2. Dados que não coletamos"
+  s2_intro: "A Ygar Studio não coleta, não armazena nem compartilha nenhum dos seguintes dados:"
+  s2_li1: "Informações de identidade pessoal (nome, e-mail, número de telefone)"
+  s2_li2: "Dados de localização"
+  s2_li3: "Identificadores do dispositivo ou IDs de publicidade"
+  s2_li4: "Análises de uso ou relatórios de falhas enviados aos nossos servidores"
+  s2_li5: "Comportamento no aplicativo ou telemetria de jogo"
+  s2_li6: "Câmera, microfone, contatos ou arquivos fora do armazenamento próprio do aplicativo"
+  s3_title: "3. Dados armazenados no seu dispositivo"
+  s3_body: >
+    O progresso do jogo — estatísticas, configurações e o jogo interrompido com sua distribuição exata — é armazenado
+    somente no seu dispositivo, no armazenamento privado do aplicativo. Ele é removido quando você desinstala o aplicativo
+    ou limpa os dados dele. Nunca sai do seu dispositivo.
+  s4_title: "4. Acesso à rede"
+  s4_body: "O Ygar Solitaire funciona totalmente offline e não faz nenhuma chamada de rede. O aplicativo não solicita a permissão de Internet."
+  s5_title: "5. Permissões"
+  s5_body: >
+    O aplicativo declara uma única permissão: Vibração, usada somente para o toque tátil ao pegar uma carta,
+    ao posicioná-la e em jogadas ilegais. Ele não solicita nenhuma outra permissão — nem localização, nem armazenamento,
+    nem rede.
+  s6_title: "6. Privacidade de crianças"
+  s6_body: "O Ygar Solitaire não coleta intencionalmente dados de crianças menores de 13 anos. Não contém publicidade, compras, chat nem conta, e é adequado para todas as idades."
+  s7_title: "7. Serviços de terceiros"
+  s7_body: "O jogo não incorpora SDKs de análise, redes de publicidade, serviços de relatório de falhas nem serviços em nuvem de nenhum tipo."
+  s8_title: "8. Alterações a esta política"
+  s8_body: >
+    Se uma versão futura alterar qualquer um dos pontos acima — por exemplo, um salvamento opcional na nuvem —, esta
+    política será atualizada primeiro e a alteração será listada nas notas de versão do aplicativo.
+  s9_title: "9. Contato"
+
+burn:
+  meta_description: "Monte numa wyvern vermelha e queime frotas, cidades e exércitos inimigos em quatro reinos. Uma campanha 3D de voo de dragão para Android."
+  page_title: "Burn!"
+  label: "Ação com dragões · Android"
+  tagline1: "Monte o dragão. Queime os reinos."
+  tagline2: "Frotas, cidades e exércitos, uma investida por vez."
+  cta: "Disponível no Google Play"
+  hero_note: >
+    Você pilota uma wyvern vermelha a partir do seu covil na Ilha Brasa. Mergulhe para ganhar velocidade, cuspa fogo e golpeie
+    com as garras: cada investida queima uma frota, uma cidade ou um exército, e cada vitória aumenta um tesouro
+    que nunca diminui.
+  store_status: "Em teste fechado — ainda não está no Google Play para todos; a página será aberta no lançamento."
+  kingdoms_label: "Os reinos"
+  kingdoms_title: "Quatro reinos cobiçam o seu tesouro"
+  kaldor_name: "Kaldor"
+  kaldor_tagline: "Barcos-dragão e fortes marítimos"
+  kaldor_body: >
+    O maior reino: vikings e piratas, arqueiros, navios de guerra com balistas e uma nau capitânia com três balistas,
+    sob madeira cinzenta, basalto e estandartes de kraken.
+  sylvanie_name: "Sylvanie"
+  sylvanie_tagline: "Cidades nas árvores"
+  sylvanie_body: >
+    Florestas de árvores gigantes cobertas de cipós, salões construídos nas copas e as únicas águias gigantes do
+    continente — montadas para a batalha.
+  lumeria_name: "Lumeria"
+  lumeria_tagline: "A escola dos magos"
+  lumeria_body: >
+    Uma escola de magia cercada por montanhas no extremo noroeste: magos, feiticeiros de vassoura e canhões
+    arcanos, em violeta, latão e cristal.
+  ishtar_name: "Ishtar"
+  ishtar_tagline: "Zigurates e portões de lápis-lazúli"
+  ishtar_body: >
+    Uma cidade-estado calcinada pelo sol do outro lado do estreito: zigurates de tijolo cru, canais e palmeiras, defendida por
+    arqueiros, balistas, balões e um zepelim.
+  flight_label: "Como se voa"
+  flight_title: "Mergulhe, queime, suba de novo"
+  act_dive: "Mergulho"
+  act_fire: "Sopro de fogo"
+  act_claw: "Golpe de garras"
+  flight_body1: >
+    Um joystick virtual dirige, o botão Fogo cospe uma chama que mira sozinha, e o botão Ataque
+    desfere as garras. Mergulhe do alto para ganhar velocidade, rasgue um navio, rebata sem perder
+    todo o seu impulso, resvale na água e suba de novo.
+  flight_body2: >
+    A câmera de perseguição mantém a sua wyvern à vista, e a tela acompanha o seu celular na vertical ou na
+    horizontal. Cavaleiros de dragão inimigos entram na luta a partir da segunda fase.
+  feat_label: "Recursos"
+  feat_title: "Uma vida de dragão"
+  feat1_title: "Uma campanha pelo mapa"
+  feat1_body: "Doze fases de investidas e defesas, um reino por vez, terminando com os cavaleiros de dragão de Kaldor nas costas da sua própria ilha — mais fases bônus gratuitas."
+  feat2_title: "Um tesouro que só cresce"
+  feat2_body: "O ouro de cada vitória se acumula no covil. Nunca é gasto nem perdido: ele eleva o nível do seu dragão, e cada nível traz pontos para a árvore de melhorias."
+  feat3_title: "Três ultimates"
+  feat3_body: "Desbloqueie uma bola de fogo gigante, um golpe prismático que congela o tempo e um feixe de laser — um equipado por vez."
+  feat4_title: "Modos especiais"
+  feat4_body: "Ondas de Sobrevivência sem fim ao redor da Ilha Brasa, além dos modos Fogo e Dragão para cada fase depois que você a vencer."
+  feat5_title: "Bestiário e estatísticas"
+  feat5_body: "Cada inimigo que você encontra entra para o bestiário; gráficos e etiquetas acompanham quanto você queimou, arranhou e acumulou."
+  feat6_title: "Dezenove idiomas"
+  feat6_body: "Jogue em dezenove idiomas, desligue a música e os efeitos sonoros separadamente e ajuste os gráficos ao seu celular."
+  cost_label: "Quanto custa"
+  cost_title: "Grátis para voar, uma expansão opcional"
+  cost_body1: >
+    A campanha, as fases bônus e os modos especiais são gratuitos. Uma compra única opcional,
+    Reino Demoníaco, adiciona um novo país, mais fases bônus, dois chefes e
+    visuais alternativos para o dragão — comprada uma vez pelo Google Play, sem nada para renovar.
+  cost_body2: >
+    Depois do teste fechado, perder uma fase oferecerá um anúncio recompensado opcional para continuar de onde
+    você caiu, com um terço da sua vida, até duas vezes por tentativa. Você nunca precisa assistir a um. Sem
+    conta, sem login: o seu progresso fica no seu dispositivo.
+
+burn_privacy:
+  label: "Aviso legal"
+  title: "Política de Privacidade"
+  meta: "Burn! — Ygar Studio — Última atualização: 22 de outubro de 2026"
+  intro: >
+    Burn! é um jogo para um jogador. Não tem conta nem análises, e o seu progresso é salvo
+    somente no seu dispositivo. Ele se comunica com o Google Play para vender sua única expansão opcional e para
+    baixar conteúdo do jogo. Depois do teste fechado, também oferecerá anúncios recompensados opcionais por meio do
+    Google AdMob — a única parte do jogo que pode coletar identificadores do dispositivo.
+  s1_title: "1. Quem somos"
+  s1_body: >
+    Burn! (com.ygar.app.burn) é publicado pela Ygar Studio, uma desenvolvedora independente.
+    Para qualquer dúvida relacionada à privacidade, entre em contato conosco em
+  s2_title: "2. Dados que não coletamos"
+  s2_intro: "A Ygar Studio não coleta, não armazena nem compartilha nenhum dos seguintes dados:"
+  s2_li1: "Informações de identidade pessoal (nome, e-mail, número de telefone) — não há conta nem login"
+  s2_li2: "Dados de localização"
+  s2_li3: "Análises de uso ou relatórios de falhas enviados aos nossos servidores"
+  s2_li4: "Comportamento no jogo ou telemetria de jogo"
+  s2_li5: "Câmera, microfone, contatos ou arquivos fora do armazenamento próprio do aplicativo"
+  s3_title: "3. Dados armazenados no seu dispositivo"
+  s3_body: >
+    A sua progressão — tesouro, fases e missões vencidas, melhorias, ultimates, estatísticas, melhores
+    partidas de Sobrevivência —, as suas configurações (idioma, áudio, gráficos) e se você possui a expansão são
+    salvas em um único arquivo, <strong>somente no seu dispositivo</strong>, no armazenamento privado do aplicativo. Se você
+    tiver o <strong>Backup automático</strong> do Android ativado, o Android pode copiar esse arquivo para a sua própria
+    conta Google para que possa ser restaurado após uma reinstalação — isso é tratado pelo Android de acordo com as configurações da sua
+    própria conta, e a desenvolvedora nunca o recebe nem o acessa.
+  s4_title: "4. Compra no aplicativo"
+  s4_body: >
+    A expansão opcional <strong>Reino Demoníaco</strong> é uma compra única tratada
+    <strong>inteiramente pelo Google Play Billing</strong>: o Google processa o pagamento e os seus dados de pagamento
+    vão para o Google, nunca para nós. O aplicativo recebe apenas o direito de uso — se a sua conta Google
+    possui a expansão — e o lê novamente do Google Play na inicialização, de modo que ele é restaurado
+    após uma reinstalação ou em outro dispositivo. Não recebemos nenhuma informação de pagamento nem dados pessoais
+    do Google além dos relatórios de vendas agregados do próprio Play. Durante o teste fechado, a loja não é
+    contatada de forma alguma.
+  s5_title: "5. Publicidade (depois do teste fechado)"
+  s5_body1: >
+    Quando o teste fechado terminar, o Burn! usará o <strong>Google AdMob</strong> para exibir
+    <strong>anúncios recompensados</strong>, somente quando você escolher assistir a um depois de perder uma fase (para
+    continuar de onde caiu). Nada de banners, nenhum anúncio que você não tenha pedido. Para veicular esses anúncios, o AdMob pode
+    coletar e processar informações do seu dispositivo, incluindo <strong>identificadores do dispositivo, como
+    o ID de publicidade do Android</strong>, o seu endereço IP (do qual é possível derivar uma localização aproximada), informações do dispositivo e do aplicativo e as suas interações com os anúncios. O Google os usa para a veiculação de anúncios,
+    medição, prevenção de fraudes e, quando permitido e com o seu consentimento, personalização
+    de anúncios, conforme descrito nas próprias políticas do Google.
+  s5_body2: >
+    Onde a lei exigir (por exemplo, no EEE, no Reino Unido e na Suíça), o aplicativo pedirá
+    o seu consentimento antes de exibir qualquer anúncio personalizado, e você poderá alterar essa escolha depois.
+    Você pode redefinir ou excluir o seu ID de publicidade, ou desativar os anúncios personalizados, nas configurações do Android. A Ygar Studio não recebe esses dados sobre você; vemos apenas os relatórios
+    agregados do AdMob (como quantos anúncios foram exibidos).
+  s5_links: "Saiba mais:"
+  link_google_privacy: "Política de Privacidade do Google"
+  link_partner_sites: "Como o Google usa informações de aplicativos que usam os seus serviços"
+  link_admob_data: "Divulgação de dados do AdMob"
+  link_ad_id: "Configurações do ID de publicidade"
+  s6_title: "6. Acesso à rede"
+  s6_body: >
+    Além da compra e dos anúncios acima, o jogo não envia nada pela rede. Parte do conteúdo do jogo
+    é entregue pelo <strong>Google Play Asset Delivery</strong>: o Google Play o baixa
+    após a instalação, assim como faz com o próprio aplicativo. Nenhum dado de jogo, nenhuma análise e nenhum dado pessoal
+    é jamais enviado a nós.
+  s7_title: "7. Permissões"
+  s7_body: >
+    O próprio aplicativo declara uma permissão: <strong>Vibração</strong>, para o retorno tátil em
+    impactos durante o jogo. A biblioteca do Google Play Billing adiciona <strong>com.android.vending.BILLING</strong>,
+    <strong>Internet</strong> e <strong>Estado da rede</strong>, necessárias para alcançar o Google Play. Assim que
+    os anúncios forem adicionados, o SDK do AdMob também adicionará a permissão de <strong>ID de publicidade</strong>
+    (com.google.android.gms.permission.AD_ID). O jogo não solicita nenhuma permissão de localização, armazenamento, câmera,
+    microfone ou contatos.
+  s8_title: "8. Privacidade de crianças"
+  s8_body: >
+    Burn! não coleta intencionalmente dados pessoais de crianças menores de 13 anos. Não tem conta, chat
+    nem conteúdo gerado pelo usuário. As compras passam pelo Google Play e seu controle
+    parental, e os anúncios recompensados só são exibidos quando o jogador escolhe assistir a um.
+  s9_title: "9. Serviços de terceiros"
+  s9_body: >
+    Google Play Billing (compra), Google Play Asset Delivery (conteúdo do jogo) e, depois do teste
+    fechado, Google AdMob (anúncios recompensados) — todos fornecidos pelo Google LLC. O jogo não incorpora nenhum SDK de análise,
+    serviço de relatório de falhas nem salvamento na nuvem.
+  s10_title: "10. Exclusão de dados e alterações"
+  s10_body: >
+    Desinstalar o aplicativo ou limpar os dados dele apaga o seu salvamento; nada fica armazenado do nosso lado, portanto
+    não há nada cuja exclusão solicitar. Os dados processados pelo Google são regidos pelos
+    controles do próprio Google (vinculados acima). Se uma versão futura alterar qualquer um dos pontos acima, esta política será
+    atualizada primeiro e a alteração será indicada nas notas de versão do aplicativo.
+  s11_title: "11. Contato"
+
+notfound:
+  title: "404 — Perdido no Arquivo das Tábuas"
+  eyebrow: "Erro · 404"
+  cta: "Voltar ao estúdio"

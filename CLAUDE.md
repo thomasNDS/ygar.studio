@@ -8,7 +8,20 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
   `assets/<app>/screenshots/`, a card in the home "Our Games" grid, and a link in the shared
   footer (`_layouts/default.html` — every game, not just the first two).
 - All pages use **Tailwind CSS CDN** with a shared custom config (colors + font families).
-- **Bilingual** EN/FR via the `jekyll-multiple-languages-plugin` (`{% t namespace.key %}`, `/fr/` path prefix, `lang_en` / `lang_fr` front-matter) — NOT a JS toggle.
+- **Site languages = Burn app languages; every page in every language** (owner ruling 2026-10-22).
+  The list is Burn's `SUPPORTED` in `D:\dev\burn\game\scripts\autoload\i18n.gd` (19 today);
+  `_config.yml` `languages` mirrors it. Add a language there → add it here, with a full
+  `_i18n/<code>.yml` (home, app pages, privacy policies, nav/footer, 404). Privacy text must stay
+  legally equivalent to EN: no clause added or dropped.
+- i18n via `jekyll-multiple-languages-plugin` (`{% t namespace.key %}`), NOT a JS toggle. EN is the
+  default at the root (Play Console links those URLs — never move them); others under `/<code>/`.
+  Links: `lp | append: "/path/" | relative_url` (`lp` = `""` or `/<code>`). Titles/descriptions come
+  from `title_key`/`description_key` front-matter, rendered by the layout's own head tags.
+- The layout carries the switcher, hreflang, `dir="rtl"` for `rtl_languages` (ar), and the
+  `script_fonts` override (ar/hi/ja/ko/zh/vi/ru/uk — the decorative faces lack those scripts; brand
+  marks opt out with `keep-font`). Use logical utilities (`ms-`/`ps-`/`rounded-e-`,
+  `border-inline-start`) so RTL mirrors. Text joined around a link/email uses `{{ sp }}`,
+  `{{ comma }}`, `{{ period }}` (from `_config.yml` `punctuation`: ja/zh have no spaces, 。、).
 - The **studio shell is shared and constant**: `_layouts/default.html` nav + footer use the dark-lapis studio chrome and the gold Macondo "Ygar" wordmark on every page.
 
 ### Per-app identity (SPEC)
@@ -17,7 +30,7 @@ Each app page must reflect **its own app's** look so it reads as that product, n
 
 - **Pull the palette, fonts, and mood from the app's own `docs/DESIGN.md`** (in its Android repo). Use inline styles / a scoped `<style>` since the Tailwind config only holds the default (Enko) tokens.
 - **Gameplay copy comes from the app itself** — store `description_{en,fr}.md` and the in-app tutorial/didacticiel strings (`values*/strings.xml`) — so the site matches the real rules (e.g. player counts, objectives). Keep numbers in sync with the app (`MAX_PLAYERS` etc.).
-- Keep EN + FR i18n keys in sync (1:1 in `_i18n/en.yml` and `_i18n/fr.yml`).
+- Keep every `_i18n/<code>.yml` 1:1 with `en.yml` (same keys, no empty values).
 
 | App | Page identity | Source repo |
 |---|---|---|
@@ -167,7 +180,7 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
 - **Burn!** is the only one with ads: Play Billing (extension), Play Asset Delivery, and an AdMob
   section written as it will apply after the closed test (advertising ID, consent, Google links).
   Re-check it against the app's manifest/`build.gradle.kts` when AdMob actually lands.
-- **Both languages must be kept in sync** when updating policy text.
+- **Every language must be kept in sync** when updating policy text.
 - City Transport's policy is a MIRROR: the source of truth is `docs/legal/privacy-policy.md` in
   the app repo, and the app links here (`PRIVACY_URL` in `game/scripts/ui/settings.gd`). Change
   one, change the other.

@@ -1,6 +1,5 @@
 global:
-  lang_en: "EN"
-  lang_fr: "FR"
+  language: "Langue"
   contact: "Contact"
   back: "← Retour"
   back_home: "← Accueil"
@@ -12,6 +11,8 @@ nav:
   privacy: "Politique de confidentialité"
 
 home:
+  meta_title: "Ygar Studio — Des jeux pour les curieux"
+  meta_description: "Studio indépendant de jeux mobiles. Pas de pubs, pas de bruit. Juste des jeux soignés."
   tagline: "Des jeux pour les curieux."
   games_label: "Nos Jeux"
   games_title: "Disponible maintenant"
@@ -27,6 +28,7 @@ home:
   burn_cta: "Découvrir →"
 
 enko:
+  meta_description: "Six indices énigmatiques. Une seule réponse. Saurez-vous la trouver avant d'épuiser vos indices ?"
   page_title: "Enko Clues"
   tagline1: "Six indices énigmatiques. Une réponse."
   tagline2: "Vous connaissez toutes les réponses."
@@ -111,6 +113,7 @@ privacy:
   s9_title: "9. Contact"
 
 igi:
+  meta_description: "Un mot par tour pour révéler le secret. Un jeu de mots à faire tourner, de 2 à 14 joueurs."
   page_title: "Igi"
   tagline1: "Un seul mot par tour pour révéler le secret."
   tagline2: "Un jeu à faire tourner, de 2 à 14 joueurs."
@@ -173,6 +176,7 @@ igi_privacy:
   s8_title: "8. Contact"
 
 citytransport:
+  meta_description: "Tracez des lignes de transport dans des villes célèbres, passez les plus chargées en Express et gardez la ville en mouvement."
   page_title: "City Transport"
   label: "Stratégie · Android"
   tagline1: "Tracez les lignes. Faites circuler la ville."
@@ -272,6 +276,7 @@ citytransport_privacy:
   s9_title: "9. Contact"
 
 solitaire:
+  meta_description: "Quatre solitaires classiques sur une table paisible : Klondike, Spider, FreeCell et Pyramide. Annulations illimitées, un indice toujours honnête, aucune pub."
   page_title: "Ygar Solitaire"
   label: "Jeu de cartes · Android"
   tagline1: "Quatre solitaires classiques, une table paisible."
@@ -393,6 +398,7 @@ solitaire_privacy:
   s9_title: "9. Contact"
 
 burn:
+  meta_description: "Chevauchez une vouivre rouge et brûlez flottes, villes et armées ennemies à travers quatre royaumes. Une campagne de vol à dos de dragon en 3D pour Android."
   page_title: "Burn!"
   label: "Action dragon · Android"
   tagline1: "Chevauchez le dragon. Brûlez les royaumes."
@@ -561,3 +567,8 @@ burn_privacy:
     ces points, cette politique sera mise à jour en premier et le changement indiqué dans les notes
     de version de l'application.
   s11_title: "11. Contact"
+
+notfound:
+  title: "404 — Perdu dans les archives des tablettes"
+  eyebrow: "Erreur · 404"
+  cta: "Retour au studio"
