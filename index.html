@@ -20,7 +20,7 @@ lang_fr: /fr/
   "description": "{{ site.description }}"
 }
 </script>
-{% if site.lang == "fr" %}{% assign enko_url = "/fr/enko/" %}{% assign igi_url = "/fr/igi/" %}{% assign citytransport_url = "/fr/citytransport/" %}{% assign solitaire_url = "/fr/solitaire/" %}{% else %}{% assign enko_url = "/enko/" %}{% assign igi_url = "/igi/" %}{% assign citytransport_url = "/citytransport/" %}{% assign solitaire_url = "/solitaire/" %}{% endif %}
+{% if site.lang == "fr" %}{% assign enko_url = "/fr/enko/" %}{% assign igi_url = "/fr/igi/" %}{% assign citytransport_url = "/fr/citytransport/" %}{% assign solitaire_url = "/fr/solitaire/" %}{% assign burn_url = "/fr/burn/" %}{% else %}{% assign enko_url = "/enko/" %}{% assign igi_url = "/igi/" %}{% assign citytransport_url = "/citytransport/" %}{% assign solitaire_url = "/solitaire/" %}{% assign burn_url = "/burn/" %}{% endif %}
 
 <style>
   @keyframes ygar-twinkle { 0%,100% { opacity:.15; } 50% { opacity:.9; } }
@@ -259,6 +259,22 @@ lang_fr: /fr/
         <div class="font-serif text-sm text-muted">{% t home.solitaire_short %}</div>
         <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
           {% t home.solitaire_cta %}
+        </div>
+      </div>
+    </a>
+
+    <a href="{{ burn_url | relative_url }}"
+       class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
+      <img src="{{ '/assets/burn-icon.png' | relative_url }}" alt="Burn!" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center gap-2 mb-1">
+          <div class="font-display text-xl tracking-wide text-white">Burn!</div>
+          <span class="px-2 py-0.5 rounded text-[9px] tracking-[0.18em] uppercase font-sans flex-shrink-0"
+                style="border:1px solid rgba(212,169,71,0.5);color:#D4A947">{% t global.beta %}</span>
+        </div>
+        <div class="font-serif text-sm text-muted">{% t home.burn_short %}</div>
+        <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
+          {% t home.burn_cta %}
         </div>
       </div>
     </a>

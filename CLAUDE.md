@@ -6,7 +6,7 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
 
 - Each app gets its own subfolder (`enko/`, `igi/`, future apps follow the same pattern). Every app has `index.html` + `privacy-policy.html`, an `<app>:` i18n namespace (+ a `<app>_privacy:` one), an icon SVG in `assets/`, a screenshot carousel fed from
   `assets/<app>/screenshots/`, a card in the home "Our Games" grid, and a link in the shared
-  footer (`_layouts/default.html` — all four games, not just the first two).
+  footer (`_layouts/default.html` — every game, not just the first two).
 - All pages use **Tailwind CSS CDN** with a shared custom config (colors + font families).
 - **Bilingual** EN/FR via the `jekyll-multiple-languages-plugin` (`{% t namespace.key %}`, `/fr/` path prefix, `lang_en` / `lang_fr` front-matter) — NOT a JS toggle.
 - The **studio shell is shared and constant**: `_layouts/default.html` nav + footer use the dark-lapis studio chrome and the gold Macondo "Ygar" wordmark on every page.
@@ -24,6 +24,7 @@ Each app page must reflect **its own app's** look so it reads as that product, n
 | **Enko Clues** | Dark lapis page (`#050D1F`), **purple** accent (`#7C3AED`), Noto Serif body. Matches the shared default config. | `C:\Users\Sesa725153\AndroidStudioProjects\enko` |
 | **City Transport** | **Printed transit plan**: warm paper page (`#f4f1e9`), dark-ink text (`#2c3542`/`#1f2733`), water-blue rules (`#a7cbe8`), teal-slate eyebrows (`#315963`), white map tiles with `#dcd6c8` borders, green signal CTA (`#1fa45b`). Line hues (metro blue `#2569cd`, green, amber) are **accents only** — in the game a hue means a line, so they must never become page furniture. Titles **Noto Sans** with wide tracking, not Metamorphous: a decorative face fights a schematic map. | `C:\Users\Sesa725153\AndroidStudioProjects\CityTransport` |
 | **Ygar Solitaire** | **The card table**: deep green ground (`#0C2B25`→`#0F3D33`), paper card faces (`#F6F1E6`), ink text (`#1E2126`), the studio gold (`#D4A832`) used only as a rule/accent, red (`#B93F36`) for the red suits and hint teal (`#3E8E7E`) for links. Noto Sans throughout — the app reserves Macondo Swash Caps for its splash wordmark, so the studio's Metamorphous title face is deliberately unused here. | `C:\Users\Sesa725153\AndroidStudioProjects\solitaire` |
+| **Burn!** | **Forged lair**: wine-black page (`#12080a`→`#1d0a0e`), forged-wine sheets (`#3b151c`→`#1d0a0e`) in an iron band (`#1e1415`), raised surfaces `#241719`, bone ink (`#f4ead6`), dragon-red plaques (`#a3241f`/`#c0352a`), ember eyebrows (`#e2562b`), ember gold (`#e8b23a`) only for rims, links and the one CTA — the 70/20/10 of the app's `game/scripts/ui/ui_kit.gd`. Titles **Kurale** (the game's UI face, loaded by the page itself), body Noto Sans. | `D:\dev\burn` |
 | **Igi** | **Cream parchment** page (`#F5EBD6`→`#E8D9B8`→`#C9B084`), **ink-sepia** text (`#4A3A2E`/`#2A1F18`), **slate/gold** chrome cards (`#1A2237`/`#222C44` + `#C9A24B`), **gold stone-seal** CTA, joker-hat mascot, harlequin-diamond dividers, jewel accents. Titles **Metamorphous**, body **Noto Sans** — **Noto Serif is banned** (mirrors the app's font rule). | `C:\Users\Sesa725153\AndroidStudioProjects\igi` |
 
 ## Screenshots
@@ -40,12 +41,12 @@ small text).
 
 ## Pre-launch apps
 
-City Transport and Ygar Solitaire are not on Play yet, so
-`play.google.com/store/apps/details?id=...` **404s** for both. Both pages keep the link (it becomes
+City Transport, Ygar Solitaire and Burn! are not on Play yet, so
+`play.google.com/store/apps/details?id=...` **404s** for them. Their pages keep the link (it becomes
 correct on publish) and carry a `<app>.store_status` line under the CTA saying where the app
 actually is. Drop that line when the listing goes public.
 
-Both also carry a **Beta** badge (`global.beta`) — on their home card, in studio gold, and on
+They also carry a **Beta** badge (`global.beta`) — on their home card, in studio gold, and on
 their own page beside the eyebrow, drawn in that page's own chip colours. Remove the badge
 and the status line together when a game reaches production.
 
@@ -135,6 +136,16 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
   exist; City Transport had shipped the same bug. Both now point here.
 - **Source assets**: `C:\Users\Sesa725153\AndroidStudioProjects\solitaire`
 
+**Burn!**
+- **Package**: `com.ygar.app.burn`
+- **Play Store**: **closed test** (2026-10-22), no public listing — pre-launch pattern above.
+- **Icon**: `assets/burn-icon.png` — the app's own `app/src/main/res/mipmap-xxxhdpi/ic_launcher.png`
+  copied as is (192 px), never redrawn.
+- **Monetization** (app `docs/spec/monetization.md`): one paid extension, *The Demon Kingdom*
+  (FR *Le Royaume des démons*), via Play Billing; AdMob rewarded ads planned after the closed test.
+  No screenshot carousel yet: add one from real 720x1280 frames when the store set exists.
+- **Source assets**: `D:\dev\burn`
+
 **Igi**
 - **Package**: `com.ygar.app.igi`
 - **Play Store**: `https://play.google.com/store/apps/details?id=com.ygar.app.igi`
@@ -148,11 +159,14 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
 
 - One per app: `enko/privacy-policy.html` (`privacy:` namespace), `igi/privacy-policy.html`
   (`igi_privacy:`), `citytransport/privacy-policy.html` (`citytransport_privacy:`) and
-  `solitaire/privacy-policy.html` (`solitaire_privacy:`).
+  `solitaire/privacy-policy.html` (`solitaire_privacy:`) and `burn/privacy-policy.html` (`burn_privacy:`).
 - Enko covers optional Google Play Games cloud save + INTERNET permission; Igi is fully offline
   (no network access, no cloud, no third-party services); **City Transport** is offline too but
   has **in-app purchases**, so its policy carries a Play Billing section and declares the
   `com.android.vending.BILLING` permission alongside `VIBRATE`.
+- **Burn!** is the only one with ads: Play Billing (extension), Play Asset Delivery, and an AdMob
+  section written as it will apply after the closed test (advertising ID, consent, Google links).
+  Re-check it against the app's manifest/`build.gradle.kts` when AdMob actually lands.
 - **Both languages must be kept in sync** when updating policy text.
 - City Transport's policy is a MIRROR: the source of truth is `docs/legal/privacy-policy.md` in
   the app repo, and the app links here (`PRIVACY_URL` in `game/scripts/ui/settings.gd`). Change

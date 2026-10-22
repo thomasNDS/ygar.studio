@@ -1,0 +1,202 @@
+---
+layout: default
+title: "Burn!"
+description: "Ride a red wyvern and burn enemy fleets, towns and armies across four kingdoms. A 3D dragon-flight campaign for Android."
+sticky_nav: true
+sitemap:
+  priority: 0.9
+lang_en: /burn/
+lang_fr: /fr/burn/
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Burn!",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "description": "A 3D dragon-flight game: ride a red wyvern, burn enemy fleets, towns and armies across four kingdoms, and pile up a treasure that only grows. Free campaign, one optional paid extension.",
+  "url": "{{ site.url }}{{ site.baseurl }}/burn/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.ygar.app.burn",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Ygar Studio"
+  }
+}
+</script>
+{% if site.lang == "fr" %}{% assign privacy_url = "/fr/burn/privacy-policy/" %}{% assign home_url = "/fr/" %}{% else %}{% assign privacy_url = "/burn/privacy-policy/" %}{% assign home_url = "/" %}{% endif %}
+
+{% comment %}
+  Burn! carries its OWN identity, straight from the app's UI tokens (game/scripts/ui/ui_kit.gd,
+  docs/spec/art.md "UI chrome"): Dark Tower's forged frame in Burn's anchors — dark wine and
+  forged iron 70 (#12080a page, #3b151c/#1d0a0e sheet ramp, #1e1415 iron band, #241719 surface),
+  dragon red 20 (#a3241f, the title plaque), ember gold 10 (#e8b23a: rims and the one primary),
+  bone ink (#f4ead6). Titles in Kurale, the game's UI face; Macondo Swash Caps stays the splash's.
+{% endcomment %}
+<link href="https://fonts.googleapis.com/css2?family=Kurale&display=swap" rel="stylesheet"/>
+<style>
+  .brn { background:linear-gradient(180deg,#12080a 0%,#1d0a0e 45%,#12080a 100%); color:#f4ead6; }
+  .brn-title { font-family:'Kurale','Noto Serif',serif; font-weight:400; letter-spacing:.01em; }
+  .brn-eyebrow { font-family:'Noto Sans',system-ui,sans-serif; letter-spacing:.22em; color:#e2562b; }
+  .brn .bone { color:#f4ead6; } .brn .muted { color:rgba(244,234,214,.66); }
+  .brn .rule { border-top:1px solid rgba(232,178,58,.16); }
+  /* a forged sheet: wine ramp inside a dark iron band with a faint gold rim */
+  .brn-sheet { background:linear-gradient(180deg,#3b151c 0%,#1d0a0e 100%); border:3px solid #1e1415;
+               box-shadow:0 0 0 1px rgba(232,178,58,.45), 0 10px 26px rgba(0,0,0,.45); border-radius:14px; }
+  /* quiet raised surface: cards and secondary panels */
+  .brn-bar { background:#241719; border:1px solid rgba(232,178,58,.26); }
+  /* the dragon-red title plaque */
+  .brn-plaque { background:linear-gradient(180deg,#c0352a 0%,#661015 100%); color:#f4ead6; }
+  /* gold CTA — the one primary */
+  .brn-cta { background:#e8b23a; color:#1a0d04; box-shadow:0 3px 0 #9a6a24; }
+  .brn-cta:hover { background:#ffd36b; }
+  .brn-ghost { border:1px solid rgba(232,178,58,.55); color:#e8b23a; }
+  .brn-ghost:hover { background:rgba(232,178,58,.10); }
+  .brn-chip { background:rgba(226,86,43,.16); color:#f29a2e; }
+</style>
+
+<div class="brn">
+
+  <!-- HERO -->
+  <section class="max-w-4xl mx-auto px-6 pt-16 pb-14">
+    <div class="flex flex-col sm:flex-row sm:items-center gap-8">
+      <img src="{{ '/assets/burn-icon.png' | relative_url }}" alt="Burn!" width="192" height="192"
+           class="w-24 h-24 rounded-3xl flex-shrink-0" style="box-shadow:0 8px 24px rgba(0,0,0,.5)"/>
+      <div>
+        <div class="flex items-center gap-3 mb-3">
+          <p class="brn-eyebrow text-[11px] uppercase">{% t burn.label %}</p>
+          <span class="brn-chip px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase">{% t global.beta %}</span>
+        </div>
+        <h1 class="brn-title text-4xl bone leading-tight mb-2">{% t burn.tagline1 %}</h1>
+        <p class="brn-title text-xl muted">{% t burn.tagline2 %}</p>
+      </div>
+    </div>
+
+    <p class="mt-8 text-sm muted leading-relaxed max-w-2xl">{% t burn.hero_note %}</p>
+
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="https://play.google.com/store/apps/details?id=com.ygar.app.burn"
+         target="_blank" rel="noopener"
+         class="brn-cta inline-flex items-center gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3.18 23.76a2 2 0 0 0 2.04-.15l11.62-6.72-2.6-2.6L3.18 23.76zm17.3-11.53L17.7 10.6 14.9 13.4l2.8 2.8 2.78-1.6a1.53 1.53 0 0 0 0-2.37zM3.05.24A1.5 1.5 0 0 0 2 1.64v20.72a1.5 1.5 0 0 0 1.05 1.4l12.17-12.17L3.05.24zm11.85 10.84L5.22.39l11.62 6.72-2.94 2.97z"/>
+        </svg>
+        <span>{% t burn.cta %}</span>
+      </a>
+      <a href="{{ privacy_url | relative_url }}"
+         class="brn-ghost inline-block px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+        {% t nav.privacy %}
+      </a>
+    </div>
+
+    {% comment %}Pre-launch (closed test): the Play URL 404s for the public today, so the page
+       says so instead of sending visitors to a Google error page.{% endcomment %}
+    <p class="text-xs muted mt-4">{% t burn.store_status %}</p>
+  </section>
+
+  <!-- THE KINGDOMS -->
+  <section class="max-w-4xl mx-auto px-6 py-14 rule">
+    <p class="brn-eyebrow text-[11px] uppercase mb-3">{% t burn.kingdoms_label %}</p>
+    <h2 class="brn-title text-2xl bone mb-10">{% t burn.kingdoms_title %}</h2>
+
+    <div class="grid gap-5 sm:grid-cols-2">
+
+      <div class="brn-sheet p-6">
+        <div class="brn-title text-lg bone">{% t burn.kaldor_name %}</div>
+        <div class="text-xs italic mt-0.5 mb-3" style="color:#e8b23a">{% t burn.kaldor_tagline %}</div>
+        <p class="text-sm muted leading-relaxed">{% t burn.kaldor_body %}</p>
+      </div>
+
+      <div class="brn-sheet p-6">
+        <div class="brn-title text-lg bone">{% t burn.sylvanie_name %}</div>
+        <div class="text-xs italic mt-0.5 mb-3" style="color:#e8b23a">{% t burn.sylvanie_tagline %}</div>
+        <p class="text-sm muted leading-relaxed">{% t burn.sylvanie_body %}</p>
+      </div>
+
+      <div class="brn-sheet p-6">
+        <div class="brn-title text-lg bone">{% t burn.lumeria_name %}</div>
+        <div class="text-xs italic mt-0.5 mb-3" style="color:#e8b23a">{% t burn.lumeria_tagline %}</div>
+        <p class="text-sm muted leading-relaxed">{% t burn.lumeria_body %}</p>
+      </div>
+
+      <div class="brn-sheet p-6">
+        <div class="brn-title text-lg bone">{% t burn.ishtar_name %}</div>
+        <div class="text-xs italic mt-0.5 mb-3" style="color:#e8b23a">{% t burn.ishtar_tagline %}</div>
+        <p class="text-sm muted leading-relaxed">{% t burn.ishtar_body %}</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW IT FLIES -->
+  <section class="max-w-4xl mx-auto px-6 py-14 rule">
+    <p class="brn-eyebrow text-[11px] uppercase mb-3">{% t burn.flight_label %}</p>
+    <h2 class="brn-title text-2xl bone mb-6">{% t burn.flight_title %}</h2>
+    <div class="brn-bar rounded-xl p-6">
+      <div class="flex flex-wrap gap-2 mb-4">
+        <span class="brn-chip px-3 py-1.5 rounded text-xs tracking-wide">{% t burn.act_dive %}</span>
+        <span class="brn-chip px-3 py-1.5 rounded text-xs tracking-wide">{% t burn.act_fire %}</span>
+        <span class="brn-chip px-3 py-1.5 rounded text-xs tracking-wide">{% t burn.act_claw %}</span>
+      </div>
+      <p class="text-sm muted leading-relaxed mb-3">{% t burn.flight_body1 %}</p>
+      <p class="text-sm muted leading-relaxed">{% t burn.flight_body2 %}</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="max-w-4xl mx-auto px-6 py-14 rule">
+    <p class="brn-eyebrow text-[11px] uppercase mb-3">{% t burn.feat_label %}</p>
+    <h2 class="brn-title text-2xl bone mb-10">{% t burn.feat_title %}</h2>
+
+    <div class="grid gap-5 sm:grid-cols-2">
+      <div class="brn-bar p-6 rounded-xl">
+        <div class="brn-plaque inline-block px-2 py-1 rounded text-[10px] tracking-widest uppercase mb-3">01</div>
+        <div class="brn-title text-base bone mb-2">{% t burn.feat1_title %}</div>
+        <p class="text-sm muted leading-relaxed">{% t burn.feat1_body %}</p>
+      </div>
+      <div class="brn-bar p-6 rounded-xl">
+        <div class="brn-plaque inline-block px-2 py-1 rounded text-[10px] tracking-widest uppercase mb-3">02</div>
+        <div class="brn-title text-base bone mb-2">{% t burn.feat2_title %}</div>
+        <p class="text-sm muted leading-relaxed">{% t burn.feat2_body %}</p>
+      </div>
+      <div class="brn-bar p-6 rounded-xl">
+        <div class="brn-plaque inline-block px-2 py-1 rounded text-[10px] tracking-widest uppercase mb-3">03</div>
+        <div class="brn-title text-base bone mb-2">{% t burn.feat3_title %}</div>
+        <p class="text-sm muted leading-relaxed">{% t burn.feat3_body %}</p>
+      </div>
+      <div class="brn-bar p-6 rounded-xl">
+        <div class="brn-plaque inline-block px-2 py-1 rounded text-[10px] tracking-widest uppercase mb-3">04</div>
+        <div class="brn-title text-base bone mb-2">{% t burn.feat4_title %}</div>
+        <p class="text-sm muted leading-relaxed">{% t burn.feat4_body %}</p>
+      </div>
+      <div class="brn-bar p-6 rounded-xl">
+        <div class="brn-plaque inline-block px-2 py-1 rounded text-[10px] tracking-widest uppercase mb-3">05</div>
+        <div class="brn-title text-base bone mb-2">{% t burn.feat5_title %}</div>
+        <p class="text-sm muted leading-relaxed">{% t burn.feat5_body %}</p>
+      </div>
+      <div class="brn-bar p-6 rounded-xl">
+        <div class="brn-plaque inline-block px-2 py-1 rounded text-[10px] tracking-widest uppercase mb-3">06</div>
+        <div class="brn-title text-base bone mb-2">{% t burn.feat6_title %}</div>
+        <p class="text-sm muted leading-relaxed">{% t burn.feat6_body %}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT IT COSTS -->
+  <section class="max-w-4xl mx-auto px-6 py-14 pb-20">
+    <p class="brn-eyebrow text-[11px] uppercase mb-3">{% t burn.cost_label %}</p>
+    <h2 class="brn-title text-2xl bone mb-6">{% t burn.cost_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-4">{% t burn.cost_body1 %}</p>
+    <p class="text-sm muted leading-relaxed">{% t burn.cost_body2 %}</p>
+
+    <p class="text-xs mt-10">
+      <a href="{{ home_url | relative_url }}" class="hover:underline" style="color:#e8b23a">{% t global.back_home %}</a>
+    </p>
+  </section>
+
+</div>

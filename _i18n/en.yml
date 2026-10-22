@@ -23,6 +23,8 @@ home:
   citytransport_cta: "Discover →"
   solitaire_short: "Four classic solitaires, unlimited undo, a fair hint — no ads, ever."
   solitaire_cta: "Discover →"
+  burn_short: "Ride a red wyvern and burn fleets, towns and armies across four kingdoms."
+  burn_cta: "Discover →"
 
 enko:
   page_title: "Enko Clues"
@@ -375,3 +377,163 @@ solitaire_privacy:
     If a future version changes any of the above — for example an optional cloud save — this
     policy will be updated first and the change listed in the app's release notes.
   s9_title: "9. Contact"
+
+burn:
+  page_title: "Burn!"
+  label: "Dragon Action · Android"
+  tagline1: "Ride the dragon. Burn the kingdoms."
+  tagline2: "Fleets, towns and armies, one raid at a time."
+  cta: "Get it on Google Play"
+  hero_note: >
+    You fly a red wyvern from its lair on Ember Isle. Dive for speed, breathe fire and strike
+    with your claws: every raid burns a fleet, a town or an army, and every win swells a treasure
+    that never shrinks.
+  store_status: "In closed test — not on Google Play for everyone yet; the listing opens at launch."
+  kingdoms_label: "The kingdoms"
+  kingdoms_title: "Four kingdoms covet your hoard"
+  kaldor_name: "Kaldor"
+  kaldor_tagline: "Longships and sea forts"
+  kaldor_body: >
+    The largest kingdom: Vikings and pirates, archers, ballista warships and a three-ballista
+    flagship, under grey timber, basalt and kraken banners.
+  sylvanie_name: "Sylvanie"
+  sylvanie_tagline: "Cities in the trees"
+  sylvanie_body: >
+    Forests of giant vine-hung trees, halls built in the canopy, and the only giant eagles on the
+    continent — ridden into battle.
+  lumeria_name: "Lumeria"
+  lumeria_tagline: "The wizards' school"
+  lumeria_body: >
+    A school of magic ringed by mountains in the far north-west: mages, broom wizards and arcane
+    cannons, in violet, brass and crystal.
+  ishtar_name: "Ishtar"
+  ishtar_tagline: "Ziggurats and lapis gates"
+  ishtar_body: >
+    A sun-baked city-state across the strait: mudbrick ziggurats, canals and palms, defended by
+    archers, ballistae, balloons and a zeppelin.
+  flight_label: "How it flies"
+  flight_title: "Dive, burn, climb again"
+  act_dive: "Dive"
+  act_fire: "Fire breath"
+  act_claw: "Claw strike"
+  flight_body1: >
+    A virtual stick steers, the Fire button breathes a flame that aims itself, and the Attack
+    button swings the claws. Dive from height for speed, rake a ship, bounce off without losing
+    all your momentum, skim the water and climb again.
+  flight_body2: >
+    The chase camera keeps your wyvern in view, and the screen follows your phone in portrait or
+    landscape. Enemy dragon riders join the fight from the second level.
+  feat_label: "Features"
+  feat_title: "A dragon's life"
+  feat1_title: "A campaign across the map"
+  feat1_body: "Twelve levels of raids and defences, one kingdom at a time, ending with Kaldor's dragon riders at the shores of your own island — plus free bonus levels."
+  feat2_title: "A treasure that only grows"
+  feat2_body: "Gold from every win piles up in the lair. It is never spent and never lost: it raises your dragon's level, and each level brings points for the augment tree."
+  feat3_title: "Three ultimates"
+  feat3_body: "Unlock a giant fireball, a prismatic strike that freezes time, and a laser beam — one equipped at a time."
+  feat4_title: "Special modes"
+  feat4_body: "Endless Survival waves around Ember Isle, plus Fire and Dragon modes for every level once you have won it."
+  feat5_title: "Bestiary and statistics"
+  feat5_body: "Every enemy you meet joins the bestiary; charts and tags track how much you burned, clawed and hoarded."
+  feat6_title: "Nineteen languages"
+  feat6_body: "Play in nineteen languages, switch music and sound effects off one by one, and tune the graphics to your phone."
+  cost_label: "What it costs"
+  cost_title: "Free to fly, one optional extension"
+  cost_body1: >
+    The campaign, the bonus levels and the special modes are free. One optional one-time
+    purchase, The Demon Kingdom, adds a new country, more bonus levels, two bosses and
+    alternative dragon skins — bought once through Google Play, nothing to renew.
+  cost_body2: >
+    After the closed test, losing a level will offer an optional rewarded ad to continue where you
+    fell, with a third of your life, up to twice per attempt. You never have to watch one. No
+    account, no sign-in: your progress stays on your device.
+
+burn_privacy:
+  label: "Legal"
+  title: "Privacy Policy"
+  meta: "Burn! — Ygar Studio — Last updated: 22 October 2026"
+  intro: >
+    Burn! is a single-player game. It has no account and no analytics, and your progress is saved
+    only on your device. It talks to Google Play to sell its one optional extension and to
+    download game content. After the closed test it will also offer optional rewarded ads through
+    Google AdMob — the only part of the game that may collect device identifiers.
+  s1_title: "1. Who we are"
+  s1_body: >
+    Burn! (com.ygar.app.burn) is published by Ygar Studio, an independent developer.
+    For any privacy-related question, contact us at
+  s2_title: "2. Data we do not collect"
+  s2_intro: "Ygar Studio does not collect, store, or share any of the following:"
+  s2_li1: "Personal identity information (name, email, phone number) — there is no account or sign-in"
+  s2_li2: "Location data"
+  s2_li3: "Usage analytics or crash reports sent to our servers"
+  s2_li4: "In-game behaviour or gameplay telemetry"
+  s2_li5: "Camera, microphone, contacts or files outside the app's own storage"
+  s3_title: "3. Data stored on your device"
+  s3_body: >
+    Your progression — treasure, levels and missions won, augments, ultimates, statistics, best
+    Survival runs — your settings (language, audio, graphics) and whether you own the extension are
+    saved in one file, <strong>only on your device</strong>, in the app's private storage. If you
+    have Android <strong>Auto Backup</strong> enabled, Android may copy that file to your own
+    Google account so it can be restored after a reinstall — that is handled by Android under your
+    own account settings, and the developer never receives or accesses it.
+  s4_title: "4. In-app purchase"
+  s4_body: >
+    The optional extension <strong>The Demon Kingdom</strong> is a one-time purchase handled
+    <strong>entirely by Google Play Billing</strong>: Google processes the payment and your payment
+    details go to Google, never to us. The app only receives the entitlement — whether your Google
+    account owns the extension — and re-reads it from Google Play at start-up, so it is restored
+    after a reinstall or on another device. We receive no payment information and no personal data
+    from Google beyond Play's own aggregated sales reports. During the closed test the store is
+    not contacted at all.
+  s5_title: "5. Advertising (after the closed test)"
+  s5_body1: >
+    Once the closed test ends, Burn! will use <strong>Google AdMob</strong> to show
+    <strong>rewarded ads</strong>, only when you choose to watch one after losing a level (to
+    continue where you fell). No banner, no ad you did not ask for. To serve those ads, AdMob may
+    collect and process information from your device, including <strong>device identifiers such
+    as the Android advertising ID</strong>, your IP address (from which an approximate location can
+    be derived), device and app information, and your interactions with ads. Google uses it for ad
+    delivery, measurement, fraud prevention and, where allowed and where you consent, ad
+    personalisation, as described in Google's own policies.
+  s5_body2: >
+    Where the law requires it (for example in the EEA, the UK and Switzerland), the app will ask
+    for your consent before any personalised ads are shown, and you can change that choice later.
+    You can reset or delete your advertising ID, or opt out of personalised ads, in your Android
+    settings. Ygar Studio does not receive this data about you; we only see AdMob's aggregated
+    reports (such as how many ads were shown).
+  s5_links: "Learn more:"
+  link_google_privacy: "Google Privacy Policy"
+  link_partner_sites: "How Google uses information from apps that use its services"
+  link_admob_data: "AdMob data disclosure"
+  link_ad_id: "Advertising ID settings"
+  s6_title: "6. Network access"
+  s6_body: >
+    Apart from the purchase and the ads above, the game sends nothing over the network. Some game
+    content is delivered by <strong>Google Play Asset Delivery</strong>: Google Play downloads it
+    after install, as it does the app itself. No gameplay data, no analytics and no personal data
+    is ever sent to us.
+  s7_title: "7. Permissions"
+  s7_body: >
+    The app itself declares one permission: <strong>Vibrate</strong>, for haptic feedback on
+    in-game impacts. The Google Play Billing library adds <strong>com.android.vending.BILLING</strong>,
+    <strong>Internet</strong> and <strong>Network state</strong>, needed to reach Google Play. Once
+    ads are added, the AdMob SDK will also add the <strong>Advertising ID</strong> permission
+    (com.google.android.gms.permission.AD_ID). The game requests no location, storage, camera,
+    microphone or contacts permission.
+  s8_title: "8. Children's privacy"
+  s8_body: >
+    Burn! does not knowingly collect personal data from children under 13. It has no account, no
+    chat and no user-generated content. Purchases go through Google Play and its parental
+    controls, and rewarded ads are only shown when the player chooses to watch one.
+  s9_title: "9. Third-party services"
+  s9_body: >
+    Google Play Billing (purchase), Google Play Asset Delivery (game content) and, after the closed
+    test, Google AdMob (rewarded ads) — all provided by Google LLC. The game embeds no analytics
+    SDK, crash-reporting service or cloud save.
+  s10_title: "10. Data deletion and changes"
+  s10_body: >
+    Uninstalling the app or clearing its data erases your save; nothing is held on our side, so
+    there is nothing to request deletion of. Data processed by Google is governed by Google's own
+    controls (linked above). If a future version changes any of the above, this policy will be
+    updated first and the change noted in the app's release notes.
+  s11_title: "11. Contact"

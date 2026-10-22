@@ -50,12 +50,14 @@
     {% assign igi_url = "/fr/igi/" %}
     {% assign citytransport_url = "/fr/citytransport/" %}
     {% assign solitaire_url = "/fr/solitaire/" %}
+    {% assign burn_url = "/fr/burn/" %}
   {% else %}
     {% assign home_url = "/" %}
     {% assign enko_url = "/enko/" %}
     {% assign igi_url = "/igi/" %}
     {% assign citytransport_url = "/citytransport/" %}
     {% assign solitaire_url = "/solitaire/" %}
+    {% assign burn_url = "/burn/" %}
   {% endif %}
 
   <!-- NAV -->
@@ -94,6 +96,7 @@
         <a href="{{ igi_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Igi</a>
         <a href="{{ citytransport_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">City Transport</a>
         <a href="{{ solitaire_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Ygar Solitaire</a>
+        <a href="{{ burn_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Burn!</a>
         <a href="mailto:{{ site.email }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">{% t global.contact %}</a>
       </nav>
       <p class="text-xs text-muted/30 tracking-wide">{% t global.copyright %}</p>

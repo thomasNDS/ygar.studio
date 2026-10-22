@@ -23,6 +23,8 @@ home:
   citytransport_cta: "Découvrir →"
   solitaire_short: "Quatre solitaires classiques, annulation illimitée, un indice loyal — sans pub, jamais."
   solitaire_cta: "Découvrir →"
+  burn_short: "Chevauchez une vouivre rouge et brûlez flottes, villes et armées de quatre royaumes."
+  burn_cta: "Découvrir →"
 
 enko:
   page_title: "Enko Clues"
@@ -389,3 +391,173 @@ solitaire_privacy:
     exemple — cette politique sera mise à jour en premier et le changement sera mentionné dans
     les notes de version de l'application.
   s9_title: "9. Contact"
+
+burn:
+  page_title: "Burn!"
+  label: "Action dragon · Android"
+  tagline1: "Chevauchez le dragon. Brûlez les royaumes."
+  tagline2: "Flottes, villes et armées, un raid à la fois."
+  cta: "Disponible sur Google Play"
+  hero_note: >
+    Vous pilotez une vouivre rouge depuis son antre sur l'Île-Brasier. Piquez pour prendre de la
+    vitesse, crachez le feu et frappez des griffes : chaque raid brûle une flotte, une ville ou une
+    armée, et chaque victoire grossit un trésor qui ne diminue jamais.
+  store_status: "En test fermé — pas encore sur Google Play pour tous ; la fiche s'ouvrira à la sortie."
+  kingdoms_label: "Les royaumes"
+  kingdoms_title: "Quatre royaumes convoitent votre trésor"
+  kaldor_name: "Kaldor"
+  kaldor_tagline: "Drakkars et forts marins"
+  kaldor_body: >
+    Le plus grand royaume : Vikings et pirates, archers, navires à balistes et un vaisseau amiral
+    à trois balistes, sous le bois gris, le basalte et les bannières au kraken.
+  sylvanie_name: "Sylvanie"
+  sylvanie_tagline: "Des cités dans les arbres"
+  sylvanie_body: >
+    Des forêts d'arbres géants couverts de lianes, des halls bâtis dans la canopée, et les seuls
+    aigles géants du continent — montés au combat.
+  lumeria_name: "Lumeria"
+  lumeria_tagline: "L'école des sorciers"
+  lumeria_body: >
+    Une école de magie cernée de montagnes, au nord-ouest lointain : mages, sorciers à balai et
+    canons arcaniques, en violet, laiton et cristal.
+  ishtar_name: "Ishtar"
+  ishtar_tagline: "Ziggourats et portes de lapis"
+  ishtar_body: >
+    Une cité-État brûlée de soleil, de l'autre côté du détroit : ziggourats de brique crue, canaux
+    et palmiers, défendus par des archers, des balistes, des ballons et un zeppelin.
+  flight_label: "Le vol"
+  flight_title: "Piquer, brûler, remonter"
+  act_dive: "Piqué"
+  act_fire: "Souffle de feu"
+  act_claw: "Coup de griffes"
+  flight_body1: >
+    Un joystick virtuel dirige, le bouton Feu crache une flamme qui vise toute seule, et le bouton
+    Attaque frappe des griffes. Piquez de haut pour prendre de la vitesse, labourez un navire,
+    rebondissez sans perdre tout votre élan, rasez l'eau et remontez.
+  flight_body2: >
+    La caméra suit votre vouivre de dos, et l'écran suit votre téléphone, en portrait comme en
+    paysage. Des dragonniers ennemis entrent dans la bataille dès le deuxième niveau.
+  feat_label: "Fonctionnalités"
+  feat_title: "Une vie de dragon"
+  feat1_title: "Une campagne à travers la carte"
+  feat1_body: "Douze niveaux de raids et de défenses, un royaume à la fois, jusqu'aux dragonniers de Kaldor sur les rives de votre propre île — plus des niveaux bonus gratuits."
+  feat2_title: "Un trésor qui ne fait que grandir"
+  feat2_body: "L'or de chaque victoire s'entasse dans l'antre. Il n'est jamais dépensé ni perdu : il fait monter le niveau de votre dragon, et chaque niveau apporte des points pour l'arbre d'améliorations."
+  feat3_title: "Trois ultimes"
+  feat3_body: "Débloquez une boule de feu géante, une frappe prismatique qui fige le temps et un rayon laser — un seul équipé à la fois."
+  feat4_title: "Modes spéciaux"
+  feat4_body: "Des vagues de Survie sans fin autour de l'Île-Brasier, et des modes Feu et Dragon pour chaque niveau une fois gagné."
+  feat5_title: "Bestiaire et statistiques"
+  feat5_body: "Chaque ennemi croisé rejoint le bestiaire ; graphiques et titres mesurent tout ce que vous avez brûlé, griffé et amassé."
+  feat6_title: "Dix-neuf langues"
+  feat6_body: "Jouez dans dix-neuf langues, coupez la musique et les effets sonores séparément, et réglez les graphismes selon votre téléphone."
+  cost_label: "Ce que ça coûte"
+  cost_title: "Gratuit pour voler, une extension en option"
+  cost_body1: >
+    La campagne, les niveaux bonus et les modes spéciaux sont gratuits. Un seul achat facultatif,
+    unique, Le Royaume des démons, ajoute un nouveau pays, d'autres niveaux bonus, deux boss et
+    d'autres apparences de dragon — acheté une fois via Google Play, rien à renouveler.
+  cost_body2: >
+    Après le test fermé, perdre un niveau proposera une publicité récompensée facultative pour
+    reprendre là où vous êtes tombé, avec un tiers de votre vie, jusqu'à deux fois par tentative.
+    Vous n'êtes jamais obligé d'en regarder. Pas de compte, pas de connexion : votre progression
+    reste sur votre appareil.
+
+burn_privacy:
+  label: "Mentions légales"
+  title: "Politique de confidentialité"
+  meta: "Burn! — Ygar Studio — Dernière mise à jour : 22 octobre 2026"
+  intro: >
+    Burn! est un jeu solo. Il n'a ni compte ni outil d'analyse, et votre progression est
+    enregistrée uniquement sur votre appareil. Il communique avec Google Play pour vendre son unique
+    extension facultative et pour télécharger du contenu de jeu. Après le test fermé, il proposera
+    aussi des publicités récompensées facultatives via Google AdMob — la seule partie du jeu
+    susceptible de collecter des identifiants d'appareil.
+  s1_title: "1. Qui sommes-nous"
+  s1_body: >
+    Burn! (com.ygar.app.burn) est publié par Ygar Studio, un développeur indépendant.
+    Pour toute question relative à la confidentialité, contactez-nous à
+  s2_title: "2. Données que nous ne collectons pas"
+  s2_intro: "Ygar Studio ne collecte, ne stocke et ne partage aucune des données suivantes :"
+  s2_li1: "Informations d'identité personnelle (nom, e-mail, numéro de téléphone) — il n'y a ni compte ni connexion"
+  s2_li2: "Données de localisation"
+  s2_li3: "Statistiques d'utilisation ou rapports de plantage envoyés à nos serveurs"
+  s2_li4: "Comportement en jeu ou télémétrie de partie"
+  s2_li5: "Caméra, micro, contacts ou fichiers hors du stockage propre de l'application"
+  s3_title: "3. Données stockées sur votre appareil"
+  s3_body: >
+    Votre progression — trésor, niveaux et missions gagnés, améliorations, ultimes, statistiques,
+    meilleures parties de Survie —, vos réglages (langue, audio, graphismes) et le fait de posséder
+    ou non l'extension sont enregistrés dans un seul fichier, <strong>uniquement sur votre
+    appareil</strong>, dans le stockage privé de l'application. Si la <strong>sauvegarde
+    automatique</strong> d'Android est activée, Android peut copier ce fichier sur votre propre
+    compte Google afin de le restaurer après une réinstallation — c'est géré par Android selon les
+    réglages de votre compte, et le développeur n'y a jamais accès.
+  s4_title: "4. Achat intégré"
+  s4_body: >
+    L'extension facultative <strong>Le Royaume des démons</strong> est un achat unique géré
+    <strong>entièrement par Google Play Billing</strong> : Google traite le paiement et vos
+    coordonnées de paiement vont à Google, jamais à nous. L'application ne reçoit que le droit
+    d'accès — si votre compte Google possède l'extension — et le relit auprès de Google Play au
+    démarrage, pour le restaurer après une réinstallation ou sur un autre appareil. Nous ne
+    recevons aucune information de paiement ni aucune donnée personnelle de Google, hormis les
+    rapports de ventes agrégés de Play. Pendant le test fermé, la boutique n'est pas contactée du
+    tout.
+  s5_title: "5. Publicité (après le test fermé)"
+  s5_body1: >
+    Une fois le test fermé terminé, Burn! utilisera <strong>Google AdMob</strong> pour afficher des
+    <strong>publicités récompensées</strong>, uniquement quand vous choisissez d'en regarder une
+    après avoir perdu un niveau (pour reprendre là où vous êtes tombé). Pas de bannière, aucune
+    publicité que vous n'avez pas demandée. Pour diffuser ces publicités, AdMob peut collecter et
+    traiter des informations de votre appareil, notamment des <strong>identifiants d'appareil comme
+    l'identifiant publicitaire Android</strong>, votre adresse IP (dont on peut déduire une
+    localisation approximative), des informations sur l'appareil et l'application, et vos
+    interactions avec les publicités. Google les utilise pour la diffusion, la mesure, la lutte
+    contre la fraude et, lorsque c'est permis et que vous y consentez, la personnalisation des
+    publicités, comme le décrivent ses propres règles.
+  s5_body2: >
+    Là où la loi l'exige (par exemple dans l'EEE, au Royaume-Uni et en Suisse), l'application vous
+    demandera votre consentement avant toute publicité personnalisée, et vous pourrez modifier ce
+    choix plus tard. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire, ou
+    refuser les publicités personnalisées, dans les réglages Android. Ygar Studio ne reçoit pas ces
+    données vous concernant ; nous ne voyons que les rapports agrégés d'AdMob (par exemple le
+    nombre de publicités affichées).
+  s5_links: "En savoir plus :"
+  link_google_privacy: "Règles de confidentialité de Google"
+  link_partner_sites: "Comment Google utilise les informations des applications qui utilisent ses services"
+  link_admob_data: "Déclaration des données d'AdMob"
+  link_ad_id: "Réglages de l'identifiant publicitaire"
+  s6_title: "6. Accès réseau"
+  s6_body: >
+    En dehors de l'achat et des publicités ci-dessus, le jeu n'envoie rien sur le réseau. Une partie
+    du contenu de jeu est livrée par <strong>Google Play Asset Delivery</strong> : Google Play la
+    télécharge après l'installation, comme l'application elle-même. Aucune donnée de partie,
+    aucune statistique et aucune donnée personnelle ne nous est jamais envoyée.
+  s7_title: "7. Autorisations"
+  s7_body: >
+    L'application déclare elle-même une seule autorisation : <strong>Vibreur</strong>, pour le
+    retour haptique lors des impacts en jeu. La bibliothèque Google Play Billing ajoute
+    <strong>com.android.vending.BILLING</strong>, <strong>Internet</strong> et <strong>État du
+    réseau</strong>, nécessaires pour joindre Google Play. Une fois les publicités ajoutées, le SDK
+    AdMob ajoutera aussi l'autorisation <strong>Identifiant publicitaire</strong>
+    (com.google.android.gms.permission.AD_ID). Le jeu ne demande aucune autorisation de
+    localisation, de stockage, de caméra, de micro ou de contacts.
+  s8_title: "8. Confidentialité des enfants"
+  s8_body: >
+    Burn! ne collecte sciemment aucune donnée personnelle d'enfants de moins de 13 ans. Il n'a ni
+    compte, ni chat, ni contenu créé par les joueurs. Les achats passent par Google Play et son
+    contrôle parental, et les publicités récompensées ne s'affichent que si le joueur choisit d'en
+    regarder une.
+  s9_title: "9. Services tiers"
+  s9_body: >
+    Google Play Billing (achat), Google Play Asset Delivery (contenu de jeu) et, après le test
+    fermé, Google AdMob (publicités récompensées) — tous fournis par Google LLC. Le jeu n'intègre
+    aucun SDK d'analyse, aucun service de rapport de plantage ni aucune sauvegarde dans le cloud.
+  s10_title: "10. Suppression des données et modifications"
+  s10_body: >
+    Désinstaller l'application ou effacer ses données supprime votre sauvegarde ; rien n'est
+    conservé de notre côté, il n'y a donc rien à demander de supprimer. Les données traitées par
+    Google relèvent de ses propres réglages (liens ci-dessus). Si une future version change l'un de
+    ces points, cette politique sera mise à jour en premier et le changement indiqué dans les notes
+    de version de l'application.
+  s11_title: "11. Contact"

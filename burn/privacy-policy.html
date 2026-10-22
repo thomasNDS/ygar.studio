@@ -1,0 +1,102 @@
+---
+layout: default
+title: "Privacy Policy — Burn!"
+sticky_nav: true
+permalink: /burn/privacy-policy/
+sitemap:
+  priority: 0.5
+lang_en: /burn/privacy-policy/
+lang_fr: /fr/burn/privacy-policy/
+---
+
+{% comment %}
+  Burn! identity (app game/scripts/ui/ui_kit.gd): wine-black page, bone ink, ember for the
+  eyebrow, ember gold only as rule/accent and for links. Titles in Kurale, the game's UI face.
+  Content checked against the app repo (D:\dev\burn): AndroidManifest.xml (VIBRATE only, Godot
+  plugins BurnBilling + BurnPacks), app/build.gradle.kts (Play Billing 8, Play Asset Delivery),
+  the save at user://burn.save, docs/spec/monetization.md (one paid extension; AdMob rewarded
+  ads planned after the closed test). Update it when the app gains or drops a service.
+{% endcomment %}
+<link href="https://fonts.googleapis.com/css2?family=Kurale&display=swap" rel="stylesheet"/>
+<style>
+  .brn { background:linear-gradient(180deg,#12080a 0%,#1d0a0e 60%,#12080a 100%); color:#f4ead6; min-height:100vh; }
+  .brn .bone { color:#f4ead6; } .brn .muted { color:rgba(244,234,214,.66); }
+  .brn-title { font-family:'Kurale','Noto Serif',serif; font-weight:400; letter-spacing:.01em; }
+  .brn a.gold { color:#e8b23a; }
+  .brn .rule { border-bottom:1px solid rgba(232,178,58,.18); }
+  .brn .note { border-left:3px solid #e8b23a; background:rgba(232,178,58,.08); }
+  .brn strong { color:#f4ead6; font-weight:600; }
+</style>
+
+{% if site.lang == "fr" %}{% assign brn_url = "/fr/burn/" %}{% else %}{% assign brn_url = "/burn/" %}{% endif %}
+
+<div class="brn">
+  <div class="max-w-2xl mx-auto px-6 py-12 pb-20">
+
+    <a href="{{ brn_url | relative_url }}" class="inline-block mb-8 text-xs tracking-wide gold hover:underline">{% t global.back %}</a>
+
+    <div class="mb-10 pb-8 rule">
+      <p class="text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#e2562b">{% t burn_privacy.label %}</p>
+      <h1 class="brn-title text-3xl tracking-wide bone mb-3">{% t burn_privacy.title %}</h1>
+      <p class="text-xs muted tracking-wide">{% t burn_privacy.meta %}</p>
+    </div>
+
+    <div class="note pl-4 py-3 px-4 mb-10 rounded-r-lg">
+      <p class="text-sm muted leading-relaxed">{% t burn_privacy.intro %}</p>
+    </div>
+
+    <h2 class="brn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t burn_privacy.s1_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">
+      {% t burn_privacy.s1_body %}
+      <a href="mailto:{{ site.email }}" class="gold hover:underline">{{ site.email }}</a>.
+    </p>
+
+    <h2 class="brn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t burn_privacy.s2_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-2">{% t burn_privacy.s2_intro %}</p>
+    <ul class="list-disc ml-5 mb-6 space-y-1">
+      <li class="text-sm muted">{% t burn_privacy.s2_li1 %}</li>
+      <li class="text-sm muted">{% t burn_privacy.s2_li2 %}</li>
+      <li class="text-sm muted">{% t burn_privacy.s2_li3 %}</li>
+      <li class="text-sm muted">{% t burn_privacy.s2_li4 %}</li>
+      <li class="text-sm muted">{% t burn_privacy.s2_li5 %}</li>
+    </ul>
+
+    <h2 class="brn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t burn_privacy.s3_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t burn_privacy.s3_body %}</p>
+
+    <h2 class="brn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t burn_privacy.s4_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t burn_privacy.s4_body %}</p>
+
+    <h2 class="brn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t burn_privacy.s5_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-3">{% t burn_privacy.s5_body1 %}</p>
+    <p class="text-sm muted leading-relaxed mb-3">{% t burn_privacy.s5_body2 %}</p>
+    <p class="text-sm muted leading-relaxed mb-6">
+      {% t burn_privacy.s5_links %}
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" class="gold hover:underline">{% t burn_privacy.link_google_privacy %}</a>,
+      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener" class="gold hover:underline">{% t burn_privacy.link_partner_sites %}</a>,
+      <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener" class="gold hover:underline">{% t burn_privacy.link_admob_data %}</a>,
+      <a href="https://support.google.com/googleplay/answer/3405269" target="_blank" rel="noopener" class="gold hover:underline">{% t burn_privacy.link_ad_id %}</a>.
+    </p>
+
+    <h2 class="brn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t burn_privacy.s6_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t burn_privacy.s6_body %}</p>
+
+    <h2 class="brn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t burn_privacy.s7_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t burn_privacy.s7_body %}</p>
+
+    <h2 class="brn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t burn_privacy.s8_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t burn_privacy.s8_body %}</p>
+
+    <h2 class="brn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t burn_privacy.s9_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t burn_privacy.s9_body %}</p>
+
+    <h2 class="brn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t burn_privacy.s10_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t burn_privacy.s10_body %}</p>
+
+    <h2 class="brn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t burn_privacy.s11_title %}</h2>
+    <p class="text-sm muted leading-relaxed">
+      <a href="mailto:{{ site.email }}" class="gold hover:underline">{{ site.email }}</a>
+    </p>
+
+  </div>
+</div>
