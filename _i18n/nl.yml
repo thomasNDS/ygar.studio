@@ -60,10 +60,8 @@ enko:
 privacy:
   label: "Juridisch"
   title: "Privacybeleid"
-  meta: "Enko Clues — Ygar Studio — Laatst bijgewerkt: april 2026"
-  intro: >
-    Enko Clues is ontworpen met respect voor uw privacy.
-    De app werkt volledig offline, verzamelt geen persoonsgegevens en bevat geen advertenties.
+  meta: "Enko Clues — Ygar Studio — Laatst bijgewerkt: oktober 2026"
+  intro: "Enko Clues is ontworpen om je privacy te respecteren. Het spel is offline speelbaar, vereist geen account en bevat geen analysetools, en Ygar Studio verzamelt geen persoonsgegevens. De app biedt optionele advertenties met beloning via Google AdMob, die je kunt kiezen te bekijken om een inhoudspakket te ontgrendelen; Google AdMob is het enige deel van de app dat apparaat-ID's verzamelt."
   s1_title: "1. Wie wij zijn"
   s1_body: >
     Enko Clues wordt uitgegeven door Ygar Studio, een onafhankelijke ontwikkelaar.
@@ -72,7 +70,7 @@ privacy:
   s2_intro: "Ygar Studio verzamelt, bewaart of deelt geen van de volgende gegevens:"
   s2_li1: "Persoonlijke identiteitsgegevens (naam, e-mailadres, telefoonnummer)"
   s2_li2: "Locatiegegevens"
-  s2_li3: "Apparaat-ID's of advertentie-ID's"
+  s2_li3: "Betaalgegevens — de app heeft geen in-app-aankopen"
   s2_li4: "Gebruiksanalyses of crashrapporten die naar onze servers worden verzonden"
   s2_li5: "Gedrag in de app of telemetrie van het spelverloop"
   s3_title: "3. Gegevens die op uw apparaat worden opgeslagen"
@@ -91,20 +89,23 @@ privacy:
   s4_body3: "Zie het"
   s4_google_link: "Privacybeleid van Google"
   s4_body3_end: "voor meer informatie."
-  s5_title: "5. Internetmachtiging"
-  s5_body: >
-    De machtiging <code class="bg-card px-1.5 py-0.5 rounded text-xs">INTERNET</code> wordt
-    uitsluitend aangevraagd voor optionele communicatie met Google Play Games.
-    Ze wordt <strong class="text-white font-semibold">niet gebruikt</strong> om gegevens te verzamelen,
-    advertenties te tonen of contact op te nemen met een server van Ygar Studio.
-  s6_title: "6. Privacy van kinderen"
-  s6_body: "Enko Clues verzamelt niet bewust gegevens van kinderen onder de 13 jaar. De app toont geen advertenties en vereist geen account."
-  s7_title: "7. Diensten van derden"
-  s7_li1: "<strong class=\"text-white font-semibold\">Google Play Games Services</strong> (optioneel) — uitsluitend opslaan in de cloud tussen apparaten."
-  s7_body: "In de app zijn geen analyse-SDK's, advertentienetwerken of crashrapportagediensten ingebouwd."
-  s8_title: "8. Wijzigingen in dit beleid"
-  s8_body: "Wij kunnen dit beleid van tijd tot tijd bijwerken. Wijzigingen worden hier geplaatst met een bijgewerkte datum."
-  s9_title: "9. Contact"
+  s5_title: "5. Advertenties (Google AdMob)"
+  s5_body1: "Enko Clues gebruikt <strong class=\"text-white font-semibold\">Google AdMob</strong> om <strong class=\"text-white font-semibold\">advertenties met beloning</strong> te tonen: een advertentie wordt alleen afgespeeld als je ervoor kiest er een te bekijken om een inhoudspakket te ontgrendelen. De app toont geen ander advertentieformaat. Om deze advertenties te leveren, verzamelt de Google Mobile Ads SDK informatie van je apparaat: de <strong class=\"text-white font-semibold\">Android-advertentie-ID</strong>, apparaat- en app-informatie, je IP-adres (waaruit een globale locatie wordt afgeleid) en je interacties met advertenties. Google en zijn advertentiepartners verwerken deze gegevens volgens het eigen beleid van Google, voor het leveren en meten van advertenties en fraudepreventie, en voor gepersonaliseerde advertenties alleen met je toestemming waar de wet dat vereist."
+  s5_body2: "In de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland vraagt de app om je toestemming via het toestemmingsbericht van Google (een door Google gecertificeerd platform voor toestemmingsbeheer), en advertenties worden alleen gepersonaliseerd als je akkoord gaat. Je kunt je keuze op elk moment wijzigen of intrekken via <strong class=\"text-white font-semibold\">Instellingen &gt; Privacykeuzes (advertenties)</strong>. Je kunt ook je advertentie-ID resetten of verwijderen, of gepersonaliseerde advertenties uitschakelen, in je Android-instellingen. Ygar Studio ontvangt deze gegevens over jou niet; we zien alleen de geaggregeerde rapporten van AdMob (zoals hoeveel advertenties er zijn getoond)."
+  s5_links: "Meer informatie:"
+  link_partner_sites: "Hoe Google informatie gebruikt van apps die de diensten van Google gebruiken"
+  link_ad_id: "Instellingen voor advertentie-ID"
+  s6_title: "6. Machtigingen"
+  s6_body: "De app declareert de machtiging <code class=\"bg-card px-1.5 py-0.5 rounded text-xs\">INTERNET</code>, gebruikt voor de optionele cloudopslag via Google Play Games en om advertenties te laden. De ingebouwde Google-bibliotheken voegen de machtiging <strong class=\"text-white font-semibold\">Advertentie-ID</strong> (com.google.android.gms.permission.AD_ID) toe, plus de machtigingen voor netwerkstatus, Android-advertentieservices en achtergrondtaken die ze nodig hebben. De app vraagt geen machtiging voor locatie, opslag, camera, microfoon of contacten, en neemt nooit contact op met een server van Ygar Studio."
+  s7_title: "7. Privacy van kinderen"
+  s7_body: "Enko Clues is niet gericht op kinderen jonger dan 13 jaar en verzamelt niet bewust persoonsgegevens van hen. De app vereist geen account. Advertenties worden alleen getoond als de speler ervoor kiest er een te bekijken, en worden geleverd door Google AdMob volgens het eigen beleid van Google, dat geen gepersonaliseerde advertenties toestaat voor gebruikers die Google als kind identificeert."
+  s8_title: "8. Diensten van derden"
+  s8_li1: "<strong class=\"text-white font-semibold\">Google Play Games Services</strong> (optioneel) — uitsluitend opslaan in de cloud tussen apparaten."
+  s8_li2: "<strong class=\"text-white font-semibold\">Google AdMob</strong> (Google Mobile Ads SDK en User Messaging Platform) — advertenties met beloning en het toestemmingsbericht (zie sectie 5)."
+  s8_body: "Er is geen analyse-SDK of crashrapportagedienst in de app ingebouwd."
+  s9_title: "9. Wijzigingen in dit beleid"
+  s9_body: "Wij kunnen dit beleid van tijd tot tijd bijwerken. Wijzigingen worden hier geplaatst met een bijgewerkte datum."
+  s10_title: "10. Contact"
 
 igi:
   meta_description: "Eén woord per beurt om het geheim te onthullen. Een woordenpartyspel om door te geven, voor 2 tot 14 spelers."

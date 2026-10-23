@@ -60,10 +60,8 @@ enko:
 privacy:
   label: "Rechtliches"
   title: "Datenschutzerklärung"
-  meta: "Enko Clues — Ygar Studio — Zuletzt aktualisiert: April 2026"
-  intro: >
-    Enko Clues wurde so entwickelt, dass es Ihre Privatsphäre respektiert.
-    Die App funktioniert vollständig offline, erhebt keine personenbezogenen Daten und enthält keine Werbung.
+  meta: "Enko Clues — Ygar Studio — Zuletzt aktualisiert: Oktober 2026"
+  intro: "Enko Clues wurde so entwickelt, dass es deine Privatsphäre respektiert. Das Spiel ist offline spielbar, erfordert kein Konto und enthält keine Analysetools, und Ygar Studio erhebt keine personenbezogenen Daten. Die App bietet optionale Werbung mit Belohnung über Google AdMob, die du dir ansehen kannst, um ein Inhaltspaket freizuschalten; Google AdMob ist der einzige Teil der App, der Gerätekennungen erhebt."
   s1_title: "1. Wer wir sind"
   s1_body: >
     Enko Clues wird von Ygar Studio veröffentlicht, einem unabhängigen Entwickler.
@@ -72,7 +70,7 @@ privacy:
   s2_intro: "Ygar Studio erhebt, speichert oder teilt keine der folgenden Daten:"
   s2_li1: "Angaben zur persönlichen Identität (Name, E-Mail-Adresse, Telefonnummer)"
   s2_li2: "Standortdaten"
-  s2_li3: "Geräte-Kennungen oder Werbe-IDs"
+  s2_li3: "Zahlungsinformationen — die App hat keine In-App-Käufe"
   s2_li4: "Nutzungsanalysen oder Absturzberichte, die an unsere Server gesendet werden"
   s2_li5: "Verhalten in der App oder Telemetriedaten zum Spielverlauf"
   s3_title: "3. Auf Ihrem Gerät gespeicherte Daten"
@@ -91,20 +89,23 @@ privacy:
   s4_body3: "Einzelheiten sind in der"
   s4_google_link: "Datenschutzerklärung von Google"
   s4_body3_end: "nachzulesen."
-  s5_title: "5. Internetberechtigung"
-  s5_body: >
-    Die Berechtigung <code class="bg-card px-1.5 py-0.5 rounded text-xs">INTERNET</code> wird
-    ausschließlich für die optionale Kommunikation mit Google Play Games angefordert.
-    Sie wird <strong class="text-white font-semibold">nicht verwendet</strong>, um Daten zu erheben,
-    Werbung anzuzeigen oder einen Server von Ygar Studio zu kontaktieren.
-  s6_title: "6. Datenschutz bei Kindern"
-  s6_body: "Enko Clues erhebt nicht wissentlich Daten von Kindern unter 13 Jahren. Die App zeigt keine Werbung an und erfordert kein Konto."
-  s7_title: "7. Dienste von Drittanbietern"
-  s7_li1: "<strong class=\"text-white font-semibold\">Google Play Games Services</strong> (optional) — ausschließlich geräteübergreifende Cloud-Speicherung."
-  s7_body: "In der App sind keine Analyse-SDKs, Werbenetzwerke oder Dienste zur Absturzberichterstattung eingebunden."
-  s8_title: "8. Änderungen dieser Richtlinie"
-  s8_body: "Wir können diese Richtlinie von Zeit zu Zeit aktualisieren. Änderungen werden hier mit aktualisiertem Datum veröffentlicht."
-  s9_title: "9. Kontakt"
+  s5_title: "5. Werbung (Google AdMob)"
+  s5_body1: "Enko Clues nutzt <strong class=\"text-white font-semibold\">Google AdMob</strong>, um <strong class=\"text-white font-semibold\">Werbung mit Belohnung</strong> anzuzeigen: Eine Anzeige läuft nur, wenn du dich entscheidest, eine anzusehen, um ein Inhaltspaket freizuschalten. Die App zeigt kein anderes Werbeformat. Um diese Anzeigen auszuliefern, erhebt das Google Mobile Ads SDK Informationen von deinem Gerät: die <strong class=\"text-white font-semibold\">Android-Werbe-ID</strong>, Geräte- und App-Informationen, deine IP-Adresse (aus der ein ungefährer Standort abgeleitet wird) und deine Interaktionen mit Anzeigen. Google und seine Werbepartner verarbeiten diese Daten nach Googles eigenen Richtlinien, zur Auslieferung und Messung von Anzeigen und zur Betrugsprävention, und zur Personalisierung von Anzeigen nur mit deiner Einwilligung, wo das Gesetz sie verlangt."
+  s5_body2: "Im Europäischen Wirtschaftsraum, im Vereinigten Königreich und in der Schweiz bittet dich die App über Googles Einwilligungsmitteilung (eine von Google zertifizierte Consent-Management-Plattform) um deine Einwilligung, und Anzeigen werden nur personalisiert, wenn du zustimmst. Du kannst deine Wahl jederzeit unter <strong class=\"text-white font-semibold\">Einstellungen &gt; Datenschutzoptionen (Werbung)</strong> ändern oder widerrufen. Außerdem kannst du deine Werbe-ID in den Android-Einstellungen zurücksetzen oder löschen oder personalisierte Werbung deaktivieren. Ygar Studio erhält diese Daten über dich nicht; wir sehen nur die aggregierten Berichte von AdMob (zum Beispiel wie viele Anzeigen gezeigt wurden)."
+  s5_links: "Weitere Informationen:"
+  link_partner_sites: "Wie Google Informationen aus Apps verwendet, die seine Dienste nutzen"
+  link_ad_id: "Einstellungen für die Werbe-ID"
+  s6_title: "6. Berechtigungen"
+  s6_body: "Die App deklariert die Berechtigung <code class=\"bg-card px-1.5 py-0.5 rounded text-xs\">INTERNET</code>, die für die optionale Cloud-Speicherung über Google Play Games und zum Laden von Anzeigen genutzt wird. Die eingebundenen Google-Bibliotheken fügen die Berechtigung <strong class=\"text-white font-semibold\">Werbe-ID</strong> (com.google.android.gms.permission.AD_ID) hinzu, dazu die Berechtigungen für Netzwerkstatus, Android-Werbedienste und Hintergrundaufgaben, die sie benötigen. Die App fordert keine Berechtigung für Standort, Speicher, Kamera, Mikrofon oder Kontakte an und kontaktiert nie einen Server von Ygar Studio."
+  s7_title: "7. Datenschutz bei Kindern"
+  s7_body: "Enko Clues richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine personenbezogenen Daten von ihnen. Die App erfordert kein Konto. Anzeigen werden nur gezeigt, wenn die spielende Person sich entscheidet, eine anzusehen, und werden von Google AdMob nach Googles eigenen Richtlinien ausgeliefert, die keine personalisierte Werbung für Nutzer erlauben, die Google als Kinder identifiziert."
+  s8_title: "8. Dienste von Drittanbietern"
+  s8_li1: "<strong class=\"text-white font-semibold\">Google Play Games Services</strong> (optional) — ausschließlich geräteübergreifende Cloud-Speicherung."
+  s8_li2: "<strong class=\"text-white font-semibold\">Google AdMob</strong> (Google Mobile Ads SDK und User Messaging Platform) — Werbung mit Belohnung und die Einwilligungsmitteilung (siehe Abschnitt 5)."
+  s8_body: "In der App sind kein Analyse-SDK und kein Absturzberichtsdienst eingebunden."
+  s9_title: "9. Änderungen dieser Richtlinie"
+  s9_body: "Wir können diese Richtlinie von Zeit zu Zeit aktualisieren. Änderungen werden hier mit aktualisiertem Datum veröffentlicht."
+  s10_title: "10. Kontakt"
 
 igi:
   meta_description: "Ein Wort pro Runde, um das Geheimnis zu lüften. Ein Wort-Partyspiel zum Reihumgeben für 2 bis 14 Spielende."

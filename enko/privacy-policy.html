@@ -50,21 +50,29 @@ sitemap:
   </p>
 
   <h2 class="font-serif font-bold text-sm tracking-wide mt-8 mb-3">{% t privacy.s5_title %}</h2>
-  <p class="font-serif text-sm text-muted leading-relaxed mb-6">{% t privacy.s5_body %}</p>
+  <p class="font-serif text-sm text-muted leading-relaxed mb-3">{% t privacy.s5_body1 %}</p>
+  <p class="font-serif text-sm text-muted leading-relaxed mb-3">{% t privacy.s5_body2 %}</p>
+  <p class="font-serif text-sm text-muted leading-relaxed mb-6">
+    {% t privacy.s5_links %}{{ sp }}<a href="https://policies.google.com/privacy?hl={{ site.lang }}" target="_blank" rel="noopener" class="text-accent-light hover:underline">{% t privacy.s4_google_link %}</a>{{ comma }}<a href="https://policies.google.com/technologies/partner-sites?hl={{ site.lang }}" target="_blank" rel="noopener" class="text-accent-light hover:underline">{% t privacy.link_partner_sites %}</a>{{ comma }}<a href="https://support.google.com/googleplay/answer/3405269?hl={{ site.lang }}" target="_blank" rel="noopener" class="text-accent-light hover:underline">{% t privacy.link_ad_id %}</a>{{ period }}
+  </p>
 
   <h2 class="font-serif font-bold text-sm tracking-wide mt-8 mb-3">{% t privacy.s6_title %}</h2>
   <p class="font-serif text-sm text-muted leading-relaxed mb-6">{% t privacy.s6_body %}</p>
 
   <h2 class="font-serif font-bold text-sm tracking-wide mt-8 mb-3">{% t privacy.s7_title %}</h2>
-  <ul class="list-disc ms-5 mb-4 space-y-1">
-    <li class="font-serif text-sm text-muted">{% t privacy.s7_li1 %}</li>
-  </ul>
   <p class="font-serif text-sm text-muted leading-relaxed mb-6">{% t privacy.s7_body %}</p>
 
   <h2 class="font-serif font-bold text-sm tracking-wide mt-8 mb-3">{% t privacy.s8_title %}</h2>
+  <ul class="list-disc ms-5 mb-4 space-y-1">
+    <li class="font-serif text-sm text-muted">{% t privacy.s8_li1 %}</li>
+    <li class="font-serif text-sm text-muted">{% t privacy.s8_li2 %}</li>
+  </ul>
   <p class="font-serif text-sm text-muted leading-relaxed mb-6">{% t privacy.s8_body %}</p>
 
   <h2 class="font-serif font-bold text-sm tracking-wide mt-8 mb-3">{% t privacy.s9_title %}</h2>
+  <p class="font-serif text-sm text-muted leading-relaxed mb-6">{% t privacy.s9_body %}</p>
+
+  <h2 class="font-serif font-bold text-sm tracking-wide mt-8 mb-3">{% t privacy.s10_title %}</h2>
   <p class="font-serif text-sm text-muted leading-relaxed">
     <a href="mailto:{{ site.email }}" class="text-accent-light hover:underline">{{ site.email }}</a>
   </p>

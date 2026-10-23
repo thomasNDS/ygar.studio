@@ -173,11 +173,13 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
 - One per app: `enko/privacy-policy.html` (`privacy:` namespace), `igi/privacy-policy.html`
   (`igi_privacy:`), `citytransport/privacy-policy.html` (`citytransport_privacy:`) and
   `solitaire/privacy-policy.html` (`solitaire_privacy:`) and `burn/privacy-policy.html` (`burn_privacy:`).
-- Enko covers optional Google Play Games cloud save + INTERNET permission; Igi is fully offline
+- Enko covers optional Google Play Games cloud save and **AdMob rewarded ads** (UMP consent in
+  EEA/UK/CH, Settings > Privacy choices; AD_ID permission; no purchases since Play Billing was
+  removed, Oct 2026); Igi is fully offline
   (no network access, no cloud, no third-party services); **City Transport** is offline too but
   has **in-app purchases**, so its policy carries a Play Billing section and declares the
   `com.android.vending.BILLING` permission alongside `VIBRATE`.
-- **Burn!** is the only one with ads: Play Billing (extension), Play Asset Delivery, and an AdMob
+- **Burn!** also has ads: Play Billing (extension), Play Asset Delivery, and an AdMob
   section written as it will apply after the closed test (advertising ID, consent, Google links).
   Re-check it against the app's manifest/`build.gradle.kts` when AdMob actually lands.
 - **Every language must be kept in sync** when updating policy text.
