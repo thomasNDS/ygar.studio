@@ -159,6 +159,12 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
   No screenshot carousel yet: add one from real 720x1280 frames when the store set exists.
 - **Source assets**: `D:\dev\burn`
 
+**Basketball** / **Titan Defense**
+- **Packages**: `com.ygar.app.basketball` (`D:\dev
+inja-basket`), `com.ygar.app.titan` (`D:\dev	itan-defense`).
+- **Play Store**: pre-launch (closed test), pattern above. Icons `assets/basketball-icon.png` /
+  `assets/titan-icon.png`: the launcher art downscaled to 192 px. No carousel yet.
+
 **Igi**
 - **Package**: `com.ygar.app.igi`
 - **Play Store**: `https://play.google.com/store/apps/details?id=com.ygar.app.igi`
@@ -172,7 +178,10 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
 
 - One per app: `enko/privacy-policy.html` (`privacy:` namespace), `igi/privacy-policy.html`
   (`igi_privacy:`), `citytransport/privacy-policy.html` (`citytransport_privacy:`) and
-  `solitaire/privacy-policy.html` (`solitaire_privacy:`) and `burn/privacy-policy.html` (`burn_privacy:`).
+  `solitaire/privacy-policy.html` (`solitaire_privacy:`) and `burn/privacy-policy.html` (`burn_privacy:`), `basketball/privacy-policy.html` (`basketball_privacy:`) and
+  `titan/privacy-policy.html` (`titan_privacy:`). Those two are served at `.../privacy-policy.html`
+  (`permalink`), the URL in their Play forms; fully offline, no permission, no save, so their shared
+  text reuses `solitaire_privacy` with their own s3/s5/s6.
 - Enko covers optional Google Play Games cloud save and **AdMob rewarded ads** (UMP consent in
   EEA/UK/CH, Settings > Privacy choices; AD_ID permission; no purchases since Play Billing was
   removed, Oct 2026); Igi is fully offline

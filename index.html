@@ -18,7 +18,7 @@ schema:
   "description": "{{ site.description }}"
 }
 </script>
-{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign enko_url = lp | append: "/enko/" %}{% assign igi_url = lp | append: "/igi/" %}{% assign citytransport_url = lp | append: "/citytransport/" %}{% assign solitaire_url = lp | append: "/solitaire/" %}{% assign burn_url = lp | append: "/burn/" %}
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign enko_url = lp | append: "/enko/" %}{% assign igi_url = lp | append: "/igi/" %}{% assign citytransport_url = lp | append: "/citytransport/" %}{% assign solitaire_url = lp | append: "/solitaire/" %}{% assign burn_url = lp | append: "/burn/" %}{% assign basketball_url = lp | append: "/basketball/" %}{% assign titan_url = lp | append: "/titan/" %}
 
 <style>
   @keyframes ygar-twinkle { 0%,100% { opacity:.15; } 50% { opacity:.9; } }
@@ -273,6 +273,38 @@ schema:
         <div class="font-serif text-sm text-muted">{% t home.burn_short %}</div>
         <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
           {% t home.burn_cta %}
+        </div>
+      </div>
+    </a>
+
+    <a href="{{ basketball_url | relative_url }}"
+       class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
+      <img src="{{ '/assets/basketball-icon.png' | relative_url }}" alt="Basketball" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center gap-2 mb-1">
+          <div class="font-display text-xl tracking-wide text-white">Basketball</div>
+          <span class="px-2 py-0.5 rounded text-[9px] tracking-[0.18em] uppercase font-sans flex-shrink-0"
+                style="border:1px solid rgba(212,169,71,0.5);color:#D4A947">{% t global.beta %}</span>
+        </div>
+        <div class="font-serif text-sm text-muted">{% t home.basketball_short %}</div>
+        <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
+          {% t home.basketball_cta %}
+        </div>
+      </div>
+    </a>
+
+    <a href="{{ titan_url | relative_url }}"
+       class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
+      <img src="{{ '/assets/titan-icon.png' | relative_url }}" alt="Titan Defense" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center gap-2 mb-1">
+          <div class="font-display text-xl tracking-wide text-white">Titan Defense</div>
+          <span class="px-2 py-0.5 rounded text-[9px] tracking-[0.18em] uppercase font-sans flex-shrink-0"
+                style="border:1px solid rgba(212,169,71,0.5);color:#D4A947">{% t global.beta %}</span>
+        </div>
+        <div class="font-serif text-sm text-muted">{% t home.titan_short %}</div>
+        <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
+          {% t home.titan_cta %}
         </div>
       </div>
     </a>

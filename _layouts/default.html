@@ -73,6 +73,8 @@ page.url never carries it (the plugin builds each language into its own /<code>/
   {% assign citytransport_url = lp | append: "/citytransport/" %}
   {% assign solitaire_url = lp | append: "/solitaire/" %}
   {% assign burn_url = lp | append: "/burn/" %}
+  {% assign basketball_url = lp | append: "/basketball/" %}
+  {% assign titan_url = lp | append: "/titan/" %}
 
   <!-- NAV -->
   <nav class="{% if page.sticky_nav %}sticky{% else %}fixed{% endif %} inset-x-0 top-0 z-50 flex items-center justify-between px-6 h-16 border-b border-border bg-dark/90 backdrop-blur-md">
@@ -117,6 +119,8 @@ page.url never carries it (the plugin builds each language into its own /<code>/
         <a href="{{ citytransport_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">City Transport</a>
         <a href="{{ solitaire_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Ygar Solitaire</a>
         <a href="{{ burn_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Burn!</a>
+        <a href="{{ basketball_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Basketball</a>
+        <a href="{{ titan_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Titan Defense</a>
         <a href="mailto:{{ site.email }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">{% t global.contact %}</a>
       </nav>
       <p class="text-xs text-muted/30 tracking-wide">{% t global.copyright %}</p>

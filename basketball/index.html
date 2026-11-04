@@ -1,0 +1,133 @@
+---
+layout: default
+title: "Basketball"
+sticky_nav: true
+sitemap:
+  priority: 0.9
+description_key: basketball.meta_description
+---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Basketball",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  },
+  "description": "Anime 5-on-5 basketball for Android: lead the home team against the AI with jam-style dunks, ankle-breaking dribbles and manga cut-ins. Free, no ads, no purchases.",
+  "url": "{{ site.url }}{{ site.baseurl }}/basketball/",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.ygar.app.basketball",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Ygar Studio"
+  }
+}
+</script>
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/basketball/privacy-policy.html" %}{% assign home_url = lp | append: "/" %}
+
+{% comment %}
+  Basketball identity (app repo D:\dev\ninja-basket): the launcher icon's night navy 70
+  (#010116 page, #0b1236 / #111a46 surfaces), the home team's court blue 20 (#3b5bb5, the HUD
+  score plate), the ball's orange 10 (#f07a1e: the one CTA, rims, links), bone ink (#f2efe6).
+  Titles in Noto Sans bold italic, the manga cut-in voice of the in-game captions.
+{% endcomment %}
+<style>
+  .nbk { background:linear-gradient(180deg,#010116 0%,#0b1236 50%,#010116 100%); color:#f2efe6; }
+  .nbk-title { font-family:'Noto Sans',system-ui,sans-serif; font-weight:800; font-style:italic; letter-spacing:.01em; }
+  .nbk-eyebrow { letter-spacing:.22em; color:#7fa8ff; }
+  .nbk .bone { color:#f2efe6; } .nbk .muted { color:rgba(242,239,230,.68); }
+  .nbk .rule { border-top:1px solid rgba(127,168,255,.16); }
+  .nbk-card { background:#111a46; border:1px solid rgba(59,91,181,.55); border-radius:14px; box-shadow:0 10px 26px rgba(0,0,0,.4); }
+  .nbk-plate { background:#3b5bb5; color:#f2efe6; }
+  .nbk-cta { background:#f07a1e; color:#1a0b02; box-shadow:0 3px 0 #a14a0c; }
+  .nbk-cta:hover { background:#ff9a45; }
+  .nbk-ghost { border:1px solid rgba(240,122,30,.6); color:#f59a4e; }
+  .nbk-ghost:hover { background:rgba(240,122,30,.10); }
+  .nbk-chip { background:rgba(240,122,30,.16); color:#f59a4e; }
+  .nbk-note { border-inline-start:3px solid #f07a1e; background:rgba(240,122,30,.08); }
+</style>
+
+<div class="nbk">
+
+  <!-- HERO -->
+  <section class="max-w-4xl mx-auto px-6 pt-16 pb-14">
+    <div class="flex flex-col sm:flex-row sm:items-center gap-8">
+      <img src="{{ '/assets/basketball-icon.png' | relative_url }}" alt="Basketball" width="192" height="192"
+           class="w-24 h-24 rounded-3xl flex-shrink-0" style="box-shadow:0 8px 24px rgba(0,0,0,.5)"/>
+      <div>
+        <div class="flex items-center gap-3 mb-3">
+          <p class="nbk-eyebrow text-[11px] uppercase">{% t basketball.label %}</p>
+          <span class="nbk-chip px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase">{% t global.beta %}</span>
+        </div>
+        <h1 class="nbk-title text-4xl bone leading-tight mb-2">{% t basketball.tagline1 %}</h1>
+        <p class="nbk-title text-xl muted">{% t basketball.tagline2 %}</p>
+      </div>
+    </div>
+
+    <p class="mt-8 text-sm muted leading-relaxed max-w-2xl">{% t basketball.hero_note %}</p>
+
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="https://play.google.com/store/apps/details?id=com.ygar.app.basketball"
+         target="_blank" rel="noopener"
+         class="nbk-cta inline-flex items-center gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3.18 23.76a2 2 0 0 0 2.04-.15l11.62-6.72-2.6-2.6L3.18 23.76zm17.3-11.53L17.7 10.6 14.9 13.4l2.8 2.8 2.78-1.6a1.53 1.53 0 0 0 0-2.37zM3.05.24A1.5 1.5 0 0 0 2 1.64v20.72a1.5 1.5 0 0 0 1.05 1.4l12.17-12.17L3.05.24zm11.85 10.84L5.22.39l11.62 6.72-2.94 2.97z"/>
+        </svg>
+        <span>{% t basketball.cta %}</span>
+      </a>
+      <a href="{{ privacy_url | relative_url }}"
+         class="nbk-ghost inline-block px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+        {% t nav.privacy %}
+      </a>
+    </div>
+
+    {% comment %}Pre-launch: the Play URL 404s for the public today, so the page says so instead of
+       sending visitors to a Google error page.{% endcomment %}
+    <p class="text-xs muted mt-4">{% t basketball.store_status %}</p>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="max-w-4xl mx-auto px-6 py-14 rule">
+    <p class="nbk-eyebrow text-[11px] uppercase mb-3">{% t basketball.feat_label %}</p>
+    <h2 class="nbk-title text-2xl bone mb-10">{% t basketball.feat_title %}</h2>
+
+    <div class="grid gap-5 sm:grid-cols-2">
+      <div class="nbk-card p-6">
+        <div class="nbk-plate inline-block px-2 py-1 rounded text-[10px] tracking-widest uppercase mb-3">01</div>
+        <div class="nbk-title text-base bone mb-2">{% t basketball.feat1_title %}</div>
+        <p class="text-sm muted leading-relaxed">{% t basketball.feat1_body %}</p>
+      </div>
+      <div class="nbk-card p-6">
+        <div class="nbk-plate inline-block px-2 py-1 rounded text-[10px] tracking-widest uppercase mb-3">02</div>
+        <div class="nbk-title text-base bone mb-2">{% t basketball.feat2_title %}</div>
+        <p class="text-sm muted leading-relaxed">{% t basketball.feat2_body %}</p>
+      </div>
+      <div class="nbk-card p-6">
+        <div class="nbk-plate inline-block px-2 py-1 rounded text-[10px] tracking-widest uppercase mb-3">03</div>
+        <div class="nbk-title text-base bone mb-2">{% t basketball.feat3_title %}</div>
+        <p class="text-sm muted leading-relaxed">{% t basketball.feat3_body %}</p>
+      </div>
+      <div class="nbk-card p-6">
+        <div class="nbk-plate inline-block px-2 py-1 rounded text-[10px] tracking-widest uppercase mb-3">04</div>
+        <div class="nbk-title text-base bone mb-2">{% t basketball.feat4_title %}</div>
+        <p class="text-sm muted leading-relaxed">{% t basketball.feat4_body %}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATUS -->
+  <section class="max-w-4xl mx-auto px-6 py-14 pb-20 rule">
+    <div class="nbk-note ps-4 py-3 px-4 rounded-e-lg">
+      <p class="text-sm muted leading-relaxed">{% t basketball.proto %}</p>
+    </div>
+
+    <p class="text-xs mt-10">
+      <a href="{{ home_url | relative_url }}" class="hover:underline" style="color:#f59a4e">{% t global.back_home %}</a>
+    </p>
+  </section>
+
+</div>

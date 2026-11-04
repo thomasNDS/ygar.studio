@@ -1,0 +1,88 @@
+---
+layout: default
+title_key: nav.privacy
+title_suffix: "Titan Defense"
+sticky_nav: true
+permalink: /titan/privacy-policy.html
+sitemap:
+  priority: 0.5
+---
+
+{% comment %}
+  Titan Defense identity: see titan/index.html. The URL is /titan/privacy-policy.html (not the siblings'
+  /privacy-policy/) because that is the address declared in the app's Play Console forms
+  (docs/legal/play-forms.md in the app repo).
+  Content checked against the app repo on 2026-11-04: AndroidManifest.xml and the merged release
+  manifest (no permission besides AndroidX's internal DYNAMIC_RECEIVER_NOT_EXPORTED one, no
+  INTERNET), app/build.gradle.kts (AndroidX + Godot only: no ads, billing, analytics or sign-in),
+  game code (no HTTP/socket calls, no save file; allowBackup=false). Update it when the app gains
+  a service, a save or a permission. Shared text comes from solitaire_privacy (same offline case).
+{% endcomment %}
+<style>
+  .ttn { background:linear-gradient(180deg,#070b14 0%,#0d1422 60%,#070b14 100%); color:#e6edf5; min-height:100vh; }
+  .ttn .bone { color:#e6edf5; } .ttn .muted { color:rgba(230,237,245,.66); }
+  .ttn-title { font-family:'Noto Sans',system-ui,sans-serif; font-weight:800; letter-spacing:.04em; }
+  .ttn a.lnk { color:#2de2e6; }
+  .ttn .rule { border-bottom:1px solid rgba(45,226,230,.16); }
+  .ttn .note { border-inline-start:3px solid #d8641e; background:rgba(216,100,30,.08); }
+  .ttn strong { color:#e6edf5; font-weight:600; }
+</style>
+
+{% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}{% assign comma = pn.comma | default: ", " %}{% assign period = pn.period | default: "." %}{% assign app_url = lp | append: "/titan/" %}
+
+<div class="ttn">
+  <div class="max-w-2xl mx-auto px-6 py-12 pb-20">
+
+    <a href="{{ app_url | relative_url }}" class="inline-block mb-8 text-xs tracking-wide lnk hover:underline">{% t global.back %}</a>
+
+    <div class="mb-10 pb-8 rule">
+      <p class="text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#2de2e6">{% t titan_privacy.label %}</p>
+      <h1 class="ttn-title text-3xl tracking-wide bone mb-3">{% t titan_privacy.title %}</h1>
+      <p class="text-xs muted tracking-wide">{% t titan_privacy.meta %}</p>
+    </div>
+
+    <div class="note ps-4 py-3 px-4 mb-10 rounded-e-lg">
+      <p class="text-sm muted leading-relaxed">{% t titan_privacy.intro %}</p>
+    </div>
+
+    <h2 class="ttn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t titan_privacy.s1_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">
+      {% t titan_privacy.s1_body %}{{ sp }}<a href="mailto:{{ site.email }}" class="lnk hover:underline">{{ site.email }}</a>{{ period }}
+    </p>
+
+    <h2 class="ttn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t titan_privacy.s2_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-2">{% t titan_privacy.s2_intro %}</p>
+    <ul class="list-disc ms-5 mb-6 space-y-1">
+      <li class="text-sm muted">{% t titan_privacy.s2_li1 %}</li>
+      <li class="text-sm muted">{% t titan_privacy.s2_li2 %}</li>
+      <li class="text-sm muted">{% t titan_privacy.s2_li3 %}</li>
+      <li class="text-sm muted">{% t titan_privacy.s2_li4 %}</li>
+      <li class="text-sm muted">{% t titan_privacy.s2_li5 %}</li>
+      <li class="text-sm muted">{% t titan_privacy.s2_li6 %}</li>
+    </ul>
+
+    <h2 class="ttn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t titan_privacy.s3_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t titan_privacy.s3_body %}</p>
+
+    <h2 class="ttn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t titan_privacy.s4_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t titan_privacy.s4_body %}</p>
+
+    <h2 class="ttn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t titan_privacy.s5_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t titan_privacy.s5_body %}</p>
+
+    <h2 class="ttn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t titan_privacy.s6_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t titan_privacy.s6_body %}</p>
+
+    <h2 class="ttn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t titan_privacy.s7_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t titan_privacy.s7_body %}</p>
+
+    <h2 class="ttn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t titan_privacy.s8_title %}</h2>
+    <p class="text-sm muted leading-relaxed mb-6">{% t titan_privacy.s8_body %}</p>
+
+    <h2 class="ttn-title font-bold text-sm tracking-wide bone mt-8 mb-3">{% t titan_privacy.s9_title %}</h2>
+    <p class="text-sm muted leading-relaxed">
+      <a href="mailto:{{ site.email }}" class="lnk hover:underline">{{ site.email }}</a>
+    </p>
+
+  </div>
+</div>
