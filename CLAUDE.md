@@ -160,8 +160,7 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
 - **Source assets**: `D:\dev\burn`
 
 **Basketball** / **Titan Defense**
-- **Packages**: `com.ygar.app.basketball` (`D:\dev
-inja-basket`), `com.ygar.app.titan` (`D:\dev	itan-defense`).
+- **Packages**: `com.ygar.app.basketball` (`D:/dev/ninja-basket`), `com.ygar.app.titan` (`D:/dev/titan-defense`).
 - **Play Store**: pre-launch (closed test), pattern above. Icons `assets/basketball-icon.png` /
   `assets/titan-icon.png`: the launcher art downscaled to 192 px. No carousel yet.
 
