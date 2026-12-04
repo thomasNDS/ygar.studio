@@ -1,32 +1,12 @@
 ---
 layout: default
-title: "Burn!"
+title_key: burn.meta_title
+app: burn
 sticky_nav: true
 sitemap:
   priority: 0.9
 description_key: burn.meta_description
 ---
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Burn!",
-  "operatingSystem": "Android",
-  "applicationCategory": "GameApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "EUR"
-  },
-  "description": "A 3D dragon-flight game: ride a red wyvern, burn enemy fleets, towns and armies across four kingdoms, and pile up a treasure that only grows. Free campaign, one optional paid extension.",
-  "url": "{{ site.url }}{{ site.baseurl }}/burn/",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.ygar.app.burn",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Ygar Studio"
-  }
-}
-</script>
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/burn/privacy-policy/" %}{% assign home_url = lp | append: "/" %}
 
 {% comment %}
@@ -100,7 +80,7 @@ description_key: burn.meta_description
   <!-- TRAILER -->
   <section class="max-w-4xl mx-auto px-6 pb-14">
     <div class="brn-sheet overflow-hidden" style="aspect-ratio:16/9">
-      <iframe src="https://www.youtube-nocookie.com/embed/CaPR49bbF80?rel=0" title="Burn!"
+      <iframe src="https://www.youtube-nocookie.com/embed/CaPR49bbF80?rel=0" title="Burn! - Official Trailer"
               class="w-full h-full" style="border:0" loading="lazy"
               allow="accelerometer; encrypted-media; picture-in-picture; fullscreen"
               referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

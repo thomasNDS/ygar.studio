@@ -1,32 +1,12 @@
 ---
 layout: default
-title: "City Transport"
+title_key: citytransport.meta_title
+app: citytransport
 sticky_nav: true
 sitemap:
   priority: 0.9
 description_key: citytransport.meta_description
 ---
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "City Transport",
-  "operatingSystem": "Android",
-  "applicationCategory": "GameApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "EUR"
-  },
-  "description": "A minimalist transport-network strategy game. Draw lines across famous cities, route passengers by the shape of their destination, and keep every station from overcrowding.",
-  "url": "{{ site.url }}{{ site.baseurl }}/citytransport/",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.ygar.app.citytransport",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Ygar Studio"
-  }
-}
-</script>
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/citytransport/privacy-policy/" %}{% assign home_url = lp | append: "/" %}
 
 {% comment %}
@@ -58,7 +38,7 @@ description_key: citytransport.meta_description
   <!-- HERO -->
   <section class="max-w-4xl mx-auto px-6 pt-16 pb-14">
     <div class="flex flex-col sm:flex-row sm:items-center gap-8">
-      <img src="{{ '/assets/citytransport-icon.svg' | relative_url }}" alt="City Transport"
+      <img src="{{ '/assets/citytransport-icon.svg' | relative_url }}" alt="City Transport" width="96" height="96"
            class="w-24 h-24 rounded-3xl flex-shrink-0"/>
       <div>
         <div class="flex items-center gap-3 mb-3">

@@ -1,0 +1,70 @@
+# One entry per game; a page opts in with `app: <key>` in its front matter.
+# Feeds the head tags and JSON-LD in _layouts/default.html. Facts only: nothing here may be
+# invented (no ratings, no download counts).
+#
+# published: true only when play.google.com/store/apps/details?id=<package> answers 200.
+#            While false, the structured data carries no install URL (it would 404).
+# image:     raster, square, for og:image / twitter:image / schema.org image (SVG is not accepted).
+#            assets/og/*.png are 512 px renders of the icon SVGs: re-render when an icon changes.
+# video:     the YouTube trailer embedded in the page; values copied from the video's own page.
+
+enko:
+  name: "Enko Clues"
+  package: com.ygar.app.enko
+  published: true
+  image: /assets/enko/icon.png
+  image_size: 512
+  currency: USD
+
+igi:
+  name: "Igi"
+  package: com.ygar.app.igi
+  published: true
+  image: /assets/og/igi.png
+  image_size: 512
+  currency: USD
+
+citytransport:
+  name: "City Transport"
+  package: com.ygar.app.citytransport
+  published: false
+  image: /assets/og/citytransport.png
+  image_size: 512
+  currency: EUR
+
+solitaire:
+  name: "Ygar Solitaire"
+  package: com.ygar.app.solitaire
+  published: false
+  image: /assets/og/solitaire.png
+  image_size: 512
+  currency: EUR
+
+burn:
+  name: "Burn!"
+  package: com.ygar.app.burn
+  published: false
+  image: /assets/burn-icon.png
+  image_size: 192
+  currency: EUR
+  video:
+    id: CaPR49bbF80
+    name: "Burn! - Official Trailer"
+    upload_date: "2026-12-04T01:32:47-08:00"
+    duration: PT49S
+
+basketball:
+  name: "Basketball"
+  package: com.ygar.app.basketball
+  published: false
+  image: /assets/basketball-icon.png
+  image_size: 192
+  currency: EUR
+
+titan:
+  name: "Titan Defense"
+  package: com.ygar.app.titan
+  published: false
+  image: /assets/titan-icon.png
+  image_size: 192
+  currency: EUR

@@ -4,20 +4,7 @@ title_key: home.meta_title
 description_key: home.meta_description
 sitemap:
   priority: 1.0
-schema:
-  type: Organization
 ---
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Ygar Studio",
-  "url": "{{ site.url }}{{ site.baseurl }}/",
-  "logo": "{{ site.url }}{{ site.baseurl }}/assets/logo.svg",
-  "email": "{{ site.email }}",
-  "description": "{{ site.description }}"
-}
-</script>
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign enko_url = lp | append: "/enko/" %}{% assign igi_url = lp | append: "/igi/" %}{% assign citytransport_url = lp | append: "/citytransport/" %}{% assign solitaire_url = lp | append: "/solitaire/" %}{% assign burn_url = lp | append: "/burn/" %}{% assign basketball_url = lp | append: "/basketball/" %}{% assign titan_url = lp | append: "/titan/" %}
 
 <style>
@@ -48,6 +35,7 @@ schema:
 </style>
 
 <!-- HERO -->
+<h1 class="sr-only">{{ site.title }}</h1>
 <header id="ygar-hero" class="ygar-hero relative flex flex-col items-center justify-center min-h-screen px-6 pt-16 overflow-hidden"
         style="background: linear-gradient(180deg,#050D1F 0%,#0A1128 60%,#1A0D2E 100%)">
 
@@ -72,7 +60,7 @@ schema:
   <div class="ygar-glyph text-2xl" style="top:28%;left:78%;animation-delay:6s">𒈨</div>
 
   <div class="relative z-10 flex items-center justify-center gap-5 sm:gap-8 lg:gap-12 mb-8">
-    <img src="{{ '/assets/logo.svg' | relative_url }}" alt="Ygar Studio" class="h-24 sm:h-36 lg:h-48 w-auto flex-shrink-0"/>
+    <img src="{{ '/assets/logo.svg' | relative_url }}" alt="Ygar Studio" width="80" height="90" class="h-24 sm:h-36 lg:h-48 w-auto flex-shrink-0"/>
     <div class="text-left keep-font" dir="ltr">
       <div class="font-script text-[3.75rem] sm:text-[6rem] lg:text-[8.25rem] leading-none" style="font-family:'Macondo Swash Caps',cursive;color:#D4A947;text-shadow:3px 3px 0 rgba(255,255,255,0.3)">Ygar</div>
       <div class="font-serif text-sm sm:text-xl lg:text-[1.7rem] tracking-[0.4em] uppercase text-white mt-2 sm:mt-3 lg:mt-4">Studio</div>
@@ -207,7 +195,7 @@ schema:
 
     <a href="{{ enko_url | relative_url }}"
        class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/enko-icon.svg' | relative_url }}" alt="Enko Clues" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+      <img src="{{ '/assets/enko-icon.svg' | relative_url }}" alt="Enko Clues" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
       <div class="flex-1 min-w-0">
         <div class="font-display text-xl tracking-wide text-white mb-1">Enko Clues</div>
         <div class="font-serif text-sm text-muted">{% t home.enko_short %}</div>
@@ -219,7 +207,7 @@ schema:
 
     <a href="{{ igi_url | relative_url }}"
        class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/igi-icon.svg' | relative_url }}" alt="Igi" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+      <img src="{{ '/assets/igi-icon.svg' | relative_url }}" alt="Igi" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
       <div class="flex-1 min-w-0">
         <div class="font-display text-xl tracking-wide text-white mb-1">Igi</div>
         <div class="font-serif text-sm text-muted">{% t home.igi_short %}</div>
@@ -231,7 +219,7 @@ schema:
 
     <a href="{{ citytransport_url | relative_url }}"
        class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/citytransport-icon.svg' | relative_url }}" alt="City Transport" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+      <img src="{{ '/assets/citytransport-icon.svg' | relative_url }}" alt="City Transport" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-2 mb-1">
           <div class="font-display text-xl tracking-wide text-white">City Transport</div>
@@ -247,7 +235,7 @@ schema:
 
     <a href="{{ solitaire_url | relative_url }}"
        class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/solitaire-icon.svg' | relative_url }}" alt="Ygar Solitaire" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+      <img src="{{ '/assets/solitaire-icon.svg' | relative_url }}" alt="Ygar Solitaire" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-2 mb-1">
           <div class="font-display text-xl tracking-wide text-white">Ygar Solitaire</div>
@@ -263,7 +251,7 @@ schema:
 
     <a href="{{ burn_url | relative_url }}"
        class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/burn-icon.png' | relative_url }}" alt="Burn!" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+      <img src="{{ '/assets/burn-icon.png' | relative_url }}" alt="Burn!" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-2 mb-1">
           <div class="font-display text-xl tracking-wide text-white">Burn!</div>
@@ -279,7 +267,7 @@ schema:
 
     <a href="{{ basketball_url | relative_url }}"
        class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/basketball-icon.png' | relative_url }}" alt="Basketball" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+      <img src="{{ '/assets/basketball-icon.png' | relative_url }}" alt="Basketball" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-2 mb-1">
           <div class="font-display text-xl tracking-wide text-white">Basketball</div>
@@ -295,7 +283,7 @@ schema:
 
     <a href="{{ titan_url | relative_url }}"
        class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/titan-icon.png' | relative_url }}" alt="Titan Defense" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+      <img src="{{ '/assets/titan-icon.png' | relative_url }}" alt="Titan Defense" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
       <div class="flex-1 min-w-0">
         <div class="flex items-center gap-2 mb-1">
           <div class="font-display text-xl tracking-wide text-white">Titan Defense</div>

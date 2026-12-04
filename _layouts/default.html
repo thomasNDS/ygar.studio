@@ -5,32 +5,134 @@ page.url never carries it (the plugin builds each language into its own /<code>/
 {% if site.rtl_languages contains site.lang %}{% assign dir = "rtl" %}{% else %}{% assign dir = "ltr" %}{% endif %}
 {% assign script_font = site.script_fonts[site.lang] %}
 {% if page.title_key %}{% capture page_title %}{% t page.title_key %}{% endcapture %}{% assign page_title = page_title | strip %}{% if page.title_suffix %}{% assign page_title = page_title | append: " — " | append: page.title_suffix %}{% endif %}{% else %}{% assign page_title = page.title | default: site.title %}{% endif %}
-{% if page.description_key %}{% capture page_desc %}{% t page.description_key %}{% endcapture %}{% assign page_desc = page_desc | strip %}{% endif %}
+{% assign app = site.data.apps[page.app] %}
+{% if page.description_key %}{% capture page_desc %}{% t page.description_key %}{% endcapture %}{% assign page_desc = page_desc | strip %}{% elsif page.privacy and app %}{% capture page_desc %}{% t global.privacy_meta_description %}{% endcapture %}{% assign page_desc = page_desc | strip | replace: "%app%", app.name %}{% endif %}
+{% comment %}SEO values shared by the head tags and the JSON-LD graph. `root` = the site root without a language
+prefix (assets live there only); pages with `sitemap: false` (404) are noindex and get no canonical/hreflang/JSON-LD.{% endcomment %}
+{% if page.url == "/" %}{% assign full_title = page_title %}{% else %}{% assign full_title = page_title | append: " | " | append: site.title %}{% endif %}
+{% assign root = site.url | append: site.baseurl_root %}
+{% assign canonical = root | append: lp | append: page.url %}
+{% assign lang_tag = site.hreflang[site.lang] | default: site.lang %}
+{% if app %}{% assign share_image = app.image %}{% assign share_size = app.image_size %}{% assign share_alt = app.name %}{% else %}{% assign share_image = "/assets/og/studio.png" %}{% assign share_size = 512 %}{% assign share_alt = site.title %}{% endif %}
+{% assign indexable = true %}{% if page.sitemap == false %}{% assign indexable = false %}{% endif %}
 <html lang="{{ site.lang }}" dir="{{ dir }}"{% if script_font %} class="script-font"{% endif %}>
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>{{ page_title | escape }}</title>
+  <title>{{ full_title | escape }}</title>
   {% if page_desc %}<meta name="description" content="{{ page_desc | escape }}"/>{% endif %}
-  <link rel="canonical" href="{{ site.url }}{{ site.baseurl_root }}{{ lp }}{{ page.url }}"/>
+  {% if indexable %}<link rel="canonical" href="{{ canonical }}"/>{% else %}<meta name="robots" content="noindex"/>{% endif %}
   <meta property="og:type" content="website"/>
   <meta property="og:site_name" content="{{ site.title }}"/>
   <meta property="og:title" content="{{ page_title | escape }}"/>
   {% if page_desc %}<meta property="og:description" content="{{ page_desc | escape }}"/>{% endif %}
-  <meta property="og:url" content="{{ site.url }}{{ site.baseurl_root }}{{ lp }}{{ page.url }}"/>
+  {% if indexable %}<meta property="og:url" content="{{ canonical }}"/>{% endif %}
+  <meta property="og:image" content="{{ root }}{{ share_image }}"/>
+  <meta property="og:image:width" content="{{ share_size }}"/>
+  <meta property="og:image:height" content="{{ share_size }}"/>
+  <meta property="og:image:alt" content="{{ share_alt | escape }}"/>
+  <meta property="og:locale" content="{{ site.og_locales[site.lang] }}"/>
+  {% if indexable %}{% for l in site.languages %}{% unless l == site.lang %}<meta property="og:locale:alternate" content="{{ site.og_locales[l] }}"/>
+  {% endunless %}{% endfor %}{% endif %}
   <meta name="twitter:card" content="{{ site.twitter.card }}"/>
   <meta name="twitter:site" content="@{{ site.twitter.username }}"/>
+  <meta name="twitter:title" content="{{ page_title | escape }}"/>
+  {% if page_desc %}<meta name="twitter:description" content="{{ page_desc | escape }}"/>{% endif %}
+  <meta name="twitter:image" content="{{ root }}{{ share_image }}"/>
+  <meta name="twitter:image:alt" content="{{ share_alt | escape }}"/>
   <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}"/>
 
-  {% comment %}hreflang alternates: one per site language, EN as x-default{% endcomment %}
-  {% unless page.sitemap == false %}
+  {% comment %}hreflang alternates: one per site language, EN as x-default (sitemap.xml lists the same set){% endcomment %}
+  {% if indexable %}
   {% for l in site.languages %}{% if l == site.default_lang %}{% assign alt = "" %}{% else %}{% assign alt = "/" | append: l %}{% endif %}
-  <link rel="alternate" hreflang="{% if l == 'zh' %}zh-Hans{% else %}{{ l }}{% endif %}" href="{{ site.url }}{{ site.baseurl_root }}{{ alt }}{{ page.url }}"/>{% endfor %}
-  <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ site.baseurl_root }}{{ page.url }}"/>
-  {% endunless %}
-  <link rel="sitemap" type="application/xml" href="{{ '/sitemap.xml' | relative_url }}"/>
+  <link rel="alternate" hreflang="{{ site.hreflang[l] | default: l }}" href="{{ root }}{{ alt }}{{ page.url }}"/>{% endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ root }}{{ page.url }}"/>
+  {% endif %}
+  <link rel="sitemap" type="application/xml" href="{{ root }}/sitemap.xml"/>
+
+  {% comment %}Structured data: one graph per page. Organization + WebSite + WebPage everywhere; app pages
+  (`app:` front matter, data in _data/apps.yml) add the game, its trailer when it has one, and breadcrumbs.{% endcomment %}
+  {% if indexable %}
+  {% capture bc_home %}{% t nav.home %}{% endcapture %}{% capture bc_privacy %}{% t nav.privacy %}{% endcapture %}
+  {% capture home_desc %}{% t home.meta_description %}{% endcapture %}
+  {% assign app_url = root | append: lp | append: "/" | append: page.app | append: "/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "{{ root }}/#organization",
+        "name": {{ site.title | jsonify }},
+        "url": "{{ root }}/",
+        "logo": { "@type": "ImageObject", "url": "{{ root }}/assets/og/studio.png", "width": 512, "height": 512 },
+        "description": {{ home_desc | strip | jsonify }},
+        "email": {{ site.email | jsonify }},
+        "sameAs": {{ site.social.links | jsonify }}
+      },
+      {
+        "@type": "WebSite",
+        "@id": "{{ root }}/#website",
+        "name": {{ site.title | jsonify }},
+        "url": "{{ root }}/",
+        "publisher": { "@id": "{{ root }}/#organization" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "{{ canonical }}#webpage",
+        "url": "{{ canonical }}",
+        "name": {{ full_title | jsonify }},
+        {% if page_desc %}"description": {{ page_desc | jsonify }},{% endif %}
+        "inLanguage": "{{ lang_tag }}",
+        "isPartOf": { "@id": "{{ root }}/#website" },
+        {% if app %}"breadcrumb": { "@id": "{{ canonical }}#breadcrumb" },{% endif %}
+        {% if app %}{% if page.privacy %}"about": { "@id": "{{ app_url }}#app" }{% else %}"mainEntity": { "@id": "{{ canonical }}#app" }{% endif %}{% else %}"about": { "@id": "{{ root }}/#organization" }{% endif %}
+      }{% if app %}{% unless page.privacy %},
+      {
+        "@type": ["VideoGame", "MobileApplication"],
+        "@id": "{{ canonical }}#app",
+        "name": {{ app.name | jsonify }},
+        {% if page_desc %}"description": {{ page_desc | jsonify }},{% endif %}
+        "url": "{{ canonical }}",
+        "image": "{{ root }}{{ app.image }}",
+        "operatingSystem": "Android",
+        "gamePlatform": "Android",
+        "applicationCategory": "GameApplication",
+        {% if app.published %}"installUrl": "https://play.google.com/store/apps/details?id={{ app.package }}",{% endif %}
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "{{ app.currency }}" },
+        {% if app.video %}"trailer": { "@id": "{{ canonical }}#trailer" },{% endif %}
+        "author": { "@id": "{{ root }}/#organization" },
+        "publisher": { "@id": "{{ root }}/#organization" }
+      }{% if app.video %},
+      {
+        "@type": "VideoObject",
+        "@id": "{{ canonical }}#trailer",
+        "name": {{ app.video.name | jsonify }},
+        "description": {{ page_desc | default: app.video.name | jsonify }},
+        "thumbnailUrl": "https://i.ytimg.com/vi/{{ app.video.id }}/maxresdefault.jpg",
+        "uploadDate": "{{ app.video.upload_date }}",
+        "duration": "{{ app.video.duration }}",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/{{ app.video.id }}",
+        "url": "https://www.youtube.com/watch?v={{ app.video.id }}",
+        "publisher": { "@id": "{{ root }}/#organization" }
+      }{% endif %}{% endunless %},
+      {
+        "@type": "BreadcrumbList",
+        "@id": "{{ canonical }}#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": {{ bc_home | strip | jsonify }}, "item": "{{ root }}{{ lp }}/" },
+          { "@type": "ListItem", "position": 2, "name": {{ app.name | jsonify }}, "item": "{{ app_url }}" }{% if page.privacy %},
+          { "@type": "ListItem", "position": 3, "name": {{ bc_privacy | strip | jsonify }}, "item": "{{ canonical }}" }{% endif %}
+        ]
+      }{% endif %}
+    ]
+  }
+  </script>
+  {% endif %}
 
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="preconnect" href="https://cdn.tailwindcss.com"/>
   <link href="https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&family=Metamorphous&family=Noto+Sans:wght@400;500;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -79,7 +181,7 @@ page.url never carries it (the plugin builds each language into its own /<code>/
   <!-- NAV -->
   <nav class="{% if page.sticky_nav %}sticky{% else %}fixed{% endif %} inset-x-0 top-0 z-50 flex items-center justify-between px-6 h-16 border-b border-border bg-dark/90 backdrop-blur-md">
     <a href="{{ home_url | relative_url }}" class="flex items-center gap-3 no-underline">
-      <img src="{{ '/assets/logo.svg' | relative_url }}" alt="Ygar Studio" class="w-8 h-auto"/>
+      <img src="{{ '/assets/logo.svg' | relative_url }}" alt="Ygar Studio" width="80" height="90" class="w-8 h-auto"/>
       <div class="leading-none keep-font">
         <div class="font-script text-xl leading-none" style="font-family:'Macondo Swash Caps',cursive;color:#D4A947;text-shadow:1px 1px 0 rgba(255,255,255,0.25)">Ygar</div>
         <div class="font-sans text-[9px] tracking-[0.2em] uppercase text-muted mt-0.5">Studio</div>
@@ -102,13 +204,15 @@ page.url never carries it (the plugin builds each language into its own /<code>/
     </script>
   </nav>
 
+  <main>
   {{ content }}
+  </main>
 
   <!-- FOOTER -->
   <footer class="border-t border-border py-10 px-6">
     <div class="max-w-4xl mx-auto flex flex-col items-center gap-4">
       <div class="flex items-center gap-2 keep-font" dir="ltr">
-        <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" class="w-6 h-auto opacity-60"/>
+        <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="80" height="90" loading="lazy" class="w-6 h-auto opacity-60"/>
         <span class="font-script text-base" style="font-family:'Macondo Swash Caps',cursive;color:rgba(212,169,71,0.7);text-shadow:1px 1px 0 rgba(255,255,255,0.18)">Ygar</span>
         <span class="font-sans text-[10px] tracking-widest uppercase text-muted/40">Studio</span>
       </div>

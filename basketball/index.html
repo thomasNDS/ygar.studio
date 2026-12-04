@@ -1,32 +1,12 @@
 ---
 layout: default
-title: "Basketball"
+title_key: basketball.meta_title
+app: basketball
 sticky_nav: true
 sitemap:
   priority: 0.9
 description_key: basketball.meta_description
 ---
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Basketball",
-  "operatingSystem": "Android",
-  "applicationCategory": "GameApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "EUR"
-  },
-  "description": "Anime 5-on-5 basketball for Android: lead the home team against the AI with jam-style dunks, ankle-breaking dribbles and manga cut-ins. Free, no ads, no purchases.",
-  "url": "{{ site.url }}{{ site.baseurl }}/basketball/",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.ygar.app.basketball",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Ygar Studio"
-  }
-}
-</script>
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/basketball/privacy-policy.html" %}{% assign home_url = lp | append: "/" %}
 
 {% comment %}

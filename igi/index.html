@@ -1,32 +1,12 @@
 ---
 layout: default
-title: "Igi"
+title_key: igi.meta_title
+app: igi
 sticky_nav: true
 sitemap:
   priority: 0.9
 description_key: igi.meta_description
 ---
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Igi",
-  "operatingSystem": "Android",
-  "applicationCategory": "GameApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "description": "A pass-and-play word-association party game for 2 to 14 players.",
-  "url": "{{ site.url }}{{ site.baseurl }}/igi/",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.ygar.app.igi",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Ygar Studio"
-  }
-}
-</script>
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/igi/privacy-policy/" %}{% assign home_url = lp | append: "/" %}
 
 {% comment %}
@@ -69,7 +49,7 @@ description_key: igi.meta_description
 
     <div class="relative mb-8 mt-6">
       <div class="absolute inset-0 scale-150 rounded-full blur-2xl opacity-50" style="background:radial-gradient(circle,#E6CB85,transparent)"></div>
-      <img src="{{ '/assets/igi-icon.svg' | relative_url }}" alt="Igi" class="relative w-24 h-24 rounded-3xl" style="box-shadow:0 6px 18px rgba(0,0,0,0.45);outline:1px solid rgba(230,203,133,0.4)"/>
+      <img src="{{ '/assets/igi-icon.svg' | relative_url }}" alt="Igi" width="96" height="96" class="relative w-24 h-24 rounded-3xl" style="box-shadow:0 6px 18px rgba(0,0,0,0.45);outline:1px solid rgba(230,203,133,0.4)"/>
     </div>
 
     <h1 class="igi-title igi-gold text-6xl tracking-[0.12em] mb-6">IGI</h1>

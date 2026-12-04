@@ -1,32 +1,12 @@
 ---
 layout: default
-title: "Titan Defense"
+title_key: titan.meta_title
+app: titan
 sticky_nav: true
 sitemap:
   priority: 0.9
 description_key: titan.meta_description
 ---
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Titan Defense",
-  "operatingSystem": "Android",
-  "applicationCategory": "GameApplication",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "EUR"
-  },
-  "description": "Pilot a giant robot and defend a walled Tokyo of 2060 against colossal Kaiju. A 3D mech action game for Android. Free, no ads, no purchases.",
-  "url": "{{ site.url }}{{ site.baseurl }}/titan/",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.ygar.app.titan",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Ygar Studio"
-  }
-}
-</script>
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/titan/privacy-policy.html" %}{% assign home_url = lp | append: "/" %}
 
 {% comment %}

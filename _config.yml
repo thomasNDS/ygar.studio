@@ -13,11 +13,11 @@ twitter:
 social:
   name: Ygar Studio
   links:
-    - https://play.google.com/store/apps/developer?id=Ygar+Studio
+    - https://play.google.com/store/apps/dev?id=7440398842638746377
+    - https://www.youtube.com/@Ygarstudio
 
 plugins:
   - jekyll-multiple-languages-plugin
-  - jekyll-sitemap
   - jekyll-seo-tag
 
 # Site languages = the Burn app's UI languages (game/scripts/autoload/i18n.gd SUPPORTED).
@@ -46,6 +46,30 @@ language_names:
   ja: 日本語
   ko: 한국어
 rtl_languages: [ar]
+# hreflang / inLanguage value when it differs from the language code.
+hreflang:
+  zh: zh-Hans
+# og:locale per language (language_TERRITORY, the form Open Graph expects).
+og_locales:
+  en: en_US
+  fr: fr_FR
+  id: id_ID
+  de: de_DE
+  es: es_ES
+  fil: fil_PH
+  it: it_IT
+  nl: nl_NL
+  pl: pl_PL
+  pt: pt_BR
+  vi: vi_VN
+  tr: tr_TR
+  ru: ru_RU
+  uk: uk_UA
+  ar: ar_AR
+  hi: hi_IN
+  zh: zh_CN
+  ja: ja_JP
+  ko: ko_KR
 # Languages whose script the decorative faces (Metamorphous, Macondo, Kurale) lack: every text
 # element switches to this Google Font family (+ Noto Sans for Latin). `css` = the css2 family spec.
 script_fonts:
@@ -65,6 +89,7 @@ exclude_from_localizations:
   - CLAUDE.md
 
 exclude:
+  - README.md
   - Gemfile
   - Gemfile.lock
   - CLAUDE.md
