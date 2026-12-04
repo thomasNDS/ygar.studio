@@ -24,6 +24,7 @@ p, li { text-wrap: pretty; overflow-wrap: break-word; }
 #lang-switch .chev { transition: transform .2s ease; }
 #lang-switch[open] .chev { transform: rotate(180deg); }
 #lang-switch[open] > ul { animation: studio-pop .16s ease-out; }
+#lang-switch > ul { scrollbar-width: thin; scrollbar-color: #3D2A5A transparent; }
 #lang-switch a { transition: color .12s ease, background-color .12s ease; }
 #lang-switch a[aria-current] { color: #E6CB85; background: rgba(212,169,71,.10); box-shadow: inset 2px 0 0 #D4A947; }
 [dir="rtl"] #lang-switch a[aria-current] { box-shadow: inset -2px 0 0 #D4A947; }
