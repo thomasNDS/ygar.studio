@@ -1,0 +1,31 @@
+---
+layout: none
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+{%- comment -%}
+  One <url> per page per language, each listing every language version as an alternate
+  (same set as the hreflang links in _layouts/default.html). Built once, at the root
+  (_plugins/seo.rb drops the per-language copies and provides page.lastmod).
+{%- endcomment -%}
+{%- assign root = site.url | append: site.baseurl_root -%}
+{%- assign pages = site.pages | where: "layout", "default" | sort: "url" %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- for p in pages -%}
+{%- if p.sitemap == false -%}{%- continue -%}{%- endif -%}
+{%- for lang in site.languages -%}
+{%- if lang == site.default_lang -%}{%- assign prefix = "" -%}{%- else -%}{%- assign prefix = "/" | append: lang -%}{%- endif %}
+  <url>
+    <loc>{{ root }}{{ prefix }}{{ p.url | xml_escape }}</loc>
+    {%- if p.lastmod[lang] %}
+    <lastmod>{{ p.lastmod[lang] }}</lastmod>
+    {%- endif -%}
+    {%- for alt in site.languages -%}
+    {%- if alt == site.default_lang -%}{%- assign alt_prefix = "" -%}{%- else -%}{%- assign alt_prefix = "/" | append: alt -%}{%- endif %}
+    <xhtml:link rel="alternate" hreflang="{{ site.hreflang[alt] | default: alt }}" href="{{ root }}{{ alt_prefix }}{{ p.url | xml_escape }}"/>
+    {%- endfor %}
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ root }}{{ p.url | xml_escape }}"/>
+  </url>
+{%- endfor -%}
+{%- endfor %}
+</urlset>
