@@ -22,6 +22,16 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
   marks opt out with `keep-font`). Use logical utilities (`ms-`/`ps-`/`rounded-e-`,
   `border-inline-start`) so RTL mirrors. Text joined around a link/email uses `{{ sp }}`,
   `{{ comma }}`, `{{ period }}` (from `_config.yml` `punctuation`: ja/zh have no spaces, 。、).
+- **SEO lives in the layout head, fed by data** — never paste meta tags or JSON-LD into a page.
+  Front matter: `title_key` (+ `description_key`) on every page; app pages add `app: <key>`, their
+  privacy pages `app: <key>` + `privacy: true` (description = `global.privacy_meta_description`,
+  `%app%` replaced). `_data/apps.yml` holds each game's package, share image, `published` flag
+  (true only once its Play URL answers 200: it gates `installUrl`) and trailer. The layout derives
+  title, canonical, hreflang, Open Graph/Twitter, and one JSON-LD graph (Organization, WebSite,
+  WebPage, VideoGame, VideoObject, BreadcrumbList). `sitemap.xml` is ours (every page x language,
+  alternates, `lastmod` from git via `_plugins/seo.rb`); `sitemap: false` = noindex (404).
+  One `<h1>` per page, `<main>` comes from the layout, every `<img>` has `alt`, `width`, `height`.
+  New game: add it to `_data/apps.yml` with a square PNG share image (`assets/og/`, 512 px).
 - The **studio shell is shared and constant**: `_layouts/default.html` nav + footer use the dark-lapis studio chrome and the gold Macondo "Ygar" wordmark on every page.
 
 ### Per-app identity (SPEC)
