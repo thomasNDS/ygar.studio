@@ -21,6 +21,7 @@ sitemap:
 <style>
   .ttn { background:linear-gradient(180deg,#070b14 0%,#0d1422 60%,#070b14 100%); color:#e6edf5; min-height:100vh; }
   .ttn .bone { color:#e6edf5; } .ttn .muted { color:rgba(230,237,245,.66); }
+  .ttn { --focus:#2de2e6; }
   .ttn-title { font-family:'Noto Sans',system-ui,sans-serif; font-weight:800; letter-spacing:.04em; }
   .ttn a.lnk { color:#2de2e6; }
   .ttn .rule { border-bottom:1px solid rgba(45,226,230,.16); }
@@ -31,9 +32,9 @@ sitemap:
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}{% assign comma = pn.comma | default: ", " %}{% assign period = pn.period | default: "." %}{% assign app_url = lp | append: "/titan/" %}
 
 <div class="ttn">
-  <div class="max-w-2xl mx-auto px-6 py-12 pb-20">
+  <div class="policy max-w-2xl mx-auto px-6 py-10 sm:py-12 pb-20">
 
-    <a href="{{ app_url | relative_url }}" class="inline-block mb-8 text-xs tracking-wide lnk hover:underline">{% t global.back %}</a>
+    <a href="{{ app_url | relative_url }}" class="inline-block mb-6 py-2 text-xs tracking-wide lnk hover:underline">{% t global.back %}</a>
 
     <div class="mb-10 pb-8 rule">
       <p class="text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#2de2e6">{% t titan_privacy.label %}</p>

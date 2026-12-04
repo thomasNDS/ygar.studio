@@ -30,12 +30,12 @@ description_key: enko.meta_description
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign privacy_url = lp | append: "/enko/privacy-policy/" %}{% assign home_url = lp | append: "/" %}
 
 <!-- BACK TO HOME -->
-<div class="max-w-4xl mx-auto px-6 pt-6">
-  <a href="{{ home_url | relative_url }}" class="text-xs tracking-wide text-muted/60 hover:text-white transition-colors">{% t global.back_home %}</a>
+<div class="max-w-4xl mx-auto px-6 pt-4">
+  <a href="{{ home_url | relative_url }}" class="inline-block py-2 text-xs tracking-wide text-muted hover:text-white transition-colors">{% t global.back_home %}</a>
 </div>
 
 <!-- HERO -->
-<header class="relative flex flex-col items-center justify-center px-6 pt-10 pb-24 overflow-hidden text-center"
+<header class="relative flex flex-col items-center justify-center px-6 pt-8 sm:pt-10 pb-16 sm:pb-24 overflow-hidden text-center"
         style="background: radial-gradient(ellipse 80% 60% at 50% 60%, rgba(124,58,237,0.18) 0%, transparent 70%), linear-gradient(180deg,#050D1F 0%,#0A1128 60%,#1A0D2E 100%)">
 
   <div class="absolute top-6 left-6 w-16 h-16 border-t border-l border-muted/20 pointer-events-none"></div>
@@ -60,8 +60,8 @@ description_key: enko.meta_description
 
   <a href="https://play.google.com/store/apps/details?id=com.ygar.app.enko"
      target="_blank" rel="noopener"
-     class="inline-flex items-center gap-3 px-6 py-3.5 border border-accent rounded hover:bg-accent/10 transition-colors">
-    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+     class="btn gap-3 px-6 py-3.5 border border-accent rounded-md hover:bg-accent/20 hover:border-accent-light">
+    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
       <path d="M3.18 23.76a2 2 0 0 0 2.04-.15l11.62-6.72-2.6-2.6L3.18 23.76zm17.3-11.53L17.7 10.6 14.9 13.4l2.8 2.8 2.78-1.6a1.53 1.53 0 0 0 0-2.37zM3.05.24A1.5 1.5 0 0 0 2 1.64v20.72a1.5 1.5 0 0 0 1.05 1.4l12.17-12.17L3.05.24zm11.85 10.84L5.22.39l11.62 6.72-2.94 2.97z"/>
     </svg>
     <span class="font-sans text-sm tracking-[0.08em] uppercase">{% t enko.cta %}</span>
@@ -70,20 +70,20 @@ description_key: enko.meta_description
 </header>
 
 <!-- SCREENSHOTS -->
-<section class="py-16 border-t border-border">
+<section class="py-12 sm:py-16 border-t border-border">
   <div class="max-w-4xl mx-auto px-6 mb-6">
-    <p class="text-[11px] tracking-[0.22em] uppercase text-accent-light">{% t enko.screenshots_label %}</p>
+    <p id="shots-label" class="text-[11px] tracking-[0.22em] uppercase text-accent-light">{% t enko.screenshots_label %}</p>
   </div>
-  <div class="flex gap-4 px-6 overflow-x-auto pb-2 max-w-4xl mx-auto" style="scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;">
-    <img src="{{ '/assets/enko/screenshots/1.jpg' | relative_url }}" alt="" class="h-[480px] w-auto rounded-2xl border border-border flex-shrink-0" style="scroll-snap-align:start"/>
-    <img src="{{ '/assets/enko/screenshots/2.jpg' | relative_url }}" alt="" class="h-[480px] w-auto rounded-2xl border border-border flex-shrink-0" style="scroll-snap-align:start"/>
-    <img src="{{ '/assets/enko/screenshots/3.jpg' | relative_url }}" alt="" class="h-[480px] w-auto rounded-2xl border border-border flex-shrink-0" style="scroll-snap-align:start"/>
-    <img src="{{ '/assets/enko/screenshots/4.jpg' | relative_url }}" alt="" class="h-[480px] w-auto rounded-2xl border border-border flex-shrink-0" style="scroll-snap-align:start"/>
+  <div class="shots px-6 max-w-4xl mx-auto" tabindex="0" role="group" aria-labelledby="shots-label">
+    <img src="{{ '/assets/enko/screenshots/1.jpg' | relative_url }}" alt="" loading="lazy" width="1220" height="2590" class="rounded-2xl border border-border"/>
+    <img src="{{ '/assets/enko/screenshots/2.jpg' | relative_url }}" alt="" loading="lazy" width="1210" height="2594" class="rounded-2xl border border-border"/>
+    <img src="{{ '/assets/enko/screenshots/3.jpg' | relative_url }}" alt="" loading="lazy" width="1220" height="2566" class="rounded-2xl border border-border"/>
+    <img src="{{ '/assets/enko/screenshots/4.jpg' | relative_url }}" alt="" loading="lazy" width="1220" height="2574" class="rounded-2xl border border-border"/>
   </div>
 </section>
 
 <!-- ABOUT -->
-<section class="max-w-4xl mx-auto px-6 py-16 border-t border-border">
+<section class="max-w-4xl mx-auto px-6 py-12 sm:py-16 border-t border-border">
   <p class="text-[11px] tracking-[0.22em] uppercase text-accent-light mb-3">{% t enko.about_label %}</p>
   <h2 class="font-display text-2xl tracking-wide mb-6">{% t enko.about_title %}</h2>
   <p class="font-serif text-muted leading-relaxed mb-4">{% t enko.about_body1 %}</p>
@@ -91,31 +91,31 @@ description_key: enko.meta_description
 </section>
 
 <!-- FEATURES -->
-<section class="max-w-4xl mx-auto px-6 py-16 border-t border-border">
+<section class="max-w-4xl mx-auto px-6 py-12 sm:py-16 border-t border-border">
   <p class="text-[11px] tracking-[0.22em] uppercase text-accent-light mb-3">{% t enko.feat_label %}</p>
   <h2 class="font-display text-2xl tracking-wide mb-8">{% t enko.feat_title %}</h2>
   <ul class="grid sm:grid-cols-2 gap-4">
     <li class="p-5 rounded-xl border border-border bg-card">
-      <div class="font-serif font-bold text-sm mb-1">{% t enko.feat1_title %}</div>
-      <div class="text-xs text-muted leading-relaxed">{% t enko.feat1_body %}</div>
+      <div class="font-serif font-bold text-base mb-1.5">{% t enko.feat1_title %}</div>
+      <div class="text-sm text-muted leading-relaxed">{% t enko.feat1_body %}</div>
     </li>
     <li class="p-5 rounded-xl border border-border bg-card">
-      <div class="font-serif font-bold text-sm mb-1">{% t enko.feat2_title %}</div>
-      <div class="text-xs text-muted leading-relaxed">{% t enko.feat2_body %}</div>
+      <div class="font-serif font-bold text-base mb-1.5">{% t enko.feat2_title %}</div>
+      <div class="text-sm text-muted leading-relaxed">{% t enko.feat2_body %}</div>
     </li>
     <li class="p-5 rounded-xl border border-border bg-card">
-      <div class="font-serif font-bold text-sm mb-1">{% t enko.feat3_title %}</div>
-      <div class="text-xs text-muted leading-relaxed">{% t enko.feat3_body %}</div>
+      <div class="font-serif font-bold text-base mb-1.5">{% t enko.feat3_title %}</div>
+      <div class="text-sm text-muted leading-relaxed">{% t enko.feat3_body %}</div>
     </li>
     <li class="p-5 rounded-xl border border-border bg-card">
-      <div class="font-serif font-bold text-sm mb-1">{% t enko.feat4_title %}</div>
-      <div class="text-xs text-muted leading-relaxed">{% t enko.feat4_body %}</div>
+      <div class="font-serif font-bold text-base mb-1.5">{% t enko.feat4_title %}</div>
+      <div class="text-sm text-muted leading-relaxed">{% t enko.feat4_body %}</div>
     </li>
   </ul>
 </section>
 
 <!-- CATEGORIES -->
-<section class="max-w-4xl mx-auto px-6 py-16 border-t border-border">
+<section class="max-w-4xl mx-auto px-6 py-12 sm:py-16 border-t border-border">
   <p class="text-[11px] tracking-[0.22em] uppercase text-accent-light mb-3">{% t enko.cat_label %}</p>
   <h2 class="font-display text-2xl tracking-wide mb-6">{% t enko.cat_title %}</h2>
   <div class="flex flex-wrap gap-2">
@@ -128,7 +128,7 @@ description_key: enko.meta_description
 
 <!-- PRIVACY LINK -->
 <section class="max-w-4xl mx-auto px-6 py-10 border-t border-border">
-  <a href="{{ privacy_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">
+  <a href="{{ privacy_url | relative_url }}" class="inline-block py-2 text-xs text-muted tracking-wide hover:text-white transition-colors">
     {% t nav.privacy %} →
   </a>
 </section>

@@ -37,6 +37,7 @@ description_key: basketball.meta_description
 {% endcomment %}
 <style>
   .nbk { background:linear-gradient(180deg,#010116 0%,#0b1236 50%,#010116 100%); color:#f2efe6; }
+  .nbk { --focus:#f59a4e; }
   .nbk-title { font-family:'Noto Sans',system-ui,sans-serif; font-weight:800; font-style:italic; letter-spacing:.01em; }
   .nbk-eyebrow { letter-spacing:.22em; color:#7fa8ff; }
   .nbk .bone { color:#f2efe6; } .nbk .muted { color:rgba(242,239,230,.68); }
@@ -54,7 +55,7 @@ description_key: basketball.meta_description
 <div class="nbk">
 
   <!-- HERO -->
-  <section class="max-w-4xl mx-auto px-6 pt-16 pb-14">
+  <section class="max-w-4xl mx-auto px-6 pt-10 sm:pt-16 pb-12 sm:pb-14">
     <div class="flex flex-col sm:flex-row sm:items-center gap-8">
       <img src="{{ '/assets/basketball-icon.png' | relative_url }}" alt="Basketball" width="192" height="192"
            class="w-24 h-24 rounded-3xl flex-shrink-0" style="box-shadow:0 8px 24px rgba(0,0,0,.5)"/>
@@ -63,8 +64,8 @@ description_key: basketball.meta_description
           <p class="nbk-eyebrow text-[11px] uppercase">{% t basketball.label %}</p>
           <span class="nbk-chip px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase">{% t global.beta %}</span>
         </div>
-        <h1 class="nbk-title text-4xl bone leading-tight mb-2">{% t basketball.tagline1 %}</h1>
-        <p class="nbk-title text-xl muted">{% t basketball.tagline2 %}</p>
+        <h1 class="nbk-title text-3xl sm:text-4xl bone leading-tight mb-2">{% t basketball.tagline1 %}</h1>
+        <p class="nbk-title text-lg sm:text-xl muted">{% t basketball.tagline2 %}</p>
       </div>
     </div>
 
@@ -73,14 +74,14 @@ description_key: basketball.meta_description
     <div class="mt-8 flex flex-wrap gap-3">
       <a href="https://play.google.com/store/apps/details?id=com.ygar.app.basketball"
          target="_blank" rel="noopener"
-         class="nbk-cta inline-flex items-center gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+         class="btn nbk-cta gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M3.18 23.76a2 2 0 0 0 2.04-.15l11.62-6.72-2.6-2.6L3.18 23.76zm17.3-11.53L17.7 10.6 14.9 13.4l2.8 2.8 2.78-1.6a1.53 1.53 0 0 0 0-2.37zM3.05.24A1.5 1.5 0 0 0 2 1.64v20.72a1.5 1.5 0 0 0 1.05 1.4l12.17-12.17L3.05.24zm11.85 10.84L5.22.39l11.62 6.72-2.94 2.97z"/>
         </svg>
         <span>{% t basketball.cta %}</span>
       </a>
       <a href="{{ privacy_url | relative_url }}"
-         class="nbk-ghost inline-block px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+         class="btn nbk-ghost gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
         {% t nav.privacy %}
       </a>
     </div>
@@ -91,9 +92,9 @@ description_key: basketball.meta_description
   </section>
 
   <!-- FEATURES -->
-  <section class="max-w-4xl mx-auto px-6 py-14 rule">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 rule">
     <p class="nbk-eyebrow text-[11px] uppercase mb-3">{% t basketball.feat_label %}</p>
-    <h2 class="nbk-title text-2xl bone mb-10">{% t basketball.feat_title %}</h2>
+    <h2 class="nbk-title text-2xl bone mb-8 sm:mb-10">{% t basketball.feat_title %}</h2>
 
     <div class="grid gap-5 sm:grid-cols-2">
       <div class="nbk-card p-6">
@@ -120,13 +121,13 @@ description_key: basketball.meta_description
   </section>
 
   <!-- STATUS -->
-  <section class="max-w-4xl mx-auto px-6 py-14 pb-20 rule">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 pb-20 rule">
     <div class="nbk-note ps-4 py-3 px-4 rounded-e-lg">
       <p class="text-sm muted leading-relaxed">{% t basketball.proto %}</p>
     </div>
 
     <p class="text-xs mt-10">
-      <a href="{{ home_url | relative_url }}" class="hover:underline" style="color:#f59a4e">{% t global.back_home %}</a>
+      <a href="{{ home_url | relative_url }}" class="inline-block py-2 hover:underline" style="color:#f59a4e">{% t global.back_home %}</a>
     </p>
   </section>
 

@@ -39,6 +39,7 @@ description_key: burn.meta_description
 <link href="https://fonts.googleapis.com/css2?family=Kurale&display=swap" rel="stylesheet"/>
 <style>
   .brn { background:linear-gradient(180deg,#12080a 0%,#1d0a0e 45%,#12080a 100%); color:#f4ead6; }
+  .brn { --focus:#e8b23a; }
   .brn-title { font-family:'Kurale','Noto Serif',serif; font-weight:400; letter-spacing:.01em; }
   .brn-eyebrow { font-family:'Noto Sans',system-ui,sans-serif; letter-spacing:.22em; color:#e2562b; }
   .brn .bone { color:#f4ead6; } .brn .muted { color:rgba(244,234,214,.66); }
@@ -61,7 +62,7 @@ description_key: burn.meta_description
 <div class="brn">
 
   <!-- HERO -->
-  <section class="max-w-4xl mx-auto px-6 pt-16 pb-14">
+  <section class="max-w-4xl mx-auto px-6 pt-10 sm:pt-16 pb-12 sm:pb-14">
     <div class="flex flex-col sm:flex-row sm:items-center gap-8">
       <img src="{{ '/assets/burn-icon.png' | relative_url }}" alt="Burn!" width="192" height="192"
            class="w-24 h-24 rounded-3xl flex-shrink-0" style="box-shadow:0 8px 24px rgba(0,0,0,.5)"/>
@@ -70,8 +71,8 @@ description_key: burn.meta_description
           <p class="brn-eyebrow text-[11px] uppercase">{% t burn.label %}</p>
           <span class="brn-chip px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase">{% t global.beta %}</span>
         </div>
-        <h1 class="brn-title text-4xl bone leading-tight mb-2">{% t burn.tagline1 %}</h1>
-        <p class="brn-title text-xl muted">{% t burn.tagline2 %}</p>
+        <h1 class="brn-title text-3xl sm:text-4xl bone leading-tight mb-2">{% t burn.tagline1 %}</h1>
+        <p class="brn-title text-lg sm:text-xl muted">{% t burn.tagline2 %}</p>
       </div>
     </div>
 
@@ -80,14 +81,14 @@ description_key: burn.meta_description
     <div class="mt-8 flex flex-wrap gap-3">
       <a href="https://play.google.com/store/apps/details?id=com.ygar.app.burn"
          target="_blank" rel="noopener"
-         class="brn-cta inline-flex items-center gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+         class="btn brn-cta gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M3.18 23.76a2 2 0 0 0 2.04-.15l11.62-6.72-2.6-2.6L3.18 23.76zm17.3-11.53L17.7 10.6 14.9 13.4l2.8 2.8 2.78-1.6a1.53 1.53 0 0 0 0-2.37zM3.05.24A1.5 1.5 0 0 0 2 1.64v20.72a1.5 1.5 0 0 0 1.05 1.4l12.17-12.17L3.05.24zm11.85 10.84L5.22.39l11.62 6.72-2.94 2.97z"/>
         </svg>
         <span>{% t burn.cta %}</span>
       </a>
       <a href="{{ privacy_url | relative_url }}"
-         class="brn-ghost inline-block px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+         class="btn brn-ghost gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
         {% t nav.privacy %}
       </a>
     </div>
@@ -108,9 +109,9 @@ description_key: burn.meta_description
   </section>
 
   <!-- THE KINGDOMS -->
-  <section class="max-w-4xl mx-auto px-6 py-14 rule">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 rule">
     <p class="brn-eyebrow text-[11px] uppercase mb-3">{% t burn.kingdoms_label %}</p>
-    <h2 class="brn-title text-2xl bone mb-10">{% t burn.kingdoms_title %}</h2>
+    <h2 class="brn-title text-2xl bone mb-8 sm:mb-10">{% t burn.kingdoms_title %}</h2>
 
     <div class="grid gap-5 sm:grid-cols-2">
 
@@ -142,7 +143,7 @@ description_key: burn.meta_description
   </section>
 
   <!-- HOW IT FLIES -->
-  <section class="max-w-4xl mx-auto px-6 py-14 rule">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 rule">
     <p class="brn-eyebrow text-[11px] uppercase mb-3">{% t burn.flight_label %}</p>
     <h2 class="brn-title text-2xl bone mb-6">{% t burn.flight_title %}</h2>
     <div class="brn-bar rounded-xl p-6">
@@ -157,9 +158,9 @@ description_key: burn.meta_description
   </section>
 
   <!-- FEATURES -->
-  <section class="max-w-4xl mx-auto px-6 py-14 rule">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 rule">
     <p class="brn-eyebrow text-[11px] uppercase mb-3">{% t burn.feat_label %}</p>
-    <h2 class="brn-title text-2xl bone mb-10">{% t burn.feat_title %}</h2>
+    <h2 class="brn-title text-2xl bone mb-8 sm:mb-10">{% t burn.feat_title %}</h2>
 
     <div class="grid gap-5 sm:grid-cols-2">
       <div class="brn-bar p-6 rounded-xl">
@@ -196,14 +197,14 @@ description_key: burn.meta_description
   </section>
 
   <!-- WHAT IT COSTS -->
-  <section class="max-w-4xl mx-auto px-6 py-14 pb-20">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 pb-20">
     <p class="brn-eyebrow text-[11px] uppercase mb-3">{% t burn.cost_label %}</p>
     <h2 class="brn-title text-2xl bone mb-6">{% t burn.cost_title %}</h2>
     <p class="text-sm muted leading-relaxed mb-4">{% t burn.cost_body1 %}</p>
     <p class="text-sm muted leading-relaxed">{% t burn.cost_body2 %}</p>
 
     <p class="text-xs mt-10">
-      <a href="{{ home_url | relative_url }}" class="hover:underline" style="color:#e8b23a">{% t global.back_home %}</a>
+      <a href="{{ home_url | relative_url }}" class="inline-block py-2 hover:underline" style="color:#e8b23a">{% t global.back_home %}</a>
     </p>
   </section>
 

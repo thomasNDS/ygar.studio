@@ -37,7 +37,8 @@ description_key: igi.meta_description
 {% endcomment %}
 <style>
   .igi { background: linear-gradient(180deg,#F5EBD6 0%,#E8D9B8 55%,#C9B084 100%); color:#4A3A2E; }
-  .igi .ink-900 { color:#2A1F18; } .igi .ink-700 { color:#4A3A2E; } .igi .ink-500 { color:#7A6755; }
+  .igi .ink-900 { color:#2A1F18; } .igi .ink-700 { color:#4A3A2E; } .igi .ink-500 { color:#5E4E3F; }
+  .igi { --focus:#2A1F18; } .igi-hero { --focus:#E6CB85; }
   .igi-title { font-family:'Metamorphous',serif; }
   /* HERO = the deck's lacquered case: slate chrome + gold, distinct from the cream how-to-play page below it */
   .igi-hero { background: radial-gradient(ellipse 80% 60% at 50% 55%, rgba(230,203,133,0.16) 0%, transparent 70%), linear-gradient(180deg,#1A2237 0%,#222C44 55%,#1A2237 100%);
@@ -59,9 +60,9 @@ description_key: igi.meta_description
 <div class="igi">
 
   <!-- HERO (slate/gold deck-case — deliberately unlike the cream page below) -->
-  <header class="igi-hero relative flex flex-col items-center justify-center px-6 pt-10 pb-24 overflow-hidden text-center">
+  <header class="igi-hero relative flex flex-col items-center justify-center px-6 pt-10 pb-16 sm:pb-24 overflow-hidden text-center">
     <!-- back to studio home -->
-    <a href="{{ home_url | relative_url }}" class="igi-back absolute top-5 left-6 text-xs tracking-wide transition-colors">{% t global.back_home %}</a>
+    <a href="{{ home_url | relative_url }}" class="igi-back absolute top-3 start-6 py-2 text-xs tracking-wide transition-colors">{% t global.back_home %}</a>
 
     <!-- gilded corner filigree (diagonal pair; top-left is left clear for the back link) -->
     <div class="absolute top-6 right-6 w-16 h-16 border-t-2 border-r-2 pointer-events-none" style="border-color:rgba(230,203,133,0.55)"></div>
@@ -85,8 +86,8 @@ description_key: igi.meta_description
 
     <a href="https://play.google.com/store/apps/details?id=com.ygar.app.igi"
        target="_blank" rel="noopener"
-       class="igi-cta inline-flex items-center gap-3 px-7 py-3.5 rounded-[10px] transition-all no-underline">
-      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+       class="btn igi-cta gap-3 px-7 py-3.5 rounded-[10px] no-underline">
+      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
         <path d="M3.18 23.76a2 2 0 0 0 2.04-.15l11.62-6.72-2.6-2.6L3.18 23.76zm17.3-11.53L17.7 10.6 14.9 13.4l2.8 2.8 2.78-1.6a1.53 1.53 0 0 0 0-2.37zM3.05.24A1.5 1.5 0 0 0 2 1.64v20.72a1.5 1.5 0 0 0 1.05 1.4l12.17-12.17L3.05.24zm11.85 10.84L5.22.39l11.62 6.72-2.94 2.97z"/>
       </svg>
       <span class="igi-title text-sm tracking-[0.08em] uppercase">{% t igi.cta %}</span>
@@ -94,40 +95,40 @@ description_key: igi.meta_description
   </header>
 
   <!-- ABOUT / HOW TO PLAY -->
-  <section class="max-w-3xl mx-auto px-6 py-16" style="border-top:1px solid rgba(143,111,42,0.25)">
-    <p class="igi-title text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#8F6F2A">{% t igi.about_label %}</p>
+  <section class="max-w-3xl mx-auto px-6 py-12 sm:py-16" style="border-top:1px solid rgba(143,111,42,0.25)">
+    <p class="igi-title text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#73561A">{% t igi.about_label %}</p>
     <h2 class="igi-title text-2xl tracking-wide ink-900 mb-6">{% t igi.about_title %}</h2>
     <p class="leading-relaxed ink-700 mb-4">{% t igi.about_body1 %}</p>
     <p class="leading-relaxed ink-700">{% t igi.about_body2 %}</p>
   </section>
 
   <!-- FEATURES (slate chrome cards on the parchment page) -->
-  <section class="max-w-4xl mx-auto px-6 py-16" style="border-top:1px solid rgba(143,111,42,0.25)">
-    <p class="igi-title text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#8F6F2A">{% t igi.feat_label %}</p>
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-16" style="border-top:1px solid rgba(143,111,42,0.25)">
+    <p class="igi-title text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#73561A">{% t igi.feat_label %}</p>
     <h2 class="igi-title text-2xl tracking-wide ink-900 mb-8">{% t igi.feat_title %}</h2>
     <ul class="grid sm:grid-cols-2 gap-4">
       <li class="igi-panel p-5 rounded-xl">
-        <div class="igi-title text-sm tracking-wide mb-1" style="color:#F1DEBD">{% t igi.feat1_title %}</div>
-        <div class="text-xs leading-relaxed" style="color:#C9B89B">{% t igi.feat1_body %}</div>
+        <div class="igi-title text-base tracking-wide mb-1.5" style="color:#F1DEBD">{% t igi.feat1_title %}</div>
+        <div class="text-sm leading-relaxed" style="color:#C9B89B">{% t igi.feat1_body %}</div>
       </li>
       <li class="igi-panel p-5 rounded-xl">
-        <div class="igi-title text-sm tracking-wide mb-1" style="color:#F1DEBD">{% t igi.feat2_title %}</div>
-        <div class="text-xs leading-relaxed" style="color:#C9B89B">{% t igi.feat2_body %}</div>
+        <div class="igi-title text-base tracking-wide mb-1.5" style="color:#F1DEBD">{% t igi.feat2_title %}</div>
+        <div class="text-sm leading-relaxed" style="color:#C9B89B">{% t igi.feat2_body %}</div>
       </li>
       <li class="igi-panel p-5 rounded-xl">
-        <div class="igi-title text-sm tracking-wide mb-1" style="color:#F1DEBD">{% t igi.feat3_title %}</div>
-        <div class="text-xs leading-relaxed" style="color:#C9B89B">{% t igi.feat3_body %}</div>
+        <div class="igi-title text-base tracking-wide mb-1.5" style="color:#F1DEBD">{% t igi.feat3_title %}</div>
+        <div class="text-sm leading-relaxed" style="color:#C9B89B">{% t igi.feat3_body %}</div>
       </li>
       <li class="igi-panel p-5 rounded-xl">
-        <div class="igi-title text-sm tracking-wide mb-1" style="color:#F1DEBD">{% t igi.feat4_title %}</div>
-        <div class="text-xs leading-relaxed" style="color:#C9B89B">{% t igi.feat4_body %}</div>
+        <div class="igi-title text-base tracking-wide mb-1.5" style="color:#F1DEBD">{% t igi.feat4_title %}</div>
+        <div class="text-sm leading-relaxed" style="color:#C9B89B">{% t igi.feat4_body %}</div>
       </li>
     </ul>
   </section>
 
   <!-- PRIVACY LINK -->
   <section class="max-w-4xl mx-auto px-6 py-10" style="border-top:1px solid rgba(143,111,42,0.25)">
-    <a href="{{ privacy_url | relative_url }}" class="text-xs tracking-wide hover:underline ink-500">
+    <a href="{{ privacy_url | relative_url }}" class="inline-block py-2 text-xs tracking-wide hover:underline ink-700">
       {% t nav.privacy %} →
     </a>
   </section>

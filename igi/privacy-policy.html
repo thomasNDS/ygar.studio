@@ -11,21 +11,22 @@ sitemap:
 {% comment %}Igi identity: cream parchment page, ink-sepia text, gold accents, Metamorphous titles.{% endcomment %}
 <style>
   .igi { background: linear-gradient(180deg,#F5EBD6 0%,#E8D9B8 60%,#C9B084 100%); color:#4A3A2E; min-height:100vh; }
-  .igi .ink-900 { color:#2A1F18; } .igi .ink-700 { color:#4A3A2E; } .igi .ink-500 { color:#7A6755; }
+  .igi .ink-900 { color:#2A1F18; } .igi .ink-700 { color:#4A3A2E; } .igi .ink-500 { color:#5E4E3F; }
+  .igi { --focus:#2A1F18; } .igi-hero { --focus:#E6CB85; }
   .igi-title { font-family:'Metamorphous',serif; }
-  .igi a.gold { color:#8F6F2A; }
+  .igi a.gold { color:#6B4F14; }
   .igi code { background:#222C44; color:#F1DEBD; }
 </style>
 
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}{% assign comma = pn.comma | default: ", " %}{% assign period = pn.period | default: "." %}{% assign igi_url = lp | append: "/igi/" %}
 
 <div class="igi">
-  <div class="max-w-2xl mx-auto px-6 py-12 pb-20">
+  <div class="policy max-w-2xl mx-auto px-6 py-10 sm:py-12 pb-20">
 
-    <a href="{{ igi_url | relative_url }}" class="inline-block mb-8 text-xs tracking-wide gold hover:underline">{% t global.back %}</a>
+    <a href="{{ igi_url | relative_url }}" class="inline-block mb-6 py-2 text-xs tracking-wide gold hover:underline">{% t global.back %}</a>
 
     <div class="mb-10 pb-8" style="border-bottom:1px solid rgba(143,111,42,0.3)">
-      <p class="igi-title text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#8F6F2A">{% t igi_privacy.label %}</p>
+      <p class="igi-title text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#73561A">{% t igi_privacy.label %}</p>
       <h1 class="igi-title text-3xl tracking-wide ink-900 mb-3">{% t igi_privacy.title %}</h1>
       <p class="text-xs ink-500 tracking-wide">{% t igi_privacy.meta %}</p>
     </div>
