@@ -19,6 +19,7 @@ description_key: titan.meta_description
 {% endcomment %}
 <style>
   .ttn { background:linear-gradient(180deg,#070b14 0%,#0d1422 50%,#070b14 100%); color:#e6edf5; }
+  .ttn { --focus:#2de2e6; }
   .ttn-title { font-family:'Noto Sans',system-ui,sans-serif; font-weight:800; text-transform:uppercase; letter-spacing:.06em; }
   .ttn-eyebrow { letter-spacing:.24em; color:#2de2e6; }
   .ttn .bone { color:#e6edf5; } .ttn .muted { color:rgba(230,237,245,.66); }
@@ -37,7 +38,7 @@ description_key: titan.meta_description
 <div class="ttn">
 
   <!-- HERO -->
-  <section class="max-w-4xl mx-auto px-6 pt-16 pb-14">
+  <section class="max-w-4xl mx-auto px-6 pt-10 sm:pt-16 pb-12 sm:pb-14">
     <div class="flex flex-col sm:flex-row sm:items-center gap-8">
       <img src="{{ '/assets/titan-icon.png' | relative_url }}" alt="Titan Defense" width="192" height="192"
            class="w-24 h-24 rounded-3xl flex-shrink-0" style="box-shadow:0 8px 24px rgba(0,0,0,.5)"/>
@@ -46,8 +47,8 @@ description_key: titan.meta_description
           <p class="ttn-eyebrow text-[11px] uppercase">{% t titan.label %}</p>
           <span class="ttn-chip px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase">{% t global.beta %}</span>
         </div>
-        <h1 class="ttn-title text-4xl bone leading-tight mb-2">{% t titan.tagline1 %}</h1>
-        <p class="ttn-title text-xl muted">{% t titan.tagline2 %}</p>
+        <h1 class="ttn-title text-3xl sm:text-4xl bone leading-tight mb-2">{% t titan.tagline1 %}</h1>
+        <p class="ttn-title text-lg sm:text-xl muted">{% t titan.tagline2 %}</p>
       </div>
     </div>
 
@@ -56,14 +57,14 @@ description_key: titan.meta_description
     <div class="mt-8 flex flex-wrap gap-3">
       <a href="https://play.google.com/store/apps/details?id=com.ygar.app.titan"
          target="_blank" rel="noopener"
-         class="ttn-cta inline-flex items-center gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+         class="btn ttn-cta gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
         <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M3.18 23.76a2 2 0 0 0 2.04-.15l11.62-6.72-2.6-2.6L3.18 23.76zm17.3-11.53L17.7 10.6 14.9 13.4l2.8 2.8 2.78-1.6a1.53 1.53 0 0 0 0-2.37zM3.05.24A1.5 1.5 0 0 0 2 1.64v20.72a1.5 1.5 0 0 0 1.05 1.4l12.17-12.17L3.05.24zm11.85 10.84L5.22.39l11.62 6.72-2.94 2.97z"/>
         </svg>
         <span>{% t titan.cta %}</span>
       </a>
       <a href="{{ privacy_url | relative_url }}"
-         class="ttn-ghost inline-block px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+         class="btn ttn-ghost gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
         {% t nav.privacy %}
       </a>
     </div>
@@ -74,9 +75,9 @@ description_key: titan.meta_description
   </section>
 
   <!-- FEATURES -->
-  <section class="max-w-4xl mx-auto px-6 py-14 rule">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 rule">
     <p class="ttn-eyebrow text-[11px] uppercase mb-3">{% t titan.feat_label %}</p>
-    <h2 class="ttn-title text-2xl bone mb-10">{% t titan.feat_title %}</h2>
+    <h2 class="ttn-title text-2xl bone mb-8 sm:mb-10">{% t titan.feat_title %}</h2>
 
     <div class="grid gap-5 sm:grid-cols-2">
       <div class="ttn-card p-6">
@@ -103,13 +104,13 @@ description_key: titan.meta_description
   </section>
 
   <!-- STATUS -->
-  <section class="max-w-4xl mx-auto px-6 py-14 pb-20 rule">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 pb-20 rule">
     <div class="ttn-note ps-4 py-3 px-4 rounded-e-lg">
       <p class="text-sm muted leading-relaxed">{% t titan.proto %}</p>
     </div>
 
     <p class="text-xs mt-10">
-      <a href="{{ home_url | relative_url }}" class="hover:underline" style="color:#2de2e6">{% t global.back_home %}</a>
+      <a href="{{ home_url | relative_url }}" class="inline-block py-2 hover:underline" style="color:#2de2e6">{% t global.back_home %}</a>
     </p>
   </section>
 

@@ -12,14 +12,14 @@ sitemap:
 
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}{% assign comma = pn.comma | default: ", " %}{% assign period = pn.period | default: "." %}{% assign enko_url = lp | append: "/enko/" %}
 
-<div class="max-w-2xl mx-auto px-6 py-12 pb-20">
+<div class="policy max-w-2xl mx-auto px-6 py-10 sm:py-12 pb-20">
 
-  <a href="{{ enko_url | relative_url }}" class="inline-block mb-8 text-xs tracking-wide text-muted/60 hover:text-white transition-colors">{% t global.back %}</a>
+  <a href="{{ enko_url | relative_url }}" class="inline-block mb-6 py-2 text-xs tracking-wide text-muted hover:text-white transition-colors">{% t global.back %}</a>
 
   <div class="mb-10 pb-8 border-b border-border">
     <p class="text-[11px] tracking-[0.22em] uppercase text-accent-light mb-3">{% t privacy.label %}</p>
     <h1 class="font-display text-3xl tracking-wide mb-3">{% t privacy.title %}</h1>
-    <p class="text-xs text-muted/60 tracking-wide">{% t privacy.meta %}</p>
+    <p class="text-xs text-muted/80 tracking-wide">{% t privacy.meta %}</p>
   </div>
 
   <div class="ps-4 border-s-2 border-accent bg-card rounded-e-lg py-3 px-4 mb-10">

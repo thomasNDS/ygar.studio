@@ -1,0 +1,73 @@
+/* Ygar Studio — shared polish layer, loaded on every page after the Tailwind CDN.
+   Structure, rhythm, focus and motion only. Palettes stay in each page's own scoped <style>;
+   a page tunes this layer through --focus (focus-ring colour on its ground). */
+
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
+
+/* Long words (de, fil, ru…) wrap instead of overflowing a 360 px screen; titles balance their lines. */
+h1, h2, h3 { text-wrap: balance; overflow-wrap: break-word; }
+p, li { text-wrap: pretty; overflow-wrap: break-word; }
+
+/* Keyboard focus: one visible ring everywhere, in the page's own --focus colour. */
+:focus-visible { outline: 2px solid var(--focus, #E6CB85); outline-offset: 3px; border-radius: 4px; }
+:focus:not(:focus-visible) { outline: none; }
+
+/* ---- Studio chrome (nav + footer) ---- */
+.studio-nav, .studio-footer { --focus: #E6CB85; }
+.studio-link { color: rgba(156,163,175,.85); transition: color .15s ease; }
+.studio-link:hover, .studio-link:focus-visible { color: #fff; }
+
+#lang-switch summary { list-style: none; transition: border-color .15s ease, background-color .15s ease; }
+#lang-switch summary::-webkit-details-marker { display: none; }
+#lang-switch summary:hover, #lang-switch[open] summary { border-color: #D4A947; background: rgba(212,169,71,.08); }
+#lang-switch .chev { transition: transform .2s ease; }
+#lang-switch[open] .chev { transform: rotate(180deg); }
+#lang-switch[open] > ul { animation: studio-pop .16s ease-out; }
+#lang-switch > ul { scrollbar-width: thin; scrollbar-color: #3D2A5A transparent; }
+#lang-switch a { transition: color .12s ease, background-color .12s ease; }
+#lang-switch a[aria-current] { color: #E6CB85; background: rgba(212,169,71,.10); box-shadow: inset 2px 0 0 #D4A947; }
+[dir="rtl"] #lang-switch a[aria-current] { box-shadow: inset -2px 0 0 #D4A947; }
+#lang-switch a:focus-visible { outline-offset: -2px; }
+@keyframes studio-pop { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+
+/* ---- Buttons: every CTA / ghost button shares its box and its press feedback ---- */
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; max-width: 100%;
+       text-align: center; text-decoration: none;
+       transition: background-color .15s ease, border-color .15s ease, color .15s ease, filter .15s ease, transform .1s ease; }
+.btn:active { transform: translateY(1px); }
+
+/* ---- Screenshot strip: horizontal snap scroller, no scrollbar, images keep their own ratio ---- */
+.shots { display: flex; gap: 1rem; overflow-x: auto; padding-bottom: .5rem; scroll-snap-type: x mandatory;
+         -webkit-overflow-scrolling: touch; scrollbar-width: none; overscroll-behavior-x: contain; }
+.shots::-webkit-scrollbar { display: none; }
+.shots > img { flex: none; height: clamp(360px, 62vh, 480px); width: auto; max-width: none; scroll-snap-align: start; }
+.shots:focus-visible { outline-offset: 6px; }
+
+/* ---- Home: game cards and the Beta badge ---- */
+.game-card { transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease, background-color .2s ease; }
+.game-card:hover, .game-card:focus-visible { border-color: #C9A24B; transform: translateY(-2px);
+                                             box-shadow: 0 10px 28px rgba(0,0,0,.35); background-color: #101738; }
+.game-card:active { transform: none; }
+.game-card .cta { color: #D4A947; transition: color .15s ease; }
+.game-card:hover .cta, .game-card:focus-visible .cta { color: #fff; }
+.gold-eyebrow { color: #D4A947; }
+.beta-badge { border: 1px solid rgba(212,169,71,.5); color: #D4A947; }
+
+/* ---- Privacy policies: long-form reading rhythm (colours come from the page) ---- */
+.policy h1 { font-size: clamp(1.625rem, 6vw, 1.875rem); line-height: 1.25; }
+.policy h2 { font-size: 1.0625rem; line-height: 1.4; margin-top: 2.5rem; margin-bottom: .75rem; }
+.policy p.text-sm, .policy li.text-sm { font-size: .9375rem; line-height: 1.75; }
+.policy ul > li + li { margin-top: .375rem; }
+.policy p a, .policy li a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+                            overflow-wrap: anywhere; }
+.policy p a:hover, .policy li a:hover { text-decoration-thickness: 2px; }
+.policy code { overflow-wrap: anywhere; }
+
+/* ---- Motion: restrained by default, off on request ---- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important;
+                           transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .game-card:hover, .game-card:focus-visible, .btn:active { transform: none; }
+  .ygar-firefly { display: none; }
+}

@@ -6,7 +6,10 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
 
 - Each app gets its own subfolder (`enko/`, `igi/`, future apps follow the same pattern). Every app has `index.html` + `privacy-policy.html`, an `<app>:` i18n namespace (+ a `<app>_privacy:` one), an icon SVG in `assets/`, a screenshot carousel fed from
   `assets/<app>/screenshots/`, a card in the home "Our Games" grid, and a link in the shared
-  footer (`_layouts/default.html` — every game, not just the first two).
+  footer (`_layouts/default.html`). Card and link are both gated by `listed_games` in `_config.yml`.
+- **Only public games are linked** (owner ruling 2026-12-04): a game in closed test or not yet
+  public gets NO link from the site (home grid, footer, cross-links). Its pages still build and
+  answer at their direct URL. `listed_games: [enko, igi]` today; re-list a game by adding its id.
 - All pages use **Tailwind CSS CDN** with a shared custom config (colors + font families).
 - **Site languages = Burn app languages; every page in every language** (owner ruling 2026-10-22).
   The list is Burn's `SUPPORTED` in `D:\dev\burn\game\scripts\autoload\i18n.gd` (19 today);
@@ -37,6 +40,14 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
   One `<h1>` per page, `<main>` comes from the layout, every `<img>` has `alt`, `width`, `height`.
   New game: add it to `_data/apps.yml` with a square PNG share image (`assets/og/`, 512 px).
 - The **studio shell is shared and constant**: `_layouts/default.html` nav + footer use the dark-lapis studio chrome and the gold Macondo "Ygar" wordmark on every page.
+
+### Shared polish layer (`assets/studio.css`)
+
+Linked from the layout's `<body>` (after the Tailwind CDN style, so it wins ties). It holds structure
+only, never an app palette: the focus ring, `.btn` (every CTA / ghost button), `.shots` (screenshot
+strip), `.policy` (privacy-page reading rhythm), `.game-card` / `.beta-badge` (home), the nav/footer
+`.studio-link`, and the `prefers-reduced-motion` switch. A page sets `--focus` on its wrapper to a ring
+colour that reads on its ground. Secondary text must hold WCAG AA (4.5:1) on the page's own ground.
 
 ### Per-app identity (SPEC)
 
@@ -73,7 +84,8 @@ City Transport, Ygar Solitaire and Burn! are not on Play yet, so
 correct on publish) and carry a `<app>.store_status` line under the CTA saying where the app
 actually is. Drop that line when the listing goes public.
 
-They also carry a **Beta** badge (`global.beta`) — on their home card, in studio gold, and on
+They are off `listed_games` (no home card, no footer link) until they are public. They also carry a
+**Beta** badge (`global.beta`) — on their home card (when listed), in studio gold, and on
 their own page beside the eyebrow, drawn in that page's own chip colours. Remove the badge
 and the status line together when a game reaches production.
 

@@ -24,6 +24,7 @@ sitemap:
 <style>
   .nbk { background:linear-gradient(180deg,#010116 0%,#0b1236 60%,#010116 100%); color:#f2efe6; min-height:100vh; }
   .nbk .bone { color:#f2efe6; } .nbk .muted { color:rgba(242,239,230,.68); }
+  .nbk { --focus:#f59a4e; }
   .nbk-title { font-family:'Noto Sans',system-ui,sans-serif; font-weight:800; font-style:italic; letter-spacing:.01em; }
   .nbk a.lnk { color:#f59a4e; }
   .nbk .rule { border-bottom:1px solid rgba(127,168,255,.16); }
@@ -34,9 +35,9 @@ sitemap:
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}{% assign comma = pn.comma | default: ", " %}{% assign period = pn.period | default: "." %}{% assign app_url = lp | append: "/basketball/" %}
 
 <div class="nbk">
-  <div class="max-w-2xl mx-auto px-6 py-12 pb-20">
+  <div class="policy max-w-2xl mx-auto px-6 py-10 sm:py-12 pb-20">
 
-    <a href="{{ app_url | relative_url }}" class="inline-block mb-8 text-xs tracking-wide lnk hover:underline">{% t global.back %}</a>
+    <a href="{{ app_url | relative_url }}" class="inline-block mb-6 py-2 text-xs tracking-wide lnk hover:underline">{% t global.back %}</a>
 
     <div class="mb-10 pb-8 rule">
       <p class="text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#7fa8ff">{% t basketball_privacy.label %}</p>

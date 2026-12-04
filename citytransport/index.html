@@ -20,7 +20,8 @@ description_key: citytransport.meta_description
 {% endcomment %}
 <style>
   .ct { background:#f4f1e9; color:#2c3542; }
-  .ct .ink-900 { color:#1f2733; } .ct .ink-700 { color:#2c3542; } .ct .ink-500 { color:#6b7686; }
+  .ct .ink-900 { color:#1f2733; } .ct .ink-700 { color:#2c3542; } .ct .ink-500 { color:#5d6878; }
+  .ct { --focus:#1f2733; }
   .ct-title { font-family:'Noto Sans',sans-serif; font-weight:500; letter-spacing:.02em; }
   .ct-eyebrow { font-family:'Noto Sans',sans-serif; letter-spacing:.22em; }
   .ct .rule { border-bottom:1px solid #dcd6c8; }
@@ -37,7 +38,7 @@ description_key: citytransport.meta_description
 <div class="ct">
 
   <!-- HERO -->
-  <section class="max-w-4xl mx-auto px-6 pt-16 pb-14">
+  <section class="max-w-4xl mx-auto px-6 pt-10 sm:pt-16 pb-12 sm:pb-14">
     <div class="flex flex-col sm:flex-row sm:items-center gap-8">
       <img src="{{ '/assets/citytransport-icon.svg' | relative_url }}" alt="City Transport" width="96" height="96"
            class="w-24 h-24 rounded-3xl flex-shrink-0"/>
@@ -46,18 +47,18 @@ description_key: citytransport.meta_description
           <p class="ct-eyebrow text-[11px] uppercase" style="color:#315963">{% t citytransport.label %}</p>
           <span class="chip px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase">{% t global.beta %}</span>
         </div>
-        <h1 class="ct-title text-4xl ink-900 leading-tight mb-2">{% t citytransport.tagline1 %}</h1>
-        <p class="ct-title text-xl ink-500">{% t citytransport.tagline2 %}</p>
+        <h1 class="ct-title text-3xl sm:text-4xl ink-900 leading-tight mb-2">{% t citytransport.tagline1 %}</h1>
+        <p class="ct-title text-lg sm:text-xl ink-500">{% t citytransport.tagline2 %}</p>
       </div>
     </div>
 
     <div class="mt-10 flex flex-wrap gap-3">
       <a href="https://play.google.com/store/apps/details?id=com.ygar.app.citytransport"
-         class="cta inline-block px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+         class="btn cta gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
         {% t citytransport.cta %}
       </a>
       <a href="{{ privacy_url | relative_url }}"
-         class="ghost inline-block px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
+         class="btn ghost gap-3 px-6 py-3 rounded-lg text-sm tracking-wide no-underline">
         {% t nav.privacy %}
       </a>
     </div>
@@ -68,30 +69,29 @@ description_key: citytransport.meta_description
   </section>
 
   <!-- SCREENSHOTS — real 720x1280 frames from the game (app docs/ship/screenshots) -->
-  <section class="max-w-4xl mx-auto px-6 py-14 rule">
-    <p class="ct-eyebrow text-[11px] uppercase mb-6" style="color:#315963">{% t citytransport.shots_label %}</p>
-    <div class="flex gap-4 overflow-x-auto pb-2"
-         style="scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 rule">
+    <p id="shots-label" class="ct-eyebrow text-[11px] uppercase mb-6" style="color:#315963">{% t citytransport.shots_label %}</p>
+    <div class="shots" tabindex="0" role="group" aria-labelledby="shots-label">
       <img src="{{ '/assets/citytransport/screenshots/01-paris.jpg' | relative_url }}"
            alt="{% t citytransport.shot1_alt %}" loading="lazy" width="720" height="1280"
-           class="h-[480px] w-auto rounded-xl flex-shrink-0" style="scroll-snap-align:start;border:1px solid #dcd6c8"/>
+           class="rounded-xl" style="border:1px solid #dcd6c8"/>
       <img src="{{ '/assets/citytransport/screenshots/02-san-francisco.jpg' | relative_url }}"
            alt="{% t citytransport.shot2_alt %}" loading="lazy" width="720" height="1280"
-           class="h-[480px] w-auto rounded-xl flex-shrink-0" style="scroll-snap-align:start;border:1px solid #dcd6c8"/>
+           class="rounded-xl" style="border:1px solid #dcd6c8"/>
       <img src="{{ '/assets/citytransport/screenshots/03-rome.jpg' | relative_url }}"
            alt="{% t citytransport.shot3_alt %}" loading="lazy" width="720" height="1280"
-           class="h-[480px] w-auto rounded-xl flex-shrink-0" style="scroll-snap-align:start;border:1px solid #dcd6c8"/>
+           class="rounded-xl" style="border:1px solid #dcd6c8"/>
       <img src="{{ '/assets/citytransport/screenshots/04-campaign.png' | relative_url }}"
            alt="{% t citytransport.shot4_alt %}" loading="lazy" width="720" height="1280"
-           class="h-[480px] w-auto rounded-xl flex-shrink-0" style="scroll-snap-align:start;border:1px solid #dcd6c8"/>
+           class="rounded-xl" style="border:1px solid #dcd6c8"/>
       <img src="{{ '/assets/citytransport/screenshots/05-maps.png' | relative_url }}"
            alt="{% t citytransport.shot5_alt %}" loading="lazy" width="720" height="1280"
-           class="h-[480px] w-auto rounded-xl flex-shrink-0" style="scroll-snap-align:start;border:1px solid #dcd6c8"/>
+           class="rounded-xl" style="border:1px solid #dcd6c8"/>
     </div>
   </section>
 
   <!-- THE TWIST -->
-  <section class="max-w-4xl mx-auto px-6 py-14 rule">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 rule">
     <p class="ct-eyebrow text-[11px] uppercase mb-3" style="color:#315963">{% t citytransport.about_label %}</p>
     <h2 class="ct-title text-2xl ink-900 mb-6">{% t citytransport.about_title %}</h2>
     <p class="text-sm ink-700 leading-relaxed mb-4">{% t citytransport.about_body1 %}</p>
@@ -99,9 +99,9 @@ description_key: citytransport.meta_description
   </section>
 
   <!-- FEATURES -->
-  <section class="max-w-4xl mx-auto px-6 py-14 rule">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 rule">
     <p class="ct-eyebrow text-[11px] uppercase mb-3" style="color:#315963">{% t citytransport.feat_label %}</p>
-    <h2 class="ct-title text-2xl ink-900 mb-10">{% t citytransport.feat_title %}</h2>
+    <h2 class="ct-title text-2xl ink-900 mb-8 sm:mb-10">{% t citytransport.feat_title %}</h2>
 
     <div class="grid gap-5 sm:grid-cols-2">
       <div class="tile p-6 rounded-xl">
@@ -128,14 +128,14 @@ description_key: citytransport.meta_description
   </section>
 
   <!-- MAPS MODE + WHAT IT COSTS -->
-  <section class="max-w-4xl mx-auto px-6 py-14 pb-20">
+  <section class="max-w-4xl mx-auto px-6 py-12 sm:py-14 pb-20">
     <p class="ct-eyebrow text-[11px] uppercase mb-3" style="color:#315963">{% t citytransport.maps_label %}</p>
     <h2 class="ct-title text-2xl ink-900 mb-6">{% t citytransport.maps_title %}</h2>
     <p class="text-sm ink-700 leading-relaxed mb-4">{% t citytransport.maps_body %}</p>
     <p class="text-sm ink-700 leading-relaxed">{% t citytransport.maps_price %}</p>
 
     <p class="text-xs ink-500 mt-10">
-      <a href="{{ home_url | relative_url }}" class="hover:underline" style="color:#2569cd">{% t global.back_home %}</a>
+      <a href="{{ home_url | relative_url }}" class="inline-block py-2 hover:underline" style="color:#2569cd">{% t global.back_home %}</a>
     </p>
   </section>
 

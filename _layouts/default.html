@@ -169,6 +169,9 @@ sitemap.xml) get no canonical/hreflang/JSON-LD; hidden pages keep their share ta
   </style>
 </head>
 <body class="text-white font-sans min-h-screen">
+  {% comment %}Shared polish layer (focus ring, motion, buttons, screenshot strips, policy rhythm). Linked from the
+  body, after the Tailwind CDN's injected style, so it wins at equal specificity.{% endcomment %}
+  <link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}"/>
 
   {% assign home_url = lp | append: "/" %}
   {% assign enko_url = lp | append: "/enko/" %}
@@ -180,28 +183,34 @@ sitemap.xml) get no canonical/hreflang/JSON-LD; hidden pages keep their share ta
   {% assign titan_url = lp | append: "/titan/" %}
 
   <!-- NAV -->
-  <nav class="{% if page.sticky_nav %}sticky{% else %}fixed{% endif %} inset-x-0 top-0 z-50 flex items-center justify-between px-6 h-16 border-b border-border bg-dark/90 backdrop-blur-md">
-    <a href="{{ home_url | relative_url }}" class="flex items-center gap-3 no-underline">
+  <nav class="studio-nav {% if page.sticky_nav %}sticky{% else %}fixed{% endif %} inset-x-0 top-0 z-50 flex items-center justify-between px-4 sm:px-6 h-16 border-b border-border bg-dark/90 backdrop-blur-md">
+    <a href="{{ home_url | relative_url }}" class="flex items-center gap-3 no-underline py-1 rounded">
       <img src="{{ '/assets/logo.svg' | relative_url }}" alt="Ygar Studio" width="80" height="90" class="w-8 h-auto"/>
       <div class="leading-none keep-font">
         <div class="font-script text-xl leading-none" style="font-family:'Macondo Swash Caps',cursive;color:#D4A947;text-shadow:1px 1px 0 rgba(255,255,255,0.25)">Ygar</div>
         <div class="font-sans text-[9px] tracking-[0.2em] uppercase text-muted mt-0.5">Studio</div>
       </div>
     </a>
-    <details id="lang-switch" class="relative">
-      <summary class="list-none cursor-pointer select-none text-xs tracking-widest uppercase px-3 py-1.5 rounded border border-accent text-white" aria-label="{% t global.language %}">
-        <span class="keep-font">{{ site.lang | upcase }}</span> <span aria-hidden="true" class="text-muted">▾</span>
+    <details id="lang-switch" class="relative" translate="no">
+      <summary class="flex items-center gap-2 cursor-pointer select-none text-xs tracking-widest uppercase ps-3 pe-2.5 h-9 rounded-md border border-white/20 text-white" aria-label="{% t global.language %}">
+        <svg class="w-3.5 h-3.5 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9s1.3-6.4 3.9-9z"/></svg>
+        <span class="keep-font">{{ site.lang | upcase }}</span>
+        <svg class="chev w-3 h-3 text-muted" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg>
       </summary>
-      <ul class="absolute end-0 mt-2 w-48 max-h-[70vh] overflow-y-auto rounded border border-border bg-dark/95 backdrop-blur-md py-1 shadow-lg" role="list">
+      <ul class="absolute end-0 mt-2 w-52 max-h-[min(70vh,32rem)] overflow-y-auto overscroll-contain rounded-lg border border-border-light bg-dark/95 backdrop-blur-md py-1.5 shadow-xl shadow-black/50" role="list">
         {% for l in site.languages %}{% if l == site.default_lang %}{% assign alt = "" %}{% else %}{% assign alt = "/" | append: l %}{% endif %}{% assign alt = alt | append: page.url %}
-        <li><a href="{{ alt | relative_url }}" lang="{{ l }}" hreflang="{{ l }}"{% if site.rtl_languages contains l %} dir="rtl"{% endif %} class="keep-font block px-4 py-1.5 text-sm {% if l == site.lang %}text-white{% else %}text-muted hover:text-white hover:bg-white/5{% endif %}"{% if l == site.lang %} aria-current="true"{% endif %}>{{ site.language_names[l] }}</a></li>{% endfor %}
+        <li><a href="{{ alt | relative_url }}" lang="{{ l }}" hreflang="{{ l }}" class="keep-font flex items-center justify-between gap-3 px-4 py-2 text-sm {% if l == site.lang %}font-medium{% else %}text-muted hover:text-white hover:bg-white/5{% endif %}"{% if l == site.lang %} aria-current="true"{% endif %}><span{% if site.rtl_languages contains l %} dir="rtl"{% endif %}>{{ site.language_names[l] }}</span><span class="text-[10px] tracking-widest uppercase opacity-70" aria-hidden="true">{{ l }}</span></a></li>{% endfor %}
       </ul>
     </details>
     <script>
-      document.addEventListener('click', function (e) {
+      (function () {
         var d = document.getElementById('lang-switch');
-        if (d && d.open && !d.contains(e.target)) d.open = false;
-      });
+        if (!d) return;
+        document.addEventListener('click', function (e) { if (d.open && !d.contains(e.target)) d.open = false; });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && d.open) { d.open = false; d.querySelector('summary').focus(); }
+        });
+      })();
     </script>
   </nav>
 
@@ -210,25 +219,25 @@ sitemap.xml) get no canonical/hreflang/JSON-LD; hidden pages keep their share ta
   </main>
 
   <!-- FOOTER -->
-  <footer class="border-t border-border py-10 px-6">
-    <div class="max-w-4xl mx-auto flex flex-col items-center gap-4">
+  <footer class="studio-footer border-t border-border py-10 px-6">
+    <div class="max-w-4xl mx-auto flex flex-col items-center gap-5">
       <div class="flex items-center gap-2 keep-font" dir="ltr">
-        <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="80" height="90" loading="lazy" class="w-6 h-auto opacity-60"/>
-        <span class="font-script text-base" style="font-family:'Macondo Swash Caps',cursive;color:rgba(212,169,71,0.7);text-shadow:1px 1px 0 rgba(255,255,255,0.18)">Ygar</span>
-        <span class="font-sans text-[10px] tracking-widest uppercase text-muted/40">Studio</span>
+        <img src="{{ '/assets/logo.svg' | relative_url }}" alt="" width="80" height="90" loading="lazy" class="w-6 h-auto opacity-70"/>
+        <span class="font-script text-base" style="font-family:'Macondo Swash Caps',cursive;color:rgba(212,169,71,0.8);text-shadow:1px 1px 0 rgba(255,255,255,0.18)">Ygar</span>
+        <span class="font-sans text-[10px] tracking-widest uppercase text-muted/80">Studio</span>
       </div>
-      <nav class="flex flex-wrap justify-center gap-5">
-        <a href="{{ home_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">{% t nav.home %}</a>
-        <a href="{{ enko_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Enko Clues</a>
-        <a href="{{ igi_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Igi</a>
-        <a href="{{ citytransport_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">City Transport</a>
-        <a href="{{ solitaire_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Ygar Solitaire</a>
-        <a href="{{ burn_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Burn!</a>
-        <a href="{{ basketball_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Basketball</a>
-        <a href="{{ titan_url | relative_url }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">Titan Defense</a>
-        <a href="mailto:{{ site.email }}" class="text-xs text-muted/50 tracking-wide hover:text-muted transition-colors">{% t global.contact %}</a>
+      <nav class="flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs tracking-wide">
+        <a href="{{ home_url | relative_url }}" class="studio-link py-1.5">{% t nav.home %}</a>
+        {% if site.listed_games contains "enko" %}<a href="{{ enko_url | relative_url }}" class="studio-link py-1.5">Enko Clues</a>{% endif %}
+        {% if site.listed_games contains "igi" %}<a href="{{ igi_url | relative_url }}" class="studio-link py-1.5">Igi</a>{% endif %}
+        {% if site.listed_games contains "citytransport" %}<a href="{{ citytransport_url | relative_url }}" class="studio-link py-1.5">City Transport</a>{% endif %}
+        {% if site.listed_games contains "solitaire" %}<a href="{{ solitaire_url | relative_url }}" class="studio-link py-1.5">Ygar Solitaire</a>{% endif %}
+        {% if site.listed_games contains "burn" %}<a href="{{ burn_url | relative_url }}" class="studio-link py-1.5">Burn!</a>{% endif %}
+        {% if site.listed_games contains "basketball" %}<a href="{{ basketball_url | relative_url }}" class="studio-link py-1.5">Basketball</a>{% endif %}
+        {% if site.listed_games contains "titan" %}<a href="{{ titan_url | relative_url }}" class="studio-link py-1.5">Titan Defense</a>{% endif %}
+        <a href="mailto:{{ site.email }}" class="studio-link py-1.5">{% t global.contact %}</a>
       </nav>
-      <p class="text-xs text-muted/30 tracking-wide">{% t global.copyright %}</p>
+      <p class="text-xs text-muted/75 tracking-wide text-center">{% t global.copyright %}</p>
     </div>
   </footer>
 

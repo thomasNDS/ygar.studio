@@ -28,10 +28,6 @@ sitemap:
     position:absolute; border-radius:50%; pointer-events:none; z-index:1;
     will-change: transform, opacity;
   }
-
-  /* Game cards share one identity: gold border on hover for every app. */
-  .game-card { transition: border-color .2s, transform .2s; }
-  .game-card:hover { border-color:#C9A24B; transform: translateY(-2px); }
 </style>
 
 <!-- HERO -->
@@ -64,13 +60,13 @@ sitemap:
     <div class="text-left keep-font" dir="ltr">
       <div class="font-script text-[3.75rem] sm:text-[6rem] lg:text-[8.25rem] leading-none" style="font-family:'Macondo Swash Caps',cursive;color:#D4A947;text-shadow:3px 3px 0 rgba(255,255,255,0.3)">Ygar</div>
       <div class="font-serif text-sm sm:text-xl lg:text-[1.7rem] tracking-[0.4em] uppercase text-white mt-2 sm:mt-3 lg:mt-4">Studio</div>
-      <div class="text-muted/40 text-lg sm:text-xl lg:text-2xl tracking-widest mt-1 sm:mt-2" style="font-family:'Noto Sans','Segoe UI Historic',sans-serif">𒅗 𒃻</div>
+      <div class="text-muted/40 text-lg sm:text-xl lg:text-2xl tracking-widest mt-1 sm:mt-2" aria-hidden="true" style="font-family:'Noto Sans','Segoe UI Historic',sans-serif">𒅗 𒃻</div>
     </div>
   </div>
 
   <div class="relative z-10 w-24 border-t border-muted/30 mb-8"></div>
 
-  <p class="relative z-10 font-serif italic text-muted text-lg tracking-wide">{% t home.tagline %}</p>
+  <p class="relative z-10 font-serif italic text-muted text-lg tracking-wide text-center max-w-md">{% t home.tagline %}</p>
 
 </header>
 
@@ -78,10 +74,15 @@ sitemap:
   (function () {
     var hero = document.getElementById('ygar-hero');
     if (!hero) return;
+    // Ambient motion only: none of it when the visitor asks for reduced motion.
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    // Idle while the hero is scrolled away or the tab is hidden.
+    function idle() { return document.hidden || window.scrollY > hero.offsetHeight; }
 
     // --- Slow-following glow ---
     var targetX = 50, targetY = 50, curX = 50, curY = 50;
     function animateGlow() {
+      if (idle()) { requestAnimationFrame(animateGlow); return; }
       curX += (targetX - curX) * 0.008;
       curY += (targetY - curY) * 0.008;
       hero.style.setProperty('--mx', curX + 'px');
@@ -148,6 +149,7 @@ sitemap:
     for (var i = 0; i < COUNT; i++) createFly();
 
     function tickFlies() {
+      if (idle()) { requestAnimationFrame(tickFlies); return; }
       var hw = hero.offsetWidth, hh = hero.offsetHeight;
       for (var i = 0; i < flies.length; i++) {
         var f = flies[i];
@@ -186,116 +188,125 @@ sitemap:
 </script>
 
 <!-- APPS -->
-<section class="max-w-4xl mx-auto px-6 py-20 border-t border-border">
+<section class="max-w-4xl mx-auto px-6 py-16 sm:py-20 border-t border-border">
 
-  <p class="text-[11px] tracking-[0.22em] uppercase mb-3" style="color:#D4A947">{% t home.games_label %}</p>
-  <h2 class="font-display text-2xl tracking-wide mb-10">{% t home.games_title %}</h2>
+  <p class="gold-eyebrow text-[11px] tracking-[0.22em] uppercase mb-3">{% t home.games_label %}</p>
+  <h2 class="font-display text-2xl sm:text-3xl tracking-wide mb-8 sm:mb-10">{% t home.games_title %}</h2>
 
-  <div class="grid gap-5 sm:grid-cols-2">
+  <div class="grid gap-4 sm:gap-5 sm:grid-cols-2">
 
+    {% if site.listed_games contains "enko" %}
     <a href="{{ enko_url | relative_url }}"
-       class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/enko-icon.svg' | relative_url }}" alt="Enko Clues" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
+      <img src="{{ '/assets/enko-icon.svg' | relative_url }}" alt="Enko Clues" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
       <div class="flex-1 min-w-0">
-        <div class="font-display text-xl tracking-wide text-white mb-1">Enko Clues</div>
-        <div class="font-serif text-sm text-muted">{% t home.enko_short %}</div>
-        <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
+        <h3 class="font-display text-xl tracking-wide text-white mb-1">Enko Clues</h3>
+        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.enko_short %}</p>
+        <div class="cta mt-3 text-xs tracking-widest uppercase">
           {% t home.enko_cta %}
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "igi" %}
     <a href="{{ igi_url | relative_url }}"
-       class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/igi-icon.svg' | relative_url }}" alt="Igi" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
+      <img src="{{ '/assets/igi-icon.svg' | relative_url }}" alt="Igi" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
       <div class="flex-1 min-w-0">
-        <div class="font-display text-xl tracking-wide text-white mb-1">Igi</div>
-        <div class="font-serif text-sm text-muted">{% t home.igi_short %}</div>
-        <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
+        <h3 class="font-display text-xl tracking-wide text-white mb-1">Igi</h3>
+        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.igi_short %}</p>
+        <div class="cta mt-3 text-xs tracking-widest uppercase">
           {% t home.igi_cta %}
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "citytransport" %}
     <a href="{{ citytransport_url | relative_url }}"
-       class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/citytransport-icon.svg' | relative_url }}" alt="City Transport" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
+      <img src="{{ '/assets/citytransport-icon.svg' | relative_url }}" alt="City Transport" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
       <div class="flex-1 min-w-0">
-        <div class="flex items-center gap-2 mb-1">
-          <div class="font-display text-xl tracking-wide text-white">City Transport</div>
-          <span class="px-2 py-0.5 rounded text-[9px] tracking-[0.18em] uppercase font-sans flex-shrink-0"
-                style="border:1px solid rgba(212,169,71,0.5);color:#D4A947">{% t global.beta %}</span>
+        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1">
+          <h3 class="font-display text-xl tracking-wide text-white">City Transport</h3>
+          <span class="beta-badge px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase font-sans flex-shrink-0">{% t global.beta %}</span>
         </div>
-        <div class="font-serif text-sm text-muted">{% t home.citytransport_short %}</div>
-        <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
+        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.citytransport_short %}</p>
+        <div class="cta mt-3 text-xs tracking-widest uppercase">
           {% t home.citytransport_cta %}
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "solitaire" %}
     <a href="{{ solitaire_url | relative_url }}"
-       class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/solitaire-icon.svg' | relative_url }}" alt="Ygar Solitaire" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
+      <img src="{{ '/assets/solitaire-icon.svg' | relative_url }}" alt="Ygar Solitaire" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
       <div class="flex-1 min-w-0">
-        <div class="flex items-center gap-2 mb-1">
-          <div class="font-display text-xl tracking-wide text-white">Ygar Solitaire</div>
-          <span class="px-2 py-0.5 rounded text-[9px] tracking-[0.18em] uppercase font-sans flex-shrink-0"
-                style="border:1px solid rgba(212,169,71,0.5);color:#D4A947">{% t global.beta %}</span>
+        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1">
+          <h3 class="font-display text-xl tracking-wide text-white">Ygar Solitaire</h3>
+          <span class="beta-badge px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase font-sans flex-shrink-0">{% t global.beta %}</span>
         </div>
-        <div class="font-serif text-sm text-muted">{% t home.solitaire_short %}</div>
-        <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
+        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.solitaire_short %}</p>
+        <div class="cta mt-3 text-xs tracking-widest uppercase">
           {% t home.solitaire_cta %}
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "burn" %}
     <a href="{{ burn_url | relative_url }}"
-       class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/burn-icon.png' | relative_url }}" alt="Burn!" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
+      <img src="{{ '/assets/burn-icon.png' | relative_url }}" alt="Burn!" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
       <div class="flex-1 min-w-0">
-        <div class="flex items-center gap-2 mb-1">
-          <div class="font-display text-xl tracking-wide text-white">Burn!</div>
-          <span class="px-2 py-0.5 rounded text-[9px] tracking-[0.18em] uppercase font-sans flex-shrink-0"
-                style="border:1px solid rgba(212,169,71,0.5);color:#D4A947">{% t global.beta %}</span>
+        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1">
+          <h3 class="font-display text-xl tracking-wide text-white">Burn!</h3>
+          <span class="beta-badge px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase font-sans flex-shrink-0">{% t global.beta %}</span>
         </div>
-        <div class="font-serif text-sm text-muted">{% t home.burn_short %}</div>
-        <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
+        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.burn_short %}</p>
+        <div class="cta mt-3 text-xs tracking-widest uppercase">
           {% t home.burn_cta %}
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "basketball" %}
     <a href="{{ basketball_url | relative_url }}"
-       class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/basketball-icon.png' | relative_url }}" alt="Basketball" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
+      <img src="{{ '/assets/basketball-icon.png' | relative_url }}" alt="Basketball" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
       <div class="flex-1 min-w-0">
-        <div class="flex items-center gap-2 mb-1">
-          <div class="font-display text-xl tracking-wide text-white">Basketball</div>
-          <span class="px-2 py-0.5 rounded text-[9px] tracking-[0.18em] uppercase font-sans flex-shrink-0"
-                style="border:1px solid rgba(212,169,71,0.5);color:#D4A947">{% t global.beta %}</span>
+        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1">
+          <h3 class="font-display text-xl tracking-wide text-white">Basketball</h3>
+          <span class="beta-badge px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase font-sans flex-shrink-0">{% t global.beta %}</span>
         </div>
-        <div class="font-serif text-sm text-muted">{% t home.basketball_short %}</div>
-        <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
+        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.basketball_short %}</p>
+        <div class="cta mt-3 text-xs tracking-widest uppercase">
           {% t home.basketball_cta %}
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "titan" %}
     <a href="{{ titan_url | relative_url }}"
-       class="game-card group flex flex-col gap-4 p-6 rounded-xl border border-border bg-card no-underline">
-      <img src="{{ '/assets/titan-icon.png' | relative_url }}" alt="Titan Defense" width="80" height="80" loading="lazy" decoding="async" class="w-20 h-20 rounded-2xl flex-shrink-0"/>
+       class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
+      <img src="{{ '/assets/titan-icon.png' | relative_url }}" alt="Titan Defense" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0" loading="lazy" decoding="async" />
       <div class="flex-1 min-w-0">
-        <div class="flex items-center gap-2 mb-1">
-          <div class="font-display text-xl tracking-wide text-white">Titan Defense</div>
-          <span class="px-2 py-0.5 rounded text-[9px] tracking-[0.18em] uppercase font-sans flex-shrink-0"
-                style="border:1px solid rgba(212,169,71,0.5);color:#D4A947">{% t global.beta %}</span>
+        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mb-1">
+          <h3 class="font-display text-xl tracking-wide text-white">Titan Defense</h3>
+          <span class="beta-badge px-2 py-0.5 rounded text-[10px] tracking-[0.18em] uppercase font-sans flex-shrink-0">{% t global.beta %}</span>
         </div>
-        <div class="font-serif text-sm text-muted">{% t home.titan_short %}</div>
-        <div class="mt-3 text-xs tracking-widest uppercase group-hover:text-white transition-colors" style="color:#D4A947">
+        <p class="font-serif text-sm text-muted leading-relaxed">{% t home.titan_short %}</p>
+        <div class="cta mt-3 text-xs tracking-widest uppercase">
           {% t home.titan_cta %}
         </div>
       </div>
     </a>
+    {% endif %}
 
   </div>
 

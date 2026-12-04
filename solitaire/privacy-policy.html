@@ -21,6 +21,7 @@ sitemap:
 <style>
   .sol { background:linear-gradient(180deg,#0C2B25 0%,#0F3D33 60%,#0C2B25 100%); color:#F6F1E6; min-height:100vh; }
   .sol .paper { color:#F6F1E6; } .sol .muted { color:#98A0AD; }
+  .sol { --focus:#D4A832; }
   .sol-title { font-family:'Noto Sans',system-ui,sans-serif; font-weight:500; letter-spacing:.02em; }
   .sol a.teal { color:#8FCDBD; }
   .sol .rule { border-bottom:1px solid rgba(246,241,230,.12); }
@@ -32,12 +33,12 @@ sitemap:
 {% if site.lang == site.default_lang %}{% assign lp = "" %}{% else %}{% assign lp = "/" | append: site.lang %}{% endif %}{% assign pn = site.punctuation[site.lang] %}{% if pn.nospace %}{% assign sp = "" %}{% else %}{% assign sp = " " %}{% endif %}{% assign comma = pn.comma | default: ", " %}{% assign period = pn.period | default: "." %}{% assign sol_url = lp | append: "/solitaire/" %}
 
 <div class="sol">
-  <div class="max-w-2xl mx-auto px-6 py-12 pb-20">
+  <div class="policy max-w-2xl mx-auto px-6 py-10 sm:py-12 pb-20">
 
-    <a href="{{ sol_url | relative_url }}" class="inline-block mb-8 text-xs tracking-wide teal hover:underline">{% t global.back %}</a>
+    <a href="{{ sol_url | relative_url }}" class="inline-block mb-6 py-2 text-xs tracking-wide teal hover:underline">{% t global.back %}</a>
 
     <div class="mb-10 pb-8 rule">
-      <p class="sol-title text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#3E8E7E">{% t solitaire_privacy.label %}</p>
+      <p class="sol-title text-[12px] tracking-[0.22em] uppercase mb-3" style="color:#6DB5A3">{% t solitaire_privacy.label %}</p>
       <h1 class="sol-title text-3xl tracking-wide paper mb-3">{% t solitaire_privacy.title %}</h1>
       <p class="text-xs muted tracking-wide">{% t solitaire_privacy.meta %}</p>
     </div>
