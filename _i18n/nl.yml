@@ -4,6 +4,7 @@ global:
   back: "← Terug"
   back_home: "← Home"
   beta: "Bèta"
+  privacy_meta_description: "Privacybeleid van %app%, een Android-game van Ygar Studio: welke gegevens de app verwerkt, welke machtigingen hij gebruikt en hoe je contact met ons opneemt."
   copyright: "© 2026 Ygar Studio. Alle rechten voorbehouden."
 
 nav:
@@ -32,12 +33,17 @@ home:
   titan_cta: "Ontdek →"
 
 enko:
+  meta_title: "Enko Clues — Raadselspel met zes aanwijzingen"
   meta_description: "Zes cryptische aanwijzingen. Eén antwoord. Raad je het voordat je aanwijzingen op zijn?"
   page_title: "Enko Clues"
   tagline1: "Zes cryptische aanwijzingen. Eén antwoord."
   tagline2: "Jij kent alle antwoorden."
   cta: "Download via Google Play"
   screenshots_label: "Screenshots"
+  shot1_alt: "Het categorieënscherm: het klassieke pakket, daarna themapakketten voor muziek, regio's en manga."
+  shot2_alt: "Een raadsel in uitvoering: drie aanwijzingen onthuld, drie nog vergrendeld."
+  shot3_alt: "Het startscherm van Enko Clues: snel spelen, categorieën en statistieken."
+  shot4_alt: "Een raadsel met twee onthulde aanwijzingen en een antwoordveld dat klaarstaat."
   about_label: "Over de game"
   about_title: "Een raadselspel zonder verborgen agenda"
   about_body1: >
@@ -112,6 +118,7 @@ privacy:
   s10_title: "10. Contact"
 
 igi:
+  meta_title: "Igi — Woordpartyspel voor 2 tot 14 spelers"
   meta_description: "Eén woord per beurt om het geheim te onthullen. Een woordenpartyspel om door te geven, voor 2 tot 14 spelers."
   page_title: "Igi"
   tagline1: "Eén woord per beurt om het geheim te onthullen."
@@ -174,6 +181,7 @@ igi_privacy:
   s8_title: "8. Contact"
 
 citytransport:
+  meta_title: "City Transport — Strategiespel over vervoersnetwerken"
   meta_description: "Teken openbaarvervoerlijnen door beroemde steden, upgrade de drukste naar Express en houd de stad in beweging."
   page_title: "City Transport"
   label: "Strategie · Android"
@@ -269,6 +277,7 @@ citytransport_privacy:
   s9_title: "9. Contact"
 
 solitaire:
+  meta_title: "Ygar Solitaire — Vier klassieke patiences, zonder reclame"
   meta_description: "Vier klassieke patiences aan één rustige tafel: Klondike, Spider, FreeCell en Piramide. Onbeperkt ongedaan maken, een hint die altijd eerlijk is, geen advertenties."
   page_title: "Ygar Solitaire"
   label: "Kaartspel · Android"
@@ -389,6 +398,7 @@ solitaire_privacy:
   s9_title: "9. Contact"
 
 burn:
+  meta_title: "Burn! — 3D-drakenvluchtgame voor Android"
   meta_description: "Rijd op een rode wyvern en verbrand vijandige vloten, steden en legers in vier koninkrijken. Een 3D-drakenvluchtcampagne voor Android."
   page_title: "Burn!"
   label: "Drakenactie · Android"
@@ -548,6 +558,7 @@ burn_privacy:
   s11_title: "11. Contact"
 
 basketball:
+  meta_title: "Basketball — Anime-basketbal 5 tegen 5 voor Android"
   meta_description: "Anime-basketbal 5 tegen 5 voor Android: leid het thuisteam tegen de AI met spectaculaire dunks, dribbels die verdedigers vloeren en manga-inzetten."
   label: "Anime-basketbal · Android"
   tagline1: "Vijf tegen vijf. In animestijl."
@@ -597,6 +608,7 @@ basketball_privacy:
   s9_title: "9. Contact"
 
 titan:
+  meta_title: "Titan Defense — 3D-mech-actiegame voor Android"
   meta_description: "Bestuur een reuzenrobot en verdedig een ommuurd Tokio van 2060 tegen kolossale Kaiju. Een 3D-mech-actiegame voor Android."
   label: "Mech-actie · Android"
   tagline1: "Bestuur de Titan."

@@ -4,6 +4,7 @@ global:
   back: "← Geri"
   back_home: "← Ana sayfa"
   beta: "Beta"
+  privacy_meta_description: "Ygar Studio'nun Android oyunu %app% için gizlilik politikası: uygulamanın işlediği veriler, kullandığı izinler ve bize nasıl ulaşabileceğiniz."
   copyright: "© 2026 Ygar Studio. Tüm hakları saklıdır."
 
 nav:
@@ -32,12 +33,17 @@ home:
   titan_cta: "Keşfet →"
 
 enko:
+  meta_title: "Enko Clues — Altı ipuçlu bilmece oyunu"
   meta_description: "Altı şifreli ipucu. Tek bir cevap. İpuçlarınız bitmeden tahmin edebilir misiniz?"
   page_title: "Enko Clues"
   tagline1: "Altı şifreli ipucu. Tek bir cevap."
   tagline2: "Tüm cevapları biliyorsunuz."
   cta: "Google Play'den edinin"
   screenshots_label: "Ekran görüntüleri"
+  shot1_alt: "Kategoriler ekranı: Klasik Paket, ardından müzik, bölge ve manga temalı paketler."
+  shot2_alt: "Devam eden bir bilmece: üç ipucu açık, üçü hâlâ kilitli."
+  shot3_alt: "Enko Clues ana ekranı: hızlı oyun, kategoriler ve istatistikler."
+  shot4_alt: "İki ipucu açılmış ve cevap alanı hazır bir bilmece."
   about_label: "Hakkında"
   about_title: "Saklayacak hiçbir şeyi olmayan bir bilmece oyunu"
   about_body1: "Her sorunun tek bir cevabı gizlidir — bir kişi, bir yer, bir sanat eseri. Onu ipucu ipucu ortaya çıkarırsınız. İki esrarengiz bilmeceyle başlarsınız: tarih yok, alan yok, kolay bir giriş yok. Yanlış cevap verirseniz yeni bir ipucu açılır. İlerledikçe iş kolaylaşır — ama kazandığınız puan azalır."
@@ -98,6 +104,7 @@ privacy:
   s10_title: "10. İletişim"
 
 igi:
+  meta_title: "Igi — 2 ila 14 oyuncu için kelime parti oyunu"
   meta_description: "Sırrı ortaya çıkarmak için her turda tek bir kelime. 2 ila 14 oyuncu için, cihazı elden ele geçirerek oynanan bir kelime parti oyunu."
   page_title: "Igi"
   tagline1: "Sırrı ortaya çıkarmak için her turda tek bir kelime."
@@ -145,6 +152,7 @@ igi_privacy:
   s8_title: "8. İletişim"
 
 citytransport:
+  meta_title: "City Transport — Ulaşım ağı strateji oyunu"
   meta_description: "Ünlü şehirlerde toplu taşıma hatları çizin, en yoğun olanları Express'e yükseltin ve şehri hareketli tutun."
   page_title: "City Transport"
   label: "Strateji · Android"
@@ -206,6 +214,7 @@ citytransport_privacy:
   s9_title: "9. İletişim"
 
 solitaire:
+  meta_title: "Ygar Solitaire — Dört klasik solitaire, reklamsız"
   meta_description: "Tek bir sakin masada dört klasik solitaire: Klondike, Örümcek, FreeCell ve Piramit. Sınırsız geri alma, her zaman adil bir ipucu, reklam yok."
   page_title: "Ygar Solitaire"
   label: "Kart oyunu · Android"
@@ -295,6 +304,7 @@ solitaire_privacy:
   s9_title: "9. İletişim"
 
 burn:
+  meta_title: "Burn! — Android için 3D ejderha uçuş oyunu"
   meta_description: "Kızıl bir viverna sürün; dört krallıkta düşman filolarını, kasabaları ve orduları yakın. Android için 3D bir ejderha uçuşu macerası."
   page_title: "Burn!"
   label: "Ejderha aksiyonu · Android"
@@ -382,6 +392,7 @@ burn_privacy:
   s11_title: "11. İletişim"
 
 basketball:
+  meta_title: "Basketball — Android için 5'e 5 anime basketbolu"
   meta_description: "Android için 5'e 5 anime basketbolu: ev sahibi takımı yapay zekâya karşı yönet; muhteşem smaçlar, savunmacıyı yere seren çalımlar ve manga kareleri."
   label: "Anime basketbolu · Android"
   tagline1: "Beşe beş. Anime tarzı."
@@ -431,6 +442,7 @@ basketball_privacy:
   s9_title: "9. İletişim"
 
 titan:
+  meta_title: "Titan Defense — Android için 3D mech aksiyon oyunu"
   meta_description: "Dev bir robotu yönet ve surlarla çevrili 2060 Tokyo'sunu kolosal Kaiju'lara karşı savun. Android için 3D mech aksiyon oyunu."
   label: "Mech aksiyonu · Android"
   tagline1: "Titan'ı yönet."

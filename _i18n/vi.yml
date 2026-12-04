@@ -4,6 +4,7 @@ global:
   back: "← Quay lại"
   back_home: "← Trang chủ"
   beta: "Beta"
+  privacy_meta_description: "Chính sách quyền riêng tư của %app%, trò chơi Android của Ygar Studio: dữ liệu ứng dụng xử lý, các quyền được sử dụng và cách liên hệ với chúng tôi."
   copyright: "© 2026 Ygar Studio. Bảo lưu mọi quyền."
 
 nav:
@@ -32,12 +33,17 @@ home:
   titan_cta: "Khám phá →"
 
 enko:
+  meta_title: "Enko Clues — Trò chơi giải đố với sáu manh mối"
   meta_description: "Sáu manh mối bí ẩn. Một đáp án. Bạn có đoán ra trước khi hết gợi ý không?"
   page_title: "Enko Clues"
   tagline1: "Sáu manh mối bí ẩn. Một đáp án."
   tagline2: "Bạn biết tất cả các đáp án."
   cta: "Tải trên Google Play"
   screenshots_label: "Ảnh chụp màn hình"
+  shot1_alt: "Màn hình danh mục: gói Cổ điển, tiếp theo là các gói theo chủ đề âm nhạc, khu vực và manga."
+  shot2_alt: "Một câu đố đang chơi: ba manh mối đã mở, ba manh mối còn khóa."
+  shot3_alt: "Màn hình chính của Enko Clues: chơi nhanh, danh mục và thống kê."
+  shot4_alt: "Một câu đố với hai manh mối đã mở và ô trả lời sẵn sàng."
   about_label: "Giới thiệu"
   about_title: "Trò chơi giải đố không giấu giếm gì"
   about_body1: "Mỗi câu hỏi giấu một đáp án duy nhất — một con người, một địa danh, một tác phẩm nghệ thuật. Bạn lần ra nó từng manh mối một. Hãy bắt đầu với hai câu đố đầy bí ẩn: không có niên đại, không có lĩnh vực, không có lối vào dễ dàng. Đoán sai thì một manh mối mới sẽ được hé lộ. Càng đi xa càng dễ — nhưng điểm bạn ghi được càng ít."
@@ -98,6 +104,7 @@ privacy:
   s10_title: "10. Liên hệ"
 
 igi:
+  meta_title: "Igi — Trò chơi tiệc đoán từ cho 2 đến 14 người"
   meta_description: "Mỗi lượt một từ để tiết lộ bí mật. Trò chơi chữ truyền tay nhau cho 2 đến 14 người."
   page_title: "Igi"
   tagline1: "Mỗi lượt một từ để tiết lộ bí mật."
@@ -145,6 +152,7 @@ igi_privacy:
   s8_title: "8. Liên hệ"
 
 citytransport:
+  meta_title: "City Transport — Trò chơi chiến thuật mạng lưới giao thông"
   meta_description: "Vẽ các tuyến giao thông qua những thành phố nổi tiếng, nâng cấp tuyến đông nhất thành Express và giữ cho thành phố luôn chuyển động."
   page_title: "City Transport"
   label: "Chiến thuật · Android"
@@ -206,6 +214,7 @@ citytransport_privacy:
   s9_title: "9. Liên hệ"
 
 solitaire:
+  meta_title: "Ygar Solitaire — Bốn trò xếp bài cổ điển, không quảng cáo"
   meta_description: "Bốn trò xếp bài cổ điển trên một bàn chơi yên bình: Klondike, Spider, FreeCell và Pyramid. Hoàn tác không giới hạn, gợi ý luôn công bằng, không quảng cáo."
   page_title: "Ygar Solitaire"
   label: "Trò chơi bài · Android"
@@ -295,6 +304,7 @@ solitaire_privacy:
   s9_title: "9. Liên hệ"
 
 burn:
+  meta_title: "Burn! — Trò chơi cưỡi rồng bay 3D cho Android"
   meta_description: "Cưỡi một con wyvern đỏ và đốt phá các hạm đội, thị trấn và quân đội của kẻ thù khắp bốn vương quốc. Chiến dịch bay rồng 3D cho Android."
   page_title: "Burn!"
   label: "Hành động rồng · Android"
@@ -382,6 +392,7 @@ burn_privacy:
   s11_title: "11. Liên hệ"
 
 basketball:
+  meta_title: "Basketball — Bóng rổ anime 5 đấu 5 cho Android"
   meta_description: "Bóng rổ anime 5 đấu 5 cho Android: dẫn dắt đội chủ nhà đấu với AI bằng những cú úp rổ ngoạn mục, pha rê bóng khiến hậu vệ ngã và khung truyện manga."
   label: "Bóng rổ anime · Android"
   tagline1: "Năm đấu năm. Phong cách anime."
@@ -431,6 +442,7 @@ basketball_privacy:
   s9_title: "9. Liên hệ"
 
 titan:
+  meta_title: "Titan Defense — Trò chơi hành động mecha 3D cho Android"
   meta_description: "Điều khiển robot khổng lồ và bảo vệ một Tokyo có tường thành năm 2060 trước những Kaiju vĩ đại. Game hành động mecha 3D cho Android."
   label: "Hành động mecha · Android"
   tagline1: "Điều khiển Titan."

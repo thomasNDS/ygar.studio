@@ -4,6 +4,7 @@ global:
   back: "← Kembali"
   back_home: "← Beranda"
   beta: "Beta"
+  privacy_meta_description: "Kebijakan privasi %app%, game Android dari Ygar Studio: data yang ditangani aplikasi, izin yang digunakan, dan cara menghubungi kami."
   copyright: "© 2026 Ygar Studio. Semua hak dilindungi."
 
 nav:
@@ -32,12 +33,17 @@ home:
   titan_cta: "Jelajahi →"
 
 enko:
+  meta_title: "Enko Clues — Game Teka-teki dengan Enam Petunjuk"
   meta_description: "Enam petunjuk samar. Satu jawaban. Bisakah Anda menebaknya sebelum petunjuk habis?"
   page_title: "Enko Clues"
   tagline1: "Enam petunjuk samar. Satu jawaban."
   tagline2: "Anda tahu semua jawabannya."
   cta: "Dapatkan di Google Play"
   screenshots_label: "Tangkapan layar"
+  shot1_alt: "Layar kategori: Paket Klasik, lalu paket bertema musik, wilayah, dan manga."
+  shot2_alt: "Teka-teki yang sedang berjalan: tiga petunjuk terbuka, tiga masih terkunci."
+  shot3_alt: "Layar utama Enko Clues: main cepat, kategori, dan statistik."
+  shot4_alt: "Teka-teki dengan dua petunjuk terbuka dan kolom jawaban yang siap diisi."
   about_label: "Tentang"
   about_title: "Game teka-teki tanpa yang disembunyikan"
   about_body1: "Setiap pertanyaan menyembunyikan satu jawaban — seseorang, sebuah tempat, sebuah karya seni. Anda mengungkapnya satu petunjuk demi satu petunjuk. Mulailah dengan dua teka-teki yang samar: tanpa tanggal, tanpa bidang, tanpa jalan masuk yang mudah. Jika salah, petunjuk baru akan terungkap. Semakin jauh Anda melangkah, semakin mudah — tetapi semakin sedikit poin yang Anda dapat."
@@ -98,6 +104,7 @@ privacy:
   s10_title: "10. Kontak"
 
 igi:
+  meta_title: "Igi — Game Pesta Kata untuk 2 sampai 14 Pemain"
   meta_description: "Satu kata per giliran untuk mengungkap rahasia. Game pesta kata bergilir untuk 2 sampai 14 pemain."
   page_title: "Igi"
   tagline1: "Satu kata per giliran untuk mengungkap rahasia."
@@ -145,6 +152,7 @@ igi_privacy:
   s8_title: "8. Kontak"
 
 citytransport:
+  meta_title: "City Transport — Game Strategi Jaringan Transportasi"
   meta_description: "Gambar jalur transportasi di kota-kota terkenal, tingkatkan yang tersibuk menjadi Express, dan jaga kota tetap bergerak."
   page_title: "City Transport"
   label: "Strategi · Android"
@@ -206,6 +214,7 @@ citytransport_privacy:
   s9_title: "9. Kontak"
 
 solitaire:
+  meta_title: "Ygar Solitaire — Empat Solitaire Klasik, Tanpa Iklan"
   meta_description: "Empat solitaire klasik di satu meja yang tenang: Klondike, Spider, FreeCell, dan Piramida. Urungkan tanpa batas, petunjuk yang selalu adil, tanpa iklan."
   page_title: "Ygar Solitaire"
   label: "Game kartu · Android"
@@ -295,6 +304,7 @@ solitaire_privacy:
   s9_title: "9. Kontak"
 
 burn:
+  meta_title: "Burn! — Game Terbang Naga 3D untuk Android"
   meta_description: "Tunggangi wyvern merah dan bakar armada, kota, dan pasukan musuh di empat kerajaan. Kampanye penerbangan naga 3D untuk Android."
   page_title: "Burn!"
   label: "Aksi naga · Android"
@@ -382,6 +392,7 @@ burn_privacy:
   s11_title: "11. Kontak"
 
 basketball:
+  meta_title: "Basketball — Game Basket Anime 5 Lawan 5 untuk Android"
   meta_description: "Basket anime 5 lawan 5 untuk Android: pimpin tim tuan rumah melawan AI dengan dunk spektakuler, dribel yang menjatuhkan bek, dan panel manga."
   label: "Basket anime · Android"
   tagline1: "Lima lawan lima. Gaya anime."
@@ -431,6 +442,7 @@ basketball_privacy:
   s9_title: "9. Kontak"
 
 titan:
+  meta_title: "Titan Defense — Game Aksi Mecha 3D untuk Android"
   meta_description: "Kemudikan robot raksasa dan pertahankan Tokyo berbenteng tahun 2060 dari Kaiju kolosal. Game aksi mecha 3D untuk Android."
   label: "Aksi mecha · Android"
   tagline1: "Kemudikan Titan."

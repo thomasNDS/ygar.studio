@@ -4,6 +4,7 @@ global:
   back: "← Bumalik"
   back_home: "← Home"
   beta: "Beta"
+  privacy_meta_description: "Patakaran sa privacy ng %app%, isang Android game ng Ygar Studio: ang data na hinahawakan ng app, ang mga pahintulot na ginagamit nito, at kung paano kami makokontak."
   copyright: "© 2026 Ygar Studio. Lahat ng karapatan ay nakalaan."
 
 nav:
@@ -32,12 +33,17 @@ home:
   titan_cta: "Alamin →"
 
 enko:
+  meta_title: "Enko Clues — Larong Bugtong na May Anim na Clue"
   meta_description: "Anim na palaisipang clue. Isang sagot. Mahuhulaan mo ba bago maubos ang mga hint?"
   page_title: "Enko Clues"
   tagline1: "Anim na palaisipang clue. Isang sagot."
   tagline2: "Alam mo ang lahat ng sagot."
   cta: "Kunin sa Google Play"
   screenshots_label: "Mga screenshot"
+  shot1_alt: "Ang screen ng mga kategorya: ang Classic Pack, saka mga pack na may temang musika, rehiyon, at manga."
+  shot2_alt: "Isang bugtong na nilalaro: tatlong clue ang nakabukas, tatlo pa ang naka-lock."
+  shot3_alt: "Ang home screen ng Enko Clues: mabilisang laro, mga kategorya, at istatistika."
+  shot4_alt: "Isang bugtong na may dalawang nakabukas na clue at handang patlang para sa sagot."
   about_label: "Tungkol"
   about_title: "Larong bugtong na walang itinatago"
   about_body1: "Bawat tanong ay may itinatagong iisang sagot — isang tao, isang lugar, isang likhang-sining. Isa-isa mo itong ibubunyag sa bawat clue. Magsisimula ka sa dalawang mahiwagang bugtong: walang petsa, walang larangan, walang madaling daan. Kapag nagkamali ka, may bagong clue na lalabas. Habang tumatagal, gumagaan ito — pero lumiliit ang puntos na makukuha mo."
@@ -98,6 +104,7 @@ privacy:
   s10_title: "10. Makipag-ugnayan"
 
 igi:
+  meta_title: "Igi — Party Game ng Salita para sa 2 hanggang 14 na Manlalaro"
   meta_description: "Isang salita bawat turn para ibunyag ang sikreto. Pass-and-play na word party game para sa 2 hanggang 14 na manlalaro."
   page_title: "Igi"
   tagline1: "Isang salita bawat turn para ibunyag ang sikreto."
@@ -145,6 +152,7 @@ igi_privacy:
   s8_title: "8. Makipag-ugnayan"
 
 citytransport:
+  meta_title: "City Transport — Larong Estratehiya sa Transportasyon"
   meta_description: "Gumuhit ng mga linya ng transit sa mga tanyag na lungsod, i-upgrade sa Express ang pinakamasikip, at panatilihing gumagalaw ang lungsod."
   page_title: "City Transport"
   label: "Estratehiya · Android"
@@ -206,6 +214,7 @@ citytransport_privacy:
   s9_title: "9. Makipag-ugnayan"
 
 solitaire:
+  meta_title: "Ygar Solitaire — Apat na Klasikong Solitaire, Walang Ads"
   meta_description: "Apat na klasikong solitaire sa isang tahimik na mesa: Klondike, Spider, FreeCell, at Pyramid. Walang limitasyong undo, hint na palaging patas, walang ads."
   page_title: "Ygar Solitaire"
   label: "Laro ng baraha · Android"
@@ -295,6 +304,7 @@ solitaire_privacy:
   s9_title: "9. Makipag-ugnayan"
 
 burn:
+  meta_title: "Burn! — 3D na Laro ng Paglipad sa Dragon para sa Android"
   meta_description: "Sakyan ang pulang wyvern at sunugin ang mga armada, bayan, at hukbo ng kaaway sa apat na kaharian. Isang 3D na campaign ng paglipad sa dragon para sa Android."
   page_title: "Burn!"
   label: "Dragon Action · Android"
@@ -382,6 +392,7 @@ burn_privacy:
   s11_title: "11. Makipag-ugnayan"
 
 basketball:
+  meta_title: "Basketball — 5-on-5 na Anime na Basketball para sa Android"
   meta_description: "Anime na basketball 5 laban sa 5 para sa Android: pamunuan ang home team laban sa AI gamit ang kamangha-manghang dunk, dribble na nagpapabagsak ng depensa at mga manga panel."
   label: "Anime na basketball · Android"
   tagline1: "Lima laban sa lima. Estilong anime."
@@ -431,6 +442,7 @@ basketball_privacy:
   s9_title: "9. Makipag-ugnayan"
 
 titan:
+  meta_title: "Titan Defense — 3D na Mech Action Game para sa Android"
   meta_description: "Paandarin ang higanteng robot at ipagtanggol ang napapaderang Tokyo ng 2060 laban sa napakalaking Kaiju. Isang 3D na mech action game para sa Android."
   label: "Mech action · Android"
   tagline1: "Paandarin ang Titan."

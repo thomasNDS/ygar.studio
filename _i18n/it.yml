@@ -4,6 +4,7 @@ global:
   back: "← Indietro"
   back_home: "← Home"
   beta: "Beta"
+  privacy_meta_description: "Informativa sulla privacy di %app%, un gioco Android di Ygar Studio: i dati trattati dall'app, le autorizzazioni utilizzate e come contattarci."
   copyright: "© 2026 Ygar Studio. Tutti i diritti riservati."
 
 nav:
@@ -32,12 +33,17 @@ home:
   titan_cta: "Scopri →"
 
 enko:
+  meta_title: "Enko Clues — Gioco di enigmi con sei indizi"
   meta_description: "Sei indizi enigmatici. Una risposta. Riuscirai a indovinarla prima di finire gli indizi?"
   page_title: "Enko Clues"
   tagline1: "Sei indizi enigmatici. Una risposta."
   tagline2: "Conosci tutte le risposte."
   cta: "Scaricalo su Google Play"
   screenshots_label: "Screenshot"
+  shot1_alt: "La schermata delle categorie: il pacchetto classico, poi pacchetti a tema musica, regioni e manga."
+  shot2_alt: "Un enigma in corso: tre indizi rivelati, tre ancora bloccati."
+  shot3_alt: "La schermata iniziale di Enko Clues: partita rapida, categorie e statistiche."
+  shot4_alt: "Un enigma con due indizi rivelati e il campo della risposta pronto."
   about_label: "Informazioni"
   about_title: "Un gioco di enigmi senza trucchi"
   about_body1: >
@@ -112,6 +118,7 @@ privacy:
   s10_title: "10. Contatti"
 
 igi:
+  meta_title: "Igi — Party game di parole da 2 a 14 giocatori"
   meta_description: "Una parola a turno per svelare il segreto. Un party game di parole da passare di mano, da 2 a 14 giocatori."
   page_title: "Igi"
   tagline1: "Una parola a turno per svelare il segreto."
@@ -174,6 +181,7 @@ igi_privacy:
   s8_title: "8. Contatti"
 
 citytransport:
+  meta_title: "City Transport — Gioco di strategia sulle reti di trasporto"
   meta_description: "Traccia linee di trasporto in città famose, potenzia le più trafficate a Express e tieni la città in movimento."
   page_title: "City Transport"
   label: "Strategia · Android"
@@ -269,6 +277,7 @@ citytransport_privacy:
   s9_title: "9. Contatti"
 
 solitaire:
+  meta_title: "Ygar Solitaire — Quattro solitari classici, senza pubblicità"
   meta_description: "Quattro solitari classici su un tavolo tranquillo: Klondike, Spider, FreeCell e Piramide. Annullamento illimitato, un suggerimento sempre onesto, nessuna pubblicità."
   page_title: "Ygar Solitaire"
   label: "Gioco di carte · Android"
@@ -389,6 +398,7 @@ solitaire_privacy:
   s9_title: "9. Contatti"
 
 burn:
+  meta_title: "Burn! — Gioco 3D di volo in groppa a un drago per Android"
   meta_description: "Cavalca una viverna rossa e incendia flotte, città ed eserciti nemici in quattro regni. Una campagna 3D di volo in groppa a un drago per Android."
   page_title: "Burn!"
   label: "Azione con draghi · Android"
@@ -547,6 +557,7 @@ burn_privacy:
   s11_title: "11. Contatti"
 
 basketball:
+  meta_title: "Basketball — Basket anime 5 contro 5 per Android"
   meta_description: "Basket anime 5 contro 5 per Android: guida la squadra di casa contro l'IA con schiacciate spettacolari, dribbling che mandano a terra i difensori e vignette manga."
   label: "Basket anime · Android"
   tagline1: "Cinque contro cinque. Stile anime."
@@ -596,6 +607,7 @@ basketball_privacy:
   s9_title: "9. Contatti"
 
 titan:
+  meta_title: "Titan Defense — Gioco d'azione mecha in 3D per Android"
   meta_description: "Pilota un robot gigante e difendi una Tokyo fortificata del 2060 da Kaiju colossali. Un gioco d'azione mecha in 3D per Android."
   label: "Azione mecha · Android"
   tagline1: "Pilota il Titano."

@@ -4,6 +4,7 @@ global:
   back: "← Wstecz"
   back_home: "← Strona główna"
   beta: "Beta"
+  privacy_meta_description: "Polityka prywatności gry %app% na Androida od Ygar Studio: jakie dane przetwarza aplikacja, z jakich uprawnień korzysta i jak się z nami skontaktować."
   copyright: "© 2026 Ygar Studio. Wszelkie prawa zastrzeżone."
 
 nav:
@@ -32,12 +33,17 @@ home:
   titan_cta: "Odkryj →"
 
 enko:
+  meta_title: "Enko Clues — Gra w zagadki z sześcioma wskazówkami"
   meta_description: "Sześć zagadkowych wskazówek. Jedna odpowiedź. Odgadniesz ją, zanim skończą się podpowiedzi?"
   page_title: "Enko Clues"
   tagline1: "Sześć zagadkowych wskazówek. Jedna odpowiedź."
   tagline2: "Znasz wszystkie odpowiedzi."
   cta: "Pobierz w Google Play"
   screenshots_label: "Zrzuty ekranu"
+  shot1_alt: "Ekran kategorii: pakiet klasyczny, a dalej pakiety tematyczne — muzyka, regiony i manga."
+  shot2_alt: "Zagadka w toku: trzy wskazówki odkryte, trzy wciąż zablokowane."
+  shot3_alt: "Ekran główny Enko Clues: szybka gra, kategorie i statystyki."
+  shot4_alt: "Zagadka z dwiema odkrytymi wskazówkami i polem odpowiedzi gotowym do wpisania."
   about_label: "O grze"
   about_title: "Gra w zagadki, która niczego nie ukrywa"
   about_body1: "Każde pytanie kryje jedną odpowiedź — osobę, miejsce, dzieło sztuki. Odkrywasz ją wskazówka po wskazówce. Zaczynasz od dwóch enigmatycznych zagadek: bez dat, bez dziedziny, bez łatwego wejścia. Pomyl się, a ujawni się kolejna wskazówka. Im dalej, tym łatwiej — ale tym mniej punktów zdobywasz."
@@ -98,6 +104,7 @@ privacy:
   s10_title: "10. Kontakt"
 
 igi:
+  meta_title: "Igi — Towarzyska gra słowna dla 2 do 14 graczy"
   meta_description: "Jedno słowo na turę, by odkryć sekret. Towarzyska gra słowna z przekazywaniem urządzenia dla 2 do 14 graczy."
   page_title: "Igi"
   tagline1: "Jedno słowo na turę, by odkryć sekret."
@@ -145,6 +152,7 @@ igi_privacy:
   s8_title: "8. Kontakt"
 
 citytransport:
+  meta_title: "City Transport — Gra strategiczna o sieci transportu"
   meta_description: "Rysuj linie transportu w słynnych miastach, ulepsz te najbardziej obciążone do Express i utrzymaj miasto w ruchu."
   page_title: "City Transport"
   label: "Strategia · Android"
@@ -206,6 +214,7 @@ citytransport_privacy:
   s9_title: "9. Kontakt"
 
 solitaire:
+  meta_title: "Ygar Solitaire — Cztery klasyczne pasjanse, bez reklam"
   meta_description: "Cztery klasyczne pasjanse przy jednym spokojnym stole: Klondike, Pająk, FreeCell i Piramida. Nieograniczone cofanie, zawsze uczciwa podpowiedź, bez reklam."
   page_title: "Ygar Solitaire"
   label: "Gra karciana · Android"
@@ -295,6 +304,7 @@ solitaire_privacy:
   s9_title: "9. Kontakt"
 
 burn:
+  meta_title: "Burn! — Gra 3D o lotach na smoku na Androida"
   meta_description: "Dosiądź czerwonej wywerny i pal wrogie floty, miasta i armie w czterech królestwach. Trójwymiarowa kampania lotów na smoku na Androida."
   page_title: "Burn!"
   label: "Smocza akcja · Android"
@@ -382,6 +392,7 @@ burn_privacy:
   s11_title: "11. Kontakt"
 
 basketball:
+  meta_title: "Basketball — Koszykówka anime 5 na 5 na Androida"
   meta_description: "Koszykówka anime 5 na 5 na Androida: poprowadź gospodarzy przeciw SI, ze spektakularnymi wsadami, dryblingami, które powalają obrońców, i kadrami manga."
   label: "Koszykówka anime · Android"
   tagline1: "Pięć na pięć. W stylu anime."
@@ -431,6 +442,7 @@ basketball_privacy:
   s9_title: "9. Kontakt"
 
 titan:
+  meta_title: "Titan Defense — Gra akcji 3D z mechami na Androida"
   meta_description: "Pilotuj olbrzymiego robota i broń otoczonego murami Tokio roku 2060 przed kolosalnymi Kaiju. Gra akcji z mechami 3D na Androida."
   label: "Akcja z mechami · Android"
   tagline1: "Pilotuj Tytana."

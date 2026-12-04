@@ -4,6 +4,7 @@ global:
   back: "← 뒤로"
   back_home: "← 홈"
   beta: "베타"
+  privacy_meta_description: "Ygar Studio의 Android 게임 %app% 개인정보 처리방침: 앱이 다루는 데이터, 사용하는 권한, 문의 방법을 안내합니다."
   copyright: "© 2026 Ygar Studio. 모든 권리 보유."
 
 nav:
@@ -32,12 +33,17 @@ home:
   titan_cta: "자세히 보기 →"
 
 enko:
+  meta_title: "Enko Clues — 여섯 개의 단서로 푸는 수수께끼 게임"
   meta_description: "수수께끼 같은 단서 여섯 개. 정답은 하나. 힌트가 다 떨어지기 전에 맞힐 수 있을까요?"
   page_title: "Enko Clues"
   tagline1: "수수께끼 같은 단서 여섯 개. 정답은 하나."
   tagline2: "정답은 이미 알고 있어요."
   cta: "Google Play에서 받기"
   screenshots_label: "스크린샷"
+  shot1_alt: "카테고리 화면: 클래식 팩과 음악, 지역, 만화 테마 팩."
+  shot2_alt: "진행 중인 수수께끼: 단서 세 개가 공개되고 세 개는 아직 잠겨 있습니다."
+  shot3_alt: "Enko Clues 홈 화면: 빠른 플레이, 카테고리, 통계."
+  shot4_alt: "단서 두 개가 공개되고 답 입력란이 준비된 수수께끼."
   about_label: "소개"
   about_title: "숨기는 것 없는 수수께끼 게임"
   about_body1: "모든 문제에는 정답이 하나뿐입니다. 사람일 수도, 장소일 수도, 예술 작품일 수도 있어요. 단서를 하나씩 풀어 가며 정답에 다가가세요. 처음에는 수수께끼 같은 두 개의 단서로 시작합니다. 연도도, 분야도 알려 주지 않고, 쉬운 입구도 없어요. 틀리면 새 단서가 공개됩니다. 앞으로 갈수록 쉬워지지만, 얻는 점수는 줄어듭니다."
@@ -98,6 +104,7 @@ privacy:
   s10_title: "10. 문의"
 
 igi:
+  meta_title: "Igi — 2~14명이 즐기는 단어 파티 게임"
   meta_description: "한 턴에 한 단어로 비밀을 밝혀내세요. 2~14명이 함께 기기를 돌려 즐기는 단어 파티 게임."
   page_title: "Igi"
   tagline1: "한 턴에 한 단어로 비밀을 밝혀내세요."
@@ -145,6 +152,7 @@ igi_privacy:
   s8_title: "8. 문의"
 
 citytransport:
+  meta_title: "City Transport — 교통망 전략 게임"
   meta_description: "유명 도시에 교통 노선을 그리고, 가장 붐비는 노선을 익스프레스로 업그레이드해 도시를 계속 움직이세요."
   page_title: "City Transport"
   label: "전략 · Android"
@@ -206,6 +214,7 @@ citytransport_privacy:
   s9_title: "9. 문의"
 
 solitaire:
+  meta_title: "Ygar Solitaire — 클래식 솔리테어 네 가지, 광고 없음"
   meta_description: "차분한 하나의 테이블에서 즐기는 클래식 솔리테어 네 가지: 클론다이크, 스파이더, 프리셀, 피라미드. 무제한 되돌리기, 언제나 공정한 힌트, 광고 없음."
   page_title: "Ygar Solitaire"
   label: "카드 게임 · Android"
@@ -295,6 +304,7 @@ solitaire_privacy:
   s9_title: "9. 문의"
 
 burn:
+  meta_title: "Burn! — Android용 3D 드래곤 비행 게임"
   meta_description: "붉은 와이번을 타고 네 왕국의 적 함대와 마을, 군대를 불태우세요. Android용 3D 드래곤 비행 캠페인."
   page_title: "Burn!"
   label: "드래곤 액션 · Android"
@@ -382,6 +392,7 @@ burn_privacy:
   s11_title: "11. 문의"
 
 basketball:
+  meta_title: "Basketball — Android용 5대5 애니메이션 농구 게임"
   meta_description: "Android용 애니메이션풍 5대5 농구: 홈 팀을 이끌고 AI와 맞붙으세요. 화려한 덩크, 수비수를 쓰러뜨리는 드리블, 만화 컷인."
   label: "애니메이션 농구 · Android"
   tagline1: "5대5. 애니메이션 스타일."
@@ -431,6 +442,7 @@ basketball_privacy:
   s9_title: "9. 문의"
 
 titan:
+  meta_title: "Titan Defense — Android용 3D 메카 액션 게임"
   meta_description: "거대 로봇을 조종해 성벽으로 둘러싸인 2060년 도쿄를 거대 괴수로부터 지키세요. Android용 3D 메카 액션 게임."
   label: "메카 액션 · Android"
   tagline1: "타이탄을 조종하라."

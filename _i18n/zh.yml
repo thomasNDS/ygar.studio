@@ -4,6 +4,7 @@ global:
   back: "← 返回"
   back_home: "← 首页"
   beta: "测试版"
+  privacy_meta_description: "Ygar Studio 旗下 Android 游戏 %app% 的隐私政策：应用处理的数据、使用的权限以及联系我们的方式。"
   copyright: "© 2026 Ygar Studio。保留所有权利。"
 
 nav:
@@ -32,12 +33,17 @@ home:
   titan_cta: "了解更多 →"
 
 enko:
+  meta_title: "Enko Clues — 六条线索的猜谜游戏"
   meta_description: "六条隐晦的线索，一个答案。你能在提示用完之前猜出来吗？"
   page_title: "Enko Clues"
   tagline1: "六条隐晦的线索，一个答案。"
   tagline2: "答案，你早就知道。"
   cta: "在 Google Play 上获取"
   screenshots_label: "截图"
+  shot1_alt: "分类界面：经典题包，以及音乐、地区和漫画主题题包。"
+  shot2_alt: "进行中的谜题：三条线索已揭示，三条仍未解锁。"
+  shot3_alt: "Enko Clues 主界面：快速游戏、分类和统计。"
+  shot4_alt: "一道已揭示两条线索的谜题，答案输入框已就绪。"
   about_label: "关于"
   about_title: "一款毫无隐瞒的猜谜游戏"
   about_body1: "每个问题都藏着唯一的答案——可能是一个人、一个地方，或是一件艺术作品。你要一条线索一条线索地把它揭开。开局只有两条晦涩的谜语：没有年代，没有领域，也没有轻松的入口。答错了，就会揭晓一条新线索。越往后越容易，但得分也越少。"
@@ -98,6 +104,7 @@ privacy:
   s10_title: "10. 联系我们"
 
 igi:
+  meta_title: "Igi — 适合 2 至 14 人的词语派对游戏"
   meta_description: "每回合只说一个词，揭开秘密。适合 2 至 14 人的传递手机文字派对游戏。"
   page_title: "Igi"
   tagline1: "每回合只说一个词，揭开秘密。"
@@ -145,6 +152,7 @@ igi_privacy:
   s8_title: "8. 联系我们"
 
 citytransport:
+  meta_title: "City Transport — 交通网络策略游戏"
   meta_description: "在著名城市中画出公交线路，把最繁忙的一条升级为快线，让城市保持运转。"
   page_title: "City Transport"
   label: "策略 · Android"
@@ -206,6 +214,7 @@ citytransport_privacy:
   s9_title: "9. 联系我们"
 
 solitaire:
+  meta_title: "Ygar Solitaire — 四种经典纸牌接龙，无广告"
   meta_description: "一张安静牌桌上的四种经典纸牌接龙：经典接龙、蜘蛛纸牌、空当接龙和金字塔。无限撤销，始终公平的提示，没有广告。"
   page_title: "Ygar Solitaire"
   label: "纸牌游戏 · Android"
@@ -295,6 +304,7 @@ solitaire_privacy:
   s9_title: "9. 联系我们"
 
 burn:
+  meta_title: "Burn! — 面向 Android 的 3D 巨龙飞行游戏"
   meta_description: "骑上红色飞龙，在四个王国焚毁敌方舰队、城镇与军队。一款面向 Android 的 3D 巨龙飞行战役游戏。"
   page_title: "Burn!"
   label: "巨龙动作 · Android"
@@ -382,6 +392,7 @@ burn_privacy:
   s11_title: "11. 联系我们"
 
 basketball:
+  meta_title: "Basketball — 面向 Android 的 5 对 5 动漫篮球游戏"
   meta_description: "安卓动漫风 5 对 5 篮球：率领主队对抗 AI，体验震撼扣篮、晃倒防守者的运球和漫画分镜特写。"
   label: "动漫篮球 · Android"
   tagline1: "五对五。动漫风格。"
@@ -431,6 +442,7 @@ basketball_privacy:
   s9_title: "9. 联系我们"
 
 titan:
+  meta_title: "Titan Defense — 面向 Android 的 3D 机甲动作游戏"
   meta_description: "驾驶巨型机器人，保卫 2060 年筑有城墙的东京，对抗庞大怪兽。一款安卓 3D 机甲动作游戏。"
   label: "机甲动作 · Android"
   tagline1: "驾驶泰坦。"

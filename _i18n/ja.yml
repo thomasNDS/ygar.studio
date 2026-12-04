@@ -4,6 +4,7 @@ global:
   back: "← 戻る"
   back_home: "← ホーム"
   beta: "ベータ"
+  privacy_meta_description: "Ygar StudioのAndroidゲーム「%app%」のプライバシーポリシー。アプリが扱うデータ、使用する権限、お問い合わせ方法について。"
   copyright: "© 2026 Ygar Studio. All rights reserved."
 
 nav:
@@ -32,12 +33,17 @@ home:
   titan_cta: "詳しく見る →"
 
 enko:
+  meta_title: "Enko Clues — 6つのヒントで解くなぞなぞゲーム"
   meta_description: "6つの謎めいたヒント。答えはひとつ。ヒントが尽きる前に当てられますか？"
   page_title: "Enko Clues"
   tagline1: "6つの謎めいたヒント。答えはひとつ。"
   tagline2: "答えは、きっとあなたの中にある。"
   cta: "Google Play で手に入れよう"
   screenshots_label: "スクリーンショット"
+  shot1_alt: "カテゴリ画面。クラシックパックに続いて、音楽・地域・マンガのテーマ別パックが並ぶ。"
+  shot2_alt: "プレイ中のなぞなぞ。3つのヒントが公開され、残り3つはロック中。"
+  shot3_alt: "Enko Cluesのホーム画面。クイックプレイ、カテゴリ、統計。"
+  shot4_alt: "2つのヒントが公開され、回答欄が入力待ちのなぞなぞ。"
   about_label: "ゲームについて"
   about_title: "隠し事のないなぞなぞゲーム"
   about_body1: "どの問題にも答えはひとつだけ。人物でも、場所でも、芸術作品でも、ヒントをひとつずつ解き明かして答えにたどり着きます。最初は2つの謎めいた手がかりから。年代も分野も示されず、簡単な入口はありません。間違えると新しいヒントが明かされます。先に進むほど答えやすくなりますが、得られるポイントは少なくなります。"
@@ -98,6 +104,7 @@ privacy:
   s10_title: "10. お問い合わせ"
 
 igi:
+  meta_title: "Igi — 2〜14人で遊べる言葉のパーティーゲーム"
   meta_description: "1ターンにひと言だけで、秘密の言葉を明かそう。2〜14人で遊べる、端末を回すワードパーティーゲーム。"
   page_title: "Igi"
   tagline1: "1ターンにひと言だけで、秘密の言葉を明かそう。"
@@ -145,6 +152,7 @@ igi_privacy:
   s8_title: "8. お問い合わせ"
 
 citytransport:
+  meta_title: "City Transport — 交通ネットワークのストラテジーゲーム"
   meta_description: "有名な都市に路線を引き、いちばん混む路線をエクスプレスに格上げして、街を動かし続けよう。"
   page_title: "City Transport"
   label: "ストラテジー · Android"
@@ -206,6 +214,7 @@ citytransport_privacy:
   s9_title: "9. お問い合わせ"
 
 solitaire:
+  meta_title: "Ygar Solitaire — 定番ソリティア4種、広告なし"
   meta_description: "穏やかな1つのテーブルで遊ぶ定番ソリティア4種：クロンダイク、スパイダー、フリーセル、ピラミッド。無制限の取り消し、常にフェアなヒント、広告なし。"
   page_title: "Ygar Solitaire"
   label: "カードゲーム · Android"
@@ -295,6 +304,7 @@ solitaire_privacy:
   s9_title: "9. お問い合わせ"
 
 burn:
+  meta_title: "Burn! — Android向け3Dドラゴンフライトゲーム"
   meta_description: "赤いワイバーンにまたがり、4つの王国の敵艦隊、街、軍勢を焼き払え。Android向け3Dドラゴンフライトキャンペーン。"
   page_title: "Burn!"
   label: "ドラゴンアクション · Android"
@@ -382,6 +392,7 @@ burn_privacy:
   s11_title: "11. お問い合わせ"
 
 basketball:
+  meta_title: "Basketball — Android向け5対5アニメバスケゲーム"
   meta_description: "Android向けアニメ風5対5バスケ。ホームチームを率いてAIと対戦。豪快なダンク、ディフェンスを倒すドリブル、マンガ風カットイン。"
   label: "アニメバスケ · Android"
   tagline1: "5対5。アニメスタイル。"
@@ -431,6 +442,7 @@ basketball_privacy:
   s9_title: "9. お問い合わせ"
 
 titan:
+  meta_title: "Titan Defense — Android向け3Dメカアクションゲーム"
   meta_description: "巨大ロボットを操り、城壁に囲まれた2060年の東京を巨大怪獣から守れ。Android向け3Dメカアクションゲーム。"
   label: "メカアクション · Android"
   tagline1: "タイタンを操れ。"

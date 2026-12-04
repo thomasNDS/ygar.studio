@@ -4,6 +4,7 @@ global:
   back: "← Back"
   back_home: "← Home"
   beta: "Beta"
+  privacy_meta_description: "Privacy policy of %app%, an Android game by Ygar Studio: the data the app handles, the permissions it uses and how to contact us."
   copyright: "© 2026 Ygar Studio. All rights reserved."
 
 nav:
@@ -32,12 +33,17 @@ home:
   titan_cta: "Discover →"
 
 enko:
+  meta_title: "Enko Clues — Riddle Game with Six Cryptic Clues"
   meta_description: "Six cryptic clues. One answer. Can you guess it before running out of hints?"
   page_title: "Enko Clues"
   tagline1: "Six cryptic clues. One answer."
   tagline2: "You know all the answers."
   cta: "Get it on Google Play"
   screenshots_label: "Screenshots"
+  shot1_alt: "The categories screen: the Classic Pack, then themed packs for music, regions and manga."
+  shot2_alt: "A riddle in progress: three clues revealed, three still locked."
+  shot3_alt: "The Enko Clues home screen: quick play, categories and statistics."
+  shot4_alt: "A riddle with two clues revealed and the answer field ready."
   about_label: "About"
   about_title: "A riddle game with nothing to hide"
   about_body1: >
@@ -112,6 +118,7 @@ privacy:
   s10_title: "10. Contact"
 
 igi:
+  meta_title: "Igi — Word Party Game for 2 to 14 Players"
   meta_description: "One word per turn to reveal the secret. A pass-and-play word party game for 2 to 14 players."
   page_title: "Igi"
   tagline1: "One word per turn to reveal the secret."
@@ -174,6 +181,7 @@ igi_privacy:
   s8_title: "8. Contact"
 
 citytransport:
+  meta_title: "City Transport — Transit Network Strategy Game"
   meta_description: "Draw transit lines across famous cities, upgrade the busiest to Express, and keep the city moving."
   page_title: "City Transport"
   label: "Strategy · Android"
@@ -269,6 +277,7 @@ citytransport_privacy:
   s9_title: "9. Contact"
 
 solitaire:
+  meta_title: "Ygar Solitaire — Four Classic Solitaire Games, No Ads"
   meta_description: "Four classic solitaires on one calm table: Klondike, Spider, FreeCell and Pyramid. Unlimited undo, a hint that is always fair, no ads."
   page_title: "Ygar Solitaire"
   label: "Card Game · Android"
@@ -389,6 +398,7 @@ solitaire_privacy:
   s9_title: "9. Contact"
 
 burn:
+  meta_title: "Burn! — 3D Dragon Flight Game for Android"
   meta_description: "Ride a red wyvern and burn enemy fleets, towns and armies across four kingdoms. A 3D dragon-flight campaign for Android."
   page_title: "Burn!"
   label: "Dragon Action · Android"
@@ -550,6 +560,7 @@ burn_privacy:
   s11_title: "11. Contact"
 
 basketball:
+  meta_title: "Basketball — Anime 5-on-5 Basketball for Android"
   meta_description: "Anime 5-on-5 basketball for Android: lead the home team against the AI with jam-style dunks, ankle-breaking dribbles and manga cut-ins."
   label: "Anime basketball · Android"
   tagline1: "Five on five. Anime style."
@@ -599,6 +610,7 @@ basketball_privacy:
   s9_title: "9. Contact"
 
 titan:
+  meta_title: "Titan Defense — 3D Mech Action Game for Android"
   meta_description: "Pilot a giant robot and defend a walled Tokyo of 2060 against colossal Kaiju. A 3D mech action game for Android."
   label: "Mech action · Android"
   tagline1: "Pilot the Titan."
