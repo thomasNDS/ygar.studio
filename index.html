@@ -207,6 +207,7 @@ schema:
 
   <div class="grid gap-4 sm:gap-5 sm:grid-cols-2">
 
+    {% if site.listed_games contains "enko" %}
     <a href="{{ enko_url | relative_url }}"
        class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
       <img src="{{ '/assets/enko-icon.svg' | relative_url }}" alt="Enko Clues" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0"/>
@@ -218,7 +219,9 @@ schema:
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "igi" %}
     <a href="{{ igi_url | relative_url }}"
        class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
       <img src="{{ '/assets/igi-icon.svg' | relative_url }}" alt="Igi" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0"/>
@@ -230,7 +233,9 @@ schema:
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "citytransport" %}
     <a href="{{ citytransport_url | relative_url }}"
        class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
       <img src="{{ '/assets/citytransport-icon.svg' | relative_url }}" alt="City Transport" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0"/>
@@ -245,7 +250,9 @@ schema:
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "solitaire" %}
     <a href="{{ solitaire_url | relative_url }}"
        class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
       <img src="{{ '/assets/solitaire-icon.svg' | relative_url }}" alt="Ygar Solitaire" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0"/>
@@ -260,7 +267,9 @@ schema:
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "burn" %}
     <a href="{{ burn_url | relative_url }}"
        class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
       <img src="{{ '/assets/burn-icon.png' | relative_url }}" alt="Burn!" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0"/>
@@ -275,7 +284,9 @@ schema:
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "basketball" %}
     <a href="{{ basketball_url | relative_url }}"
        class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
       <img src="{{ '/assets/basketball-icon.png' | relative_url }}" alt="Basketball" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0"/>
@@ -290,7 +301,9 @@ schema:
         </div>
       </div>
     </a>
+    {% endif %}
 
+    {% if site.listed_games contains "titan" %}
     <a href="{{ titan_url | relative_url }}"
        class="game-card flex items-start gap-4 p-5 sm:p-6 rounded-xl border border-border bg-card no-underline">
       <img src="{{ '/assets/titan-icon.png' | relative_url }}" alt="Titan Defense" width="80" height="80" class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl flex-shrink-0"/>
@@ -305,6 +318,7 @@ schema:
         </div>
       </div>
     </a>
+    {% endif %}
 
   </div>
 

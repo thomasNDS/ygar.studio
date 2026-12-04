@@ -46,6 +46,10 @@ language_names:
   ja: 日本語
   ko: 한국어
 rtl_languages: [ar]
+# Games the site links to (home grid + footer). A game in closed test or not yet public stays OFF this
+# list: its pages still build and answer at their direct URL, but nothing links to them. Re-list a
+# game by adding its id here (enko, igi, citytransport, solitaire, burn, basketball, titan).
+listed_games: [enko, igi]
 # Languages whose script the decorative faces (Metamorphous, Macondo, Kurale) lack: every text
 # element switches to this Google Font family (+ Noto Sans for Latin). `css` = the css2 family spec.
 script_fonts:

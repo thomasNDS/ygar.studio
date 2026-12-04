@@ -123,13 +123,13 @@ page.url never carries it (the plugin builds each language into its own /<code>/
       </div>
       <nav class="flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs tracking-wide">
         <a href="{{ home_url | relative_url }}" class="studio-link py-1.5">{% t nav.home %}</a>
-        <a href="{{ enko_url | relative_url }}" class="studio-link py-1.5">Enko Clues</a>
-        <a href="{{ igi_url | relative_url }}" class="studio-link py-1.5">Igi</a>
-        <a href="{{ citytransport_url | relative_url }}" class="studio-link py-1.5">City Transport</a>
-        <a href="{{ solitaire_url | relative_url }}" class="studio-link py-1.5">Ygar Solitaire</a>
-        <a href="{{ burn_url | relative_url }}" class="studio-link py-1.5">Burn!</a>
-        <a href="{{ basketball_url | relative_url }}" class="studio-link py-1.5">Basketball</a>
-        <a href="{{ titan_url | relative_url }}" class="studio-link py-1.5">Titan Defense</a>
+        {% if site.listed_games contains "enko" %}<a href="{{ enko_url | relative_url }}" class="studio-link py-1.5">Enko Clues</a>{% endif %}
+        {% if site.listed_games contains "igi" %}<a href="{{ igi_url | relative_url }}" class="studio-link py-1.5">Igi</a>{% endif %}
+        {% if site.listed_games contains "citytransport" %}<a href="{{ citytransport_url | relative_url }}" class="studio-link py-1.5">City Transport</a>{% endif %}
+        {% if site.listed_games contains "solitaire" %}<a href="{{ solitaire_url | relative_url }}" class="studio-link py-1.5">Ygar Solitaire</a>{% endif %}
+        {% if site.listed_games contains "burn" %}<a href="{{ burn_url | relative_url }}" class="studio-link py-1.5">Burn!</a>{% endif %}
+        {% if site.listed_games contains "basketball" %}<a href="{{ basketball_url | relative_url }}" class="studio-link py-1.5">Basketball</a>{% endif %}
+        {% if site.listed_games contains "titan" %}<a href="{{ titan_url | relative_url }}" class="studio-link py-1.5">Titan Defense</a>{% endif %}
         <a href="mailto:{{ site.email }}" class="studio-link py-1.5">{% t global.contact %}</a>
       </nav>
       <p class="text-xs text-muted/75 tracking-wide text-center">{% t global.copyright %}</p>

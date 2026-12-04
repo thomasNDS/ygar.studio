@@ -64,9 +64,9 @@ description_key: igi.meta_description
     <!-- back to studio home -->
     <a href="{{ home_url | relative_url }}" class="igi-back absolute top-3 start-6 py-2 text-xs tracking-wide transition-colors">{% t global.back_home %}</a>
 
-    <!-- gilded corner filigree (diagonal pair; top-left is left clear for the back link) -->
-    <div class="absolute top-6 right-6 w-16 h-16 border-t-2 border-r-2 pointer-events-none" style="border-color:rgba(230,203,133,0.55)"></div>
-    <div class="absolute bottom-8 left-6 w-16 h-16 border-b-2 border-l-2 pointer-events-none" style="border-color:rgba(230,203,133,0.55)"></div>
+    <!-- gilded corner filigree (diagonal pair; the start corner is left clear for the back link, so it mirrors in RTL) -->
+    <div class="absolute top-6 end-6 w-16 h-16 border-t-2 border-e-2 pointer-events-none" style="border-color:rgba(230,203,133,0.55)"></div>
+    <div class="absolute bottom-8 start-6 w-16 h-16 border-b-2 border-s-2 pointer-events-none" style="border-color:rgba(230,203,133,0.55)"></div>
 
     <div class="relative mb-8 mt-6">
       <div class="absolute inset-0 scale-150 rounded-full blur-2xl opacity-50" style="background:radial-gradient(circle,#E6CB85,transparent)"></div>
