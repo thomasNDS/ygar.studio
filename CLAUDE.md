@@ -228,7 +228,8 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
 - Ownership: HTML-file method. `google4a2e5300c22e7923.html` at the repo root must **never be removed**
   (content `google-site-verification: google4a2e5300c22e7923.html`).
 - Sitemap: submitted as `sitemap.xml` (95 URLs, public games only; hidden games are `noindex` and absent).
-  Re-submit is not needed after content changes: Google re-reads it. Check Sitemaps > status after a day.
+  Re-submit is not needed after content changes: Google re-reads it. Right after the first submit (2026-12-04) the status read "Couldn't fetch" although the file answers 200
+  `application/xml` (normal for a fresh property): check Sitemaps > status again after a day or two.
 - How it was done (debug-chrome Playwright, `context.newPage()`, DOM `evaluate` clicks, no screenshots
   needed): welcome page > "Add a website" > URL prefix > Enter URL; copy the file name from "Verify
   ownership"; commit that file at the repo root and push; reopen the same flow, it reports "Ownership
