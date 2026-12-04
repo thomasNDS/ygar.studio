@@ -4,7 +4,7 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 {%- comment -%}
-  One <url> per page per language, each listing every language version as an alternate
+  One <url> per page per language (pages with `sitemap: false` or `hidden: true` left out), each listing every language version as an alternate
   (same set as the hreflang links in _layouts/default.html). Built once, at the root
   (_plugins/seo.rb drops the per-language copies and provides page.lastmod).
 {%- endcomment -%}
@@ -12,7 +12,7 @@ sitemap: false
 {%- assign pages = site.pages | where: "layout", "default" | sort: "url" %}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {%- for p in pages -%}
-{%- if p.sitemap == false -%}{%- continue -%}{%- endif -%}
+{%- if p.sitemap == false or p.hidden -%}{%- continue -%}{%- endif -%}
 {%- for lang in site.languages -%}
 {%- if lang == site.default_lang -%}{%- assign prefix = "" -%}{%- else -%}{%- assign prefix = "/" | append: lang -%}{%- endif %}
   <url>

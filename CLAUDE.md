@@ -30,6 +30,10 @@ Static GitHub Pages site for **Ygar Studio**, an independent Android game studio
   title, canonical, hreflang, Open Graph/Twitter, and one JSON-LD graph (Organization, WebSite,
   WebPage, VideoGame, VideoObject, BreadcrumbList). `sitemap.xml` is ours (every page x language,
   alternates, `lastmod` from git via `_plugins/seo.rb`); `sitemap: false` = noindex (404).
+  **`hidden: true`** (owner ruling 2026-12-04: a game in closed test or not public must not be
+  discoverable) goes on the app page AND its privacy page: `noindex,nofollow`, out of the sitemap,
+  no canonical/hreflang/JSON-LD, share tags kept, URL unchanged. Today: Burn!, Basketball, Titan
+  Defense, City Transport, Ygar Solitaire. Remove it (and set `published: true`) at public launch.
   One `<h1>` per page, `<main>` comes from the layout, every `<img>` has `alt`, `width`, `height`.
   New game: add it to `_data/apps.yml` with a square PNG share image (`assets/og/`, 512 px).
 - The **studio shell is shared and constant**: `_layouts/default.html` nav + footer use the dark-lapis studio chrome and the gold Macondo "Ygar" wordmark on every page.

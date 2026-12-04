@@ -8,25 +8,26 @@ page.url never carries it (the plugin builds each language into its own /<code>/
 {% assign app = site.data.apps[page.app] %}
 {% if page.description_key %}{% capture page_desc %}{% t page.description_key %}{% endcapture %}{% assign page_desc = page_desc | strip %}{% elsif page.privacy and app %}{% capture page_desc %}{% t global.privacy_meta_description %}{% endcapture %}{% assign page_desc = page_desc | strip | replace: "%app%", app.name %}{% endif %}
 {% comment %}SEO values shared by the head tags and the JSON-LD graph. `root` = the site root without a language
-prefix (assets live there only); pages with `sitemap: false` (404) are noindex and get no canonical/hreflang/JSON-LD.{% endcomment %}
+prefix (assets live there only); pages with `sitemap: false` (404) or `hidden: true` (games not public yet: noindex,nofollow, absent from
+sitemap.xml) get no canonical/hreflang/JSON-LD; hidden pages keep their share tags for direct links.{% endcomment %}
 {% if page.url == "/" %}{% assign full_title = page_title %}{% else %}{% assign full_title = page_title | append: " | " | append: site.title %}{% endif %}
 {% assign root = site.url | append: site.baseurl_root %}
 {% assign canonical = root | append: lp | append: page.url %}
 {% assign lang_tag = site.hreflang[site.lang] | default: site.lang %}
 {% if app %}{% assign share_image = app.image %}{% assign share_size = app.image_size %}{% assign share_alt = app.name %}{% else %}{% assign share_image = "/assets/og/studio.png" %}{% assign share_size = 512 %}{% assign share_alt = site.title %}{% endif %}
-{% assign indexable = true %}{% if page.sitemap == false %}{% assign indexable = false %}{% endif %}
+{% assign indexable = true %}{% if page.sitemap == false or page.hidden %}{% assign indexable = false %}{% endif %}
 <html lang="{{ site.lang }}" dir="{{ dir }}"{% if script_font %} class="script-font"{% endif %}>
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>{{ full_title | escape }}</title>
   {% if page_desc %}<meta name="description" content="{{ page_desc | escape }}"/>{% endif %}
-  {% if indexable %}<link rel="canonical" href="{{ canonical }}"/>{% else %}<meta name="robots" content="noindex"/>{% endif %}
+  {% if indexable %}<link rel="canonical" href="{{ canonical }}"/>{% elsif page.hidden %}<meta name="robots" content="noindex,nofollow"/>{% else %}<meta name="robots" content="noindex"/>{% endif %}
   <meta property="og:type" content="website"/>
   <meta property="og:site_name" content="{{ site.title }}"/>
   <meta property="og:title" content="{{ page_title | escape }}"/>
   {% if page_desc %}<meta property="og:description" content="{{ page_desc | escape }}"/>{% endif %}
-  {% if indexable %}<meta property="og:url" content="{{ canonical }}"/>{% endif %}
+  {% if indexable or page.hidden %}<meta property="og:url" content="{{ canonical }}"/>{% endif %}
   <meta property="og:image" content="{{ root }}{{ share_image }}"/>
   <meta property="og:image:width" content="{{ share_size }}"/>
   <meta property="og:image:height" content="{{ share_size }}"/>
