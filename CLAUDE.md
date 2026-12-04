@@ -220,3 +220,18 @@ Studio logo (`assets/logo.svg`): gold extrusion `#1A1200` → `#916E00`, white f
 - City Transport's policy is a MIRROR: the source of truth is `docs/legal/privacy-policy.md` in
   the app repo, and the app links here (`PRIVACY_URL` in `game/scripts/ui/settings.gd`). Change
   one, change the other.
+
+## Search Console (2026-12-04)
+
+- Property: URL prefix `https://ygar-studio.github.io/pages/`, under **ygar.studio@gmail.com** (Chrome
+  account index 4 in the debug profile: `https://search.google.com/u/4/search-console/...`).
+- Ownership: HTML-file method. `google4a2e5300c22e7923.html` at the repo root must **never be removed**
+  (content `google-site-verification: google4a2e5300c22e7923.html`).
+- Sitemap: submitted as `sitemap.xml` (95 URLs, public games only; hidden games are `noindex` and absent).
+  Re-submit is not needed after content changes: Google re-reads it. Check Sitemaps > status after a day.
+- How it was done (debug-chrome Playwright, `context.newPage()`, DOM `evaluate` clicks, no screenshots
+  needed): welcome page > "Add a website" > URL prefix > Enter URL; copy the file name from "Verify
+  ownership"; commit that file at the repo root and push; reopen the same flow, it reports "Ownership
+  auto verified"; then `.../sitemaps?resource_id=<encoded property URL>`, type `sitemap.xml`, click SUBMIT.
+- Add a game to Google: remove `hidden: true` from its two pages, set `published: true` in
+  `_data/apps.yml`, add its id to `listed_games` in `_config.yml`; it joins the sitemap on the next build.
