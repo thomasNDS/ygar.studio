@@ -25,7 +25,7 @@ home:
   citytransport_cta: "Entdecken →"
   solitaire_short: "Vier klassische Solitaires, unbegrenztes Rückgängigmachen, ein fairer Tipp — nie mit Werbung."
   solitaire_cta: "Entdecken →"
-  burn_short: "Reite eine rote Wyvern und brenne Flotten, Städte und Heere in vier Königreichen nieder."
+  burn_short: "Reite einen roten Drachen und brenne Flotten, Städte und Heere in vier Königreichen nieder."
   burn_cta: "Entdecken →"
   basketball_short: "Anime-Basketball fünf gegen fünf: wuchtige Dunks, Ankle-Breaker und Buzzer-Beater."
   basketball_cta: "Entdecken →"
@@ -399,14 +399,14 @@ solitaire_privacy:
 
 burn:
   meta_title: "Burn! — 3D-Drachenflugspiel für Android"
-  meta_description: "Reite eine rote Wyvern und brenne feindliche Flotten, Städte und Heere in vier Königreichen nieder. Eine 3D-Drachenflug-Kampagne für Android."
+  meta_description: "Reite einen roten Drachen und brenne feindliche Flotten, Städte und Heere in vier Königreichen nieder. Eine 3D-Drachenflug-Kampagne für Android."
   page_title: "Burn!"
   label: "Drachen-Action · Android"
   tagline1: "Reite den Drachen. Brenne die Königreiche nieder."
   tagline2: "Flotten, Städte und Heere, ein Raubzug nach dem anderen."
   cta: "Jetzt bei Google Play"
   hero_note: >
-    Du fliegst eine rote Wyvern von ihrem Hort auf der Glutinsel aus. Stürze dich für mehr Tempo hinab, speie Feuer und schlage
+    Du fliegst einen roten Drachen von seinem Hort auf der Glutinsel aus. Stürze dich für mehr Tempo hinab, speie Feuer und schlage
     mit deinen Klauen zu: Jeder Raubzug brennt eine Flotte, eine Stadt oder ein Heer nieder, und jeder Sieg lässt einen Schatz anwachsen,
     der nie schrumpft.
   store_status: "In der geschlossenen Testphase — noch nicht für alle bei Google Play; der Eintrag geht zum Start live."
@@ -442,7 +442,7 @@ burn:
     schwingt die Klauen. Stürze dich aus der Höhe für Tempo hinab, zerfetze ein Schiff, prall ab, ohne
     all deinen Schwung zu verlieren, streife übers Wasser und steige wieder auf.
   flight_body2: >
-    Die Verfolgerkamera hält deine Wyvern im Blick, und der Bildschirm folgt deinem Handy im Hoch- oder
+    Die Verfolgerkamera hält deinen Drachen im Blick, und der Bildschirm folgt deinem Handy im Hoch- oder
     Querformat. Feindliche Drachenreiter mischen ab dem zweiten Level im Kampf mit.
   feat_label: "Funktionen"
   feat_title: "Ein Drachenleben"

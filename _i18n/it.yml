@@ -25,7 +25,7 @@ home:
   citytransport_cta: "Scopri →"
   solitaire_short: "Quattro solitari classici, annullamento illimitato, un suggerimento onesto — mai pubblicità."
   solitaire_cta: "Scopri →"
-  burn_short: "Cavalca una viverna rossa e incendia flotte, città ed eserciti di quattro regni."
+  burn_short: "Cavalca un drago rosso e incendia flotte, città ed eserciti di quattro regni."
   burn_cta: "Scopri →"
   basketball_short: "Basket anime cinque contro cinque: schiacciate enormi, caviglie spezzate e tiri sulla sirena."
   basketball_cta: "Scopri →"
@@ -399,14 +399,14 @@ solitaire_privacy:
 
 burn:
   meta_title: "Burn! — Gioco 3D di volo in groppa a un drago per Android"
-  meta_description: "Cavalca una viverna rossa e incendia flotte, città ed eserciti nemici in quattro regni. Una campagna 3D di volo in groppa a un drago per Android."
+  meta_description: "Cavalca un drago rosso e incendia flotte, città ed eserciti nemici in quattro regni. Una campagna 3D di volo in groppa a un drago per Android."
   page_title: "Burn!"
   label: "Azione con draghi · Android"
   tagline1: "Cavalca il drago. Brucia i regni."
   tagline2: "Flotte, città ed eserciti, un'incursione alla volta."
   cta: "Scaricalo su Google Play"
   hero_note: >
-    Pilota una viverna rossa dalla sua tana sull'Isola Brace. Picchia per prendere velocità, soffia fuoco e colpisci
+    Pilota un drago rosso dalla sua tana sull'Isola Brace. Picchia per prendere velocità, soffia fuoco e colpisci
     con gli artigli: ogni incursione brucia una flotta, una città o un esercito, e ogni vittoria accresce un tesoro
     che non diminuisce mai.
   store_status: "In test chiuso — non ancora su Google Play per tutti; la scheda si aprirà al lancio."
@@ -442,7 +442,7 @@ burn:
     sferra gli artigli. Picchia dall'alto per prendere velocità, graffia una nave, rimbalza senza perdere
     tutto lo slancio, sfiora l'acqua e risali.
   flight_body2: >
-    La telecamera d'inseguimento tiene la tua viverna sempre in vista, e lo schermo segue il telefono in verticale o
+    La telecamera d'inseguimento tiene il tuo drago sempre in vista, e lo schermo segue il telefono in verticale o
     in orizzontale. I cavalieri di drago nemici si uniscono allo scontro dal secondo livello.
   feat_label: "Caratteristiche"
   feat_title: "Una vita da drago"

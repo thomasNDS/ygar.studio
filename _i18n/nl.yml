@@ -25,7 +25,7 @@ home:
   citytransport_cta: "Ontdek →"
   solitaire_short: "Vier klassieke patiences, onbeperkt ongedaan maken, een eerlijke hint — nooit advertenties."
   solitaire_cta: "Ontdek →"
-  burn_short: "Rijd op een rode wyvern en verbrand vloten, steden en legers in vier koninkrijken."
+  burn_short: "Rijd op een rode draak en verbrand vloten, steden en legers in vier koninkrijken."
   burn_cta: "Ontdek →"
   basketball_short: "Anime-basketbal vijf tegen vijf: grote dunks, ankle-breakers en buzzer-beaters."
   basketball_cta: "Ontdek →"
@@ -399,14 +399,14 @@ solitaire_privacy:
 
 burn:
   meta_title: "Burn! — 3D-drakenvluchtgame voor Android"
-  meta_description: "Rijd op een rode wyvern en verbrand vijandige vloten, steden en legers in vier koninkrijken. Een 3D-drakenvluchtcampagne voor Android."
+  meta_description: "Rijd op een rode draak en verbrand vijandige vloten, steden en legers in vier koninkrijken. Een 3D-drakenvluchtcampagne voor Android."
   page_title: "Burn!"
   label: "Drakenactie · Android"
   tagline1: "Rijd op de draak. Verbrand de koninkrijken."
   tagline2: "Vloten, steden en legers, een rooftocht tegelijk."
   cta: "Download via Google Play"
   hero_note: >
-    Je bestuurt een rode wyvern vanuit zijn hol op Gloeieiland. Duik voor snelheid, spuw vuur en sla toe
+    Je bestuurt een rode draak vanuit zijn hol op Gloeieiland. Duik voor snelheid, spuw vuur en sla toe
     met je klauwen: elke rooftocht verbrandt een vloot, een stad of een leger, en elke overwinning laat een schat groeien
     die nooit krimpt.
   store_status: "In gesloten test — nog niet voor iedereen op Google Play; de vermelding gaat open bij de lancering."
@@ -442,7 +442,7 @@ burn:
     zwaait de klauwen. Duik van hoogte voor snelheid, haal een schip open, stuiter weg zonder
     al je vaart te verliezen, scheer over het water en klim weer.
   flight_body2: >
-    De volgcamera houdt je wyvern in beeld, en het scherm volgt je telefoon in staand of
+    De volgcamera houdt je draak in beeld, en het scherm volgt je telefoon in staand of
     liggend formaat. Vijandelijke drakenrijders doen vanaf het tweede level mee aan het gevecht.
   feat_label: "Functies"
   feat_title: "Een drakenleven"

@@ -25,7 +25,7 @@ home:
   citytransport_cta: "Conhecer →"
   solitaire_short: "Quatro paciências clássicas, desfazer ilimitado, uma dica justa — sem anúncios, nunca."
   solitaire_cta: "Conhecer →"
-  burn_short: "Monte numa wyvern vermelha e queime frotas, cidades e exércitos de quatro reinos."
+  burn_short: "Monte num dragão vermelho e queime frotas, cidades e exércitos de quatro reinos."
   burn_cta: "Conhecer →"
   basketball_short: "Basquete anime cinco contra cinco: enterradas enormes, quebra-tornozelos e cestas no estouro do cronômetro."
   basketball_cta: "Conhecer →"
@@ -399,14 +399,14 @@ solitaire_privacy:
 
 burn:
   meta_title: "Burn! — Jogo 3D de voo de dragão para Android"
-  meta_description: "Monte numa wyvern vermelha e queime frotas, cidades e exércitos inimigos em quatro reinos. Uma campanha 3D de voo de dragão para Android."
+  meta_description: "Monte num dragão vermelho e queime frotas, cidades e exércitos inimigos em quatro reinos. Uma campanha 3D de voo de dragão para Android."
   page_title: "Burn!"
   label: "Ação com dragões · Android"
   tagline1: "Monte o dragão. Queime os reinos."
   tagline2: "Frotas, cidades e exércitos, uma investida por vez."
   cta: "Disponível no Google Play"
   hero_note: >
-    Você pilota uma wyvern vermelha a partir do seu covil na Ilha Brasa. Mergulhe para ganhar velocidade, cuspa fogo e golpeie
+    Você pilota um dragão vermelho a partir do seu covil na Ilha Brasa. Mergulhe para ganhar velocidade, cuspa fogo e golpeie
     com as garras: cada investida queima uma frota, uma cidade ou um exército, e cada vitória aumenta um tesouro
     que nunca diminui.
   store_status: "Em teste fechado — ainda não está no Google Play para todos; a página será aberta no lançamento."
@@ -442,7 +442,7 @@ burn:
     desfere as garras. Mergulhe do alto para ganhar velocidade, rasgue um navio, rebata sem perder
     todo o seu impulso, resvale na água e suba de novo.
   flight_body2: >
-    A câmera de perseguição mantém a sua wyvern à vista, e a tela acompanha o seu celular na vertical ou na
+    A câmera de perseguição mantém o seu dragão à vista, e a tela acompanha o seu celular na vertical ou na
     horizontal. Cavaleiros de dragão inimigos entram na luta a partir da segunda fase.
   feat_label: "Recursos"
   feat_title: "Uma vida de dragão"

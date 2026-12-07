@@ -25,7 +25,7 @@ home:
   citytransport_cta: "Descubrir →"
   solitaire_short: "Cuatro solitarios clásicos, deshacer ilimitado, una pista justa — sin anuncios, nunca."
   solitaire_cta: "Descubrir →"
-  burn_short: "Monta una wyvern roja y quema flotas, ciudades y ejércitos de cuatro reinos."
+  burn_short: "Monta un dragón rojo y quema flotas, ciudades y ejércitos de cuatro reinos."
   burn_cta: "Descubrir →"
   basketball_short: "Baloncesto anime de cinco contra cinco: grandes mates, quiebres de tobillo y tiros sobre la bocina."
   basketball_cta: "Descubrir →"
@@ -399,14 +399,14 @@ solitaire_privacy:
 
 burn:
   meta_title: "Burn! — Juego 3D de vuelo en dragón para Android"
-  meta_description: "Monta una wyvern roja y quema flotas, ciudades y ejércitos enemigos en cuatro reinos. Una campaña 3D de vuelo en dragón para Android."
+  meta_description: "Monta un dragón rojo y quema flotas, ciudades y ejércitos enemigos en cuatro reinos. Una campaña 3D de vuelo en dragón para Android."
   page_title: "Burn!"
   label: "Acción con dragones · Android"
   tagline1: "Monta el dragón. Quema los reinos."
   tagline2: "Flotas, ciudades y ejércitos, una incursión a la vez."
   cta: "Disponible en Google Play"
   hero_note: >
-    Pilotas una wyvern roja desde su guarida en la Isla Ascua. Lánzate en picada para ganar velocidad, escupe fuego y ataca
+    Pilotas un dragón rojo desde su guarida en la Isla Ascua. Lánzate en picada para ganar velocidad, escupe fuego y ataca
     con tus garras: cada incursión quema una flota, una ciudad o un ejército, y cada victoria engrosa un tesoro
     que nunca disminuye.
   store_status: "En prueba cerrada — aún no está en Google Play para todos; la ficha se abrirá en el lanzamiento."
@@ -442,7 +442,7 @@ burn:
     lanza las garras. Lánzate en picada desde lo alto para ganar velocidad, desgarra un barco, rebota sin perder
     todo tu impulso, roza el agua y vuelve a subir.
   flight_body2: >
-    La cámara de persecución mantiene a tu wyvern a la vista, y la pantalla sigue a tu teléfono en vertical u
+    La cámara de persecución mantiene a tu dragón a la vista, y la pantalla sigue a tu teléfono en vertical u
     horizontal. Los jinetes de dragón enemigos se unen al combate a partir del segundo nivel.
   feat_label: "Características"
   feat_title: "Una vida de dragón"

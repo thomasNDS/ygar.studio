@@ -25,7 +25,7 @@ home:
   citytransport_cta: "Discover →"
   solitaire_short: "Four classic solitaires, unlimited undo, a fair hint — no ads, ever."
   solitaire_cta: "Discover →"
-  burn_short: "Ride a red wyvern and burn fleets, towns and armies across four kingdoms."
+  burn_short: "Ride a red dragon and burn fleets, towns and armies across four kingdoms."
   burn_cta: "Discover →"
   basketball_short: "Five-on-five anime basketball: big dunks, ankle-breakers and buzzer-beaters."
   basketball_cta: "Discover →"
@@ -399,14 +399,14 @@ solitaire_privacy:
 
 burn:
   meta_title: "Burn! — 3D Dragon Flight Game for Android"
-  meta_description: "Ride a red wyvern and burn enemy fleets, towns and armies across four kingdoms. A 3D dragon-flight campaign for Android."
+  meta_description: "Ride a red dragon and burn enemy fleets, towns and armies across four kingdoms. A 3D dragon-flight campaign for Android."
   page_title: "Burn!"
   label: "Dragon Action · Android"
   tagline1: "Ride the dragon. Burn the kingdoms."
   tagline2: "Fleets, towns and armies, one raid at a time."
   cta: "Get it on Google Play"
   hero_note: >
-    You fly a red wyvern from its lair on Ember Isle. Dive for speed, breathe fire and strike
+    You fly a red dragon from its lair on Ember Isle. Dive for speed, breathe fire and strike
     with your claws: every raid burns a fleet, a town or an army, and every win swells a treasure
     that never shrinks.
   store_status: "In closed test — not on Google Play for everyone yet; the listing opens at launch."
@@ -442,7 +442,7 @@ burn:
     button swings the claws. Dive from height for speed, rake a ship, bounce off without losing
     all your momentum, skim the water and climb again.
   flight_body2: >
-    The chase camera keeps your wyvern in view, and the screen follows your phone in portrait or
+    The chase camera keeps your dragon in view, and the screen follows your phone in portrait or
     landscape. Enemy dragon riders join the fight from the second level.
   feat_label: "Features"
   feat_title: "A dragon's life"

@@ -25,7 +25,7 @@ home:
   citytransport_cta: "Découvrir →"
   solitaire_short: "Quatre solitaires classiques, annulation illimitée, un indice loyal — sans pub, jamais."
   solitaire_cta: "Découvrir →"
-  burn_short: "Chevauchez une vouivre rouge et brûlez flottes, villes et armées de quatre royaumes."
+  burn_short: "Chevauchez un dragon rouge et brûlez flottes, villes et armées de quatre royaumes."
   burn_cta: "Découvrir →"
   basketball_short: "Basket anime à cinq contre cinq : gros dunks, crossovers ravageurs et tirs au buzzer."
   basketball_cta: "Découvrir →"
@@ -412,14 +412,14 @@ solitaire_privacy:
 
 burn:
   meta_title: "Burn! — Jeu de vol à dos de dragon en 3D pour Android"
-  meta_description: "Chevauchez une vouivre rouge et brûlez flottes, villes et armées ennemies à travers quatre royaumes. Une campagne de vol à dos de dragon en 3D pour Android."
+  meta_description: "Chevauchez un dragon rouge et brûlez flottes, villes et armées ennemies à travers quatre royaumes. Une campagne de vol à dos de dragon en 3D pour Android."
   page_title: "Burn!"
   label: "Action dragon · Android"
   tagline1: "Chevauchez le dragon. Brûlez les royaumes."
   tagline2: "Flottes, villes et armées, un raid à la fois."
   cta: "Disponible sur Google Play"
   hero_note: >
-    Vous pilotez une vouivre rouge depuis son antre sur l'Île-Brasier. Piquez pour prendre de la
+    Vous pilotez un dragon rouge depuis son antre sur l'Île-Brasier. Piquez pour prendre de la
     vitesse, crachez le feu et frappez des griffes : chaque raid brûle une flotte, une ville ou une
     armée, et chaque victoire grossit un trésor qui ne diminue jamais.
   store_status: "En test fermé — pas encore sur Google Play pour tous ; la fiche s'ouvrira à la sortie."
@@ -455,7 +455,7 @@ burn:
     Attaque frappe des griffes. Piquez de haut pour prendre de la vitesse, labourez un navire,
     rebondissez sans perdre tout votre élan, rasez l'eau et remontez.
   flight_body2: >
-    La caméra suit votre vouivre de dos, et l'écran suit votre téléphone, en portrait comme en
+    La caméra suit votre dragon de dos, et l'écran suit votre téléphone, en portrait comme en
     paysage. Des dragonniers ennemis entrent dans la bataille dès le deuxième niveau.
   feat_label: "Fonctionnalités"
   feat_title: "Une vie de dragon"
